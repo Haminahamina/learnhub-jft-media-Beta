@@ -11,6 +11,26 @@
     }
   },
   "kotoba": {
+    "n5": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/kotoba_n5.json",
+      "v": 2
+    },
+    "n4": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/kotoba_n4.json",
+      "v": 1
+    },
+    "n3": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/kotoba_n3.json",
+      "v": 1
+    },
+    "n2": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/kotoba_n2.json",
+      "v": 1
+    },
+    "n1": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/kotoba_n1.json",
+      "v": 1
+    },
     "mnn1": {
       "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/kotoba_mnn1.json",
       "v": 1
