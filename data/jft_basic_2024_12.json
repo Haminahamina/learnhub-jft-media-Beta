@@ -1,0 +1,1172 @@
+{
+  "version": 2,
+  "exam_format": "jft-basic",
+  "session": "2024-12",
+  "questions": [
+    {
+      "id": "jft-2024-12-q01",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 1,
+      "prompt": "1. Gambar ini menunjukkan kegiatan apa?<div style=\"text-align:center;margin:10px 0;\"><img src=\"https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_images/q01.jpg\" style=\"max-width:100%;border-radius:10px;\" alt=\"\"></div>",
+      "options": [
+        "a. フリーマーケット",
+        "b. ガスのてんけん",
+        "c. はなびたいかい"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. フリーマーケット: pasar loak; bazar barang bekas ✓</div><div class=\"exp-row\">b. ガスのてんけん: pemeriksaan gas</div><div class=\"exp-row\">c. はなびたいかい: festival kembang api</div><div class=\"exp-divider\"></div><div class=\"exp-row\">これは<u>フリーマーケット</u>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ini adalah pasar loak (flea market). Pada gambar terlihat orang menjual baju dan mainan bekas.</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q02",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 2,
+      "prompt": "2. Gambar ini menunjukkan tindakan apa?<div style=\"text-align:center;margin:10px 0;\"><img src=\"https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_images/q02.jpg\" style=\"max-width:100%;border-radius:10px;\" alt=\"\"></div>",
+      "options": [
+        "a. 掃除の人が片付ける",
+        "b. トイレに流す",
+        "c. ごみ箱に捨てる"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>掃除<rt>そうじ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>片付<rt>かたづ</rt></ruby>ける: petugas kebersihan membereskan</div><div class=\"exp-row\">b. トイレに<ruby>流<rt>なが</rt></ruby>す: membuang / menyiram ke toilet ✓</div><div class=\"exp-row\">c. ごみ<ruby>箱<rt>ばこ</rt></ruby>に<ruby>捨<rt>す</rt></ruby>てる: membuang ke tempat sampah</div><div class=\"exp-divider\"></div><div class=\"exp-row\">ごみを<u>トイレに<ruby>流<rt>なが</rt></ruby>します</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Membuang sampah ke dalam toilet. Gambar menunjukkan tanda panah mengarahkan kertas ke kloset.</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q03",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 3,
+      "prompt": "3. Gambar ini menunjukkan tempat apa?<div style=\"text-align:center;margin:10px 0;\"><img src=\"https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_images/q03.jpg\" style=\"max-width:100%;border-radius:10px;\" alt=\"\"></div>",
+      "options": [
+        "a. フードコート",
+        "b. インフォメーション",
+        "c. 入り口"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. フードコート: pujasera; food court</div><div class=\"exp-row\">b. インフォメーション: pusat informasi ✓</div><div class=\"exp-row\">c. <ruby>入<rt>い</rt></ruby>り<ruby>口<rt>ぐち</rt></ruby>: pintu masuk</div><div class=\"exp-divider\"></div><div class=\"exp-row\">ここは<u>インフォメーション</u>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ini adalah pusat informasi. Pada gambar terlihat loket bertanda huruf i dengan petugas.</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q04",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 4,
+      "prompt": "4. （自転車は）あっちの駐輪場に（　）されたかもしれません。",
+      "options": [
+        "a. かいもの",
+        "b. さんぽ",
+        "c. いどう"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">a. かいもの: berbelanja</div><div class=\"exp-row\">b. さんぽ: jalan-jalan</div><div class=\"exp-row\">c. いどう: pemindahan (<ruby>移動<rt>いどう</rt></ruby>) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">（<ruby>自転車<rt>じてんしゃ</rt></ruby>は）あっちの<ruby>駐輪場<rt>ちゅうりんじょう</rt></ruby>に<u><ruby>移動<rt>いどう</rt></ruby></u>されたかもしれません。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Sepedamu mungkin sudah dipindahkan ke tempat parkir sepeda di sebelah sana.</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q05",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 5,
+      "prompt": "5. 本を（　）くれたり、食事をごちそうしてくれたりしました。",
+      "options": [
+        "a. かして",
+        "b. たすけて",
+        "c. おしえて"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. かして: meminjamkan (<ruby>貸<rt>か</rt></ruby>して) ✓</div><div class=\"exp-row\">b. たすけて: menolong (<ruby>助<rt>たす</rt></ruby>けて)</div><div class=\"exp-row\">c. おしえて: mengajari; memberi tahu (<ruby>教<rt>おし</rt></ruby>えて)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>本<rt>ほん</rt></ruby>を<u><ruby>貸<rt>か</rt></ruby>して</u>くれたり、<ruby>食事<rt>しょくじ</rt></ruby>をごちそうしてくれたりしました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dia meminjamkan buku dan juga mentraktir makan untuk saya.</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q06",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 6,
+      "prompt": "6. 加藤さんは服が（　）です。",
+      "options": [
+        "a. ひどい",
+        "b. おしゃれ",
+        "c. こわい"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. ひどい: buruk; parah; keterlaluan</div><div class=\"exp-row\">b. おしゃれ: modis; stylish ✓</div><div class=\"exp-row\">c. こわい: menakutkan (<ruby>怖<rt>こわ</rt></ruby>い)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>加藤<rt>かとう</rt></ruby>さんは<ruby>服<rt>ふく</rt></ruby>が<u>おしゃれ</u>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pakaian Kato-san sangat modis / stylish.</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q07",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 7,
+      "prompt": "7. この掃除機、とても<u>軽</u>いですね。",
+      "options": [
+        "a. おもい",
+        "b. からい",
+        "c. かるい"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">a. おもい: berat (<ruby>重<rt>おも</rt></ruby>い)</div><div class=\"exp-row\">b. からい: pedas (<ruby>辛<rt>から</rt></ruby>い)</div><div class=\"exp-row\">c. かるい: ringan (<ruby>軽<rt>かる</rt></ruby>い) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この<ruby>掃除機<rt>そうじき</rt></ruby>、とても<u><ruby>軽<rt>かる</rt></ruby>い</u>ですね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Penyedot debu ini sangat ringan, ya.</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q08",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 8,
+      "prompt": "8. このボタンを押すと、エコモードに<u>変</u>わる。",
+      "options": [
+        "a. へんわる",
+        "b. かわる",
+        "c. さわる"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. へんわる: ×</div><div class=\"exp-row\">b. かわる: berubah (<ruby>変<rt>か</rt></ruby>わる) ✓</div><div class=\"exp-row\">c. さわる: menyentuh (<ruby>触<rt>さわ</rt></ruby>る)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">このボタンを<ruby>押<rt>お</rt></ruby>すと、エコモードに<u><ruby>変<rt>か</rt></ruby>わる</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Kalau menekan tombol ini, akan berubah ke mode hemat energi (eco mode).</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q09",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 9,
+      "prompt": "9. この<u>商品</u>はとても高いです。",
+      "options": [
+        "a. しょうひん",
+        "b. しょうしな",
+        "c. しなもの"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. しょうひん: barang dagangan; produk (<ruby>商品<rt>しょうひん</rt></ruby>) ✓</div><div class=\"exp-row\">b. しょうしな: ×</div><div class=\"exp-row\">c. しなもの: barang (<ruby>品物<rt>しなもの</rt></ruby>)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この<u><ruby>商品<rt>しょうひん</rt></ruby></u>はとても<ruby>高<rt>たか</rt></ruby>いです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Produk ini sangat mahal.</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q10",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 10,
+      "prompt": "10. 「Terima kasih」は「ありがとうございます」という<u>意味</u>です。",
+      "options": [
+        "a. いどう",
+        "b. いみ",
+        "c. いけん"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. いどう: perpindahan (<ruby>移動<rt>いどう</rt></ruby>)</div><div class=\"exp-row\">b. いみ: arti; makna (<ruby>意味<rt>いみ</rt></ruby>) ✓</div><div class=\"exp-row\">c. いけん: pendapat (<ruby>意見<rt>いけん</rt></ruby>)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">「Terima kasih」は「ありがとうございます」という<u><ruby>意味<rt>いみ</rt></ruby></u>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">\"Terima kasih\" artinya adalah \"arigatou gozaimasu\".</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q11",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 11,
+      "prompt": "11. 仕事の（　）があります。",
+      "options": [
+        "a. 真剣",
+        "b. 経験",
+        "c. 体験"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>真剣<rt>しんけん</rt></ruby>: serius; sungguh-sungguh</div><div class=\"exp-row\">b. <ruby>経験<rt>けいけん</rt></ruby>: pengalaman (kerja / kemampuan) ✓</div><div class=\"exp-row\">c. <ruby>体験<rt>たいけん</rt></ruby>: pengalaman mencoba langsung (kegiatan)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>仕事<rt>しごと</rt></ruby>の<u><ruby>経験<rt>けいけん</rt></ruby></u>があります。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saya memiliki pengalaman kerja.</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q12",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 12,
+      "prompt": "12. にほんで、すきな（　）がいますか。",
+      "options": [
+        "a. 歌手",
+        "b. 映画",
+        "c. 食事"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>歌手<rt>かしゅ</rt></ruby>: penyanyi ✓</div><div class=\"exp-row\">b. <ruby>映画<rt>えいが</rt></ruby>: film</div><div class=\"exp-row\">c. <ruby>食事<rt>しょくじ</rt></ruby>: makanan; waktu makan</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>日本<rt>にほん</rt></ruby>で、<ruby>好<rt>す</rt></ruby>きな<u><ruby>歌手<rt>かしゅ</rt></ruby></u>がいますか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Di Jepang, apakah ada penyanyi yang kamu suka? (Karena memakai kata kerja います untuk orang.)</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q13",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 13,
+      "prompt": "13. アニタさんは、いつもくろいふくを（　）。",
+      "options": [
+        "a. 泣いています",
+        "b. 着ています",
+        "c. 立っています"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>泣<rt>な</rt></ruby>いています: sedang menangis</div><div class=\"exp-row\">b. <ruby>着<rt>き</rt></ruby>ています: sedang memakai (baju / atasan) ✓</div><div class=\"exp-row\">c. <ruby>立<rt>た</rt></ruby>っています: sedang berdiri</div><div class=\"exp-divider\"></div><div class=\"exp-row\">アニタさんは、いつも<ruby>黒<rt>くろ</rt></ruby>い<ruby>服<rt>ふく</rt></ruby>を<u><ruby>着<rt>き</rt></ruby>ています</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Anita-san selalu memakai baju berwarna hitam.</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q14",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 14,
+      "prompt": "14. ご飯はおかわり（　）です。",
+      "options": [
+        "a. 会計",
+        "b. 自由",
+        "c. 苦手"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>会計<rt>かいけい</rt></ruby>: pembayaran; kasir</div><div class=\"exp-row\">b. <ruby>自由<rt>じゆう</rt></ruby>: bebas (sepuasnya) ✓</div><div class=\"exp-row\">c. <ruby>苦手<rt>にがて</rt></ruby>: kurang suka; tidak pandai</div><div class=\"exp-divider\"></div><div class=\"exp-row\">ご<ruby>飯<rt>はん</rt></ruby>はおかわり<u><ruby>自由<rt>じゆう</rt></ruby></u>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Nasi boleh tambah sepuasnya (refill gratis).</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q15",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "script",
+      "question_order": 15,
+      "prompt": "15. 東京は（　）が便利です。",
+      "options": [
+        "a. 交通",
+        "b. 写真",
+        "c. 温泉"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>交通<rt>こうつう</rt></ruby>: transportasi ✓</div><div class=\"exp-row\">b. <ruby>写真<rt>しゃしん</rt></ruby>: foto</div><div class=\"exp-row\">c. <ruby>温泉<rt>おんせん</rt></ruby>: pemandian air panas</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>東京<rt>とうきょう</rt></ruby>は<u><ruby>交通<rt>こうつう</rt></ruby></u>が<ruby>便利<rt>べんり</rt></ruby>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Transportasi di Tokyo sangat praktis / nyaman.</div>",
+      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q16",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 1,
+      "prompt": "1. A: いつか沖縄に行ってみたいんです。海がきれいですよね。<br>B: ええ、きれいですよ。それに暖かいから、春から秋まで（　）よ。",
+      "options": [
+        "a. 泳げます",
+        "b. 泳げません",
+        "c. 泳ぎたいです",
+        "d. 泳ぎます"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>泳<rt>およ</rt></ruby>げます: bisa berenang (bentuk potensial) ✓</div><div class=\"exp-row\">b. <ruby>泳<rt>およ</rt></ruby>げません: tidak bisa berenang</div><div class=\"exp-row\">c. <ruby>泳<rt>およ</rt></ruby>ぎたいです: ingin berenang</div><div class=\"exp-row\">d. <ruby>泳<rt>およ</rt></ruby>ぎます: berenang</div><div class=\"exp-divider\"></div><div class=\"exp-row\">B: ええ、きれいですよ。それに<ruby>暖<rt>あたた</rt></ruby>かいから、<ruby>春<rt>はる</rt></ruby>から<ruby>秋<rt>あき</rt></ruby>まで<u><ruby>泳<rt>およ</rt></ruby>げます</u>よ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">B: Ya, cantik sekali. Apalagi karena hangat, dari musim semi sampai musim gugur kamu bisa berenang lho.</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q17",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 2,
+      "prompt": "2. A: 大阪はどんな場所ですか？<br>B: にぎやかで、食べ物が（　）。",
+      "options": [
+        "a. おいしい料理",
+        "b. おいしいでしょう",
+        "c. おいしいところです",
+        "d. おいしいですから"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">a. おいしい<ruby>料理<rt>りょうり</rt></ruby>: masakan yang enak</div><div class=\"exp-row\">b. おいしいでしょう: mungkin enak, kan?</div><div class=\"exp-row\">c. おいしいところです: tempat yang makanannya enak ✓</div><div class=\"exp-row\">d. おいしいですから: karena enak</div><div class=\"exp-divider\"></div><div class=\"exp-row\">B: にぎやかで、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>が<u>おいしいところです</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">B: Kota yang ramai dan makanannya enak.</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q18",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 3,
+      "prompt": "3. A: どうやって行きますか？<br>B: バスで行けますよ。友達が安くて便利だ（　）。<br>A: じゃあ、バスで行きましょう。",
+      "options": [
+        "a. って言っていました",
+        "b. って聞きました",
+        "c. でしょう",
+        "d. かもしれません"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. って<ruby>言<rt>い</rt></ruby>っていました: katanya / bilang begitu ✓</div><div class=\"exp-row\">b. って<ruby>聞<rt>き</rt></ruby>きました: saya dengar katanya</div><div class=\"exp-row\">c. でしょう: mungkin / kan?</div><div class=\"exp-row\">d. かもしれません: barangkali / mungkin saja</div><div class=\"exp-divider\"></div><div class=\"exp-row\">B: <ruby>友達<rt>ともだち</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くて<ruby>便利<rt>べんり</rt></ruby>だ<u>って<ruby>言<rt>い</rt></ruby>っていました</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">B: Teman saya bilang naik bus itu murah dan praktis.</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q19",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 4,
+      "prompt": "4. A: 今度、奈良に旅行に行くんですけど、（ア）ところに（イ）いいですか？<br>B: 民宿がおすすめだよ。",
+      "options": [
+        "a. ア：いつ　イ：泊まっても",
+        "b. ア：どんな　イ：泊まったら",
+        "c. ア：何の　イ：泊まらないほうが",
+        "d. ア：どこ　イ：泊まったほうが"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. ア：いつ　イ：<ruby>泊<rt>と</rt></ruby>まっても: kapan / menginap pun</div><div class=\"exp-row\">b. ア：どんな　イ：<ruby>泊<rt>と</rt></ruby>まったら: seperti apa / sebaiknya menginap ✓</div><div class=\"exp-row\">c. ア：何の　イ：<ruby>泊<rt>と</rt></ruby>まらないほうが: apa / sebaiknya jangan menginap</div><div class=\"exp-row\">d. ア：どこ　イ：<ruby>泊<rt>と</rt></ruby>まったほうが: di mana / sebaiknya menginap</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: <u>どんな</u>ところに<u><ruby>泊<rt>と</rt></ruby>まったら</u>いいですか？</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">A: Sebaiknya saya menginap di tempat yang seperti apa? (Pola 〜たらいいですか untuk meminta saran.)</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q20",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 5,
+      "prompt": "5. A: 「さか寿司」ですね。行ってみます。<br>B: でも、できれば、日曜日は（　）いいですよ。人が多いですから。",
+      "options": [
+        "a. 行かないほうが",
+        "b. 行かなくても",
+        "c. 行ったら",
+        "d. 行っても"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>行<rt>い</rt></ruby>かないほうが: sebaiknya tidak pergi ✓</div><div class=\"exp-row\">b. <ruby>行<rt>い</rt></ruby>かなくても: tidak pergi pun tidak apa-apa</div><div class=\"exp-row\">c. <ruby>行<rt>い</rt></ruby>ったら: kalau pergi</div><div class=\"exp-row\">d. <ruby>行<rt>い</rt></ruby>っても: pergi pun</div><div class=\"exp-divider\"></div><div class=\"exp-row\">B: でも、できれば、<ruby>日曜日<rt>にちようび</rt></ruby>は<u><ruby>行<rt>い</rt></ruby>かないほうが</u>いいですよ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">B: Tapi kalau bisa, sebaiknya jangan pergi pada hari Minggu karena ramai sekali.</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q21",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 6,
+      "prompt": "6. A: 友達の結婚式には、何を着て（　）いいですか。<br>B: ワンピースとか、ちょっときれいな服がいいと思いますよ。",
+      "options": [
+        "a. 行って",
+        "b. 行けば",
+        "c. 行きます",
+        "d. 行く"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>行<rt>い</rt></ruby>って: pergi (bentuk て)</div><div class=\"exp-row\">b. <ruby>行<rt>い</rt></ruby>けば: sebaiknya pergi (〜ばいいですか) ✓</div><div class=\"exp-row\">c. <ruby>行<rt>い</rt></ruby>きます: pergi (sopan)</div><div class=\"exp-row\">d. <ruby>行<rt>い</rt></ruby>く: pergi (kamus)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: <ruby>友達<rt>ともだち</rt></ruby>の<ruby>結婚式<rt>けっこんしき</rt></ruby>には、<ruby>何<rt>なに</rt></ruby>を<ruby>着<rt>き</rt></ruby>て<u><ruby>行<rt>い</rt></ruby>けば</u>いいですか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">A: Sebaiknya saya memakai pakaian apa ke pernikahan teman? (Pola 〜ばいいですか untuk meminta saran.)</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q22",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 7,
+      "prompt": "7. A: うれしそうですね。<br>B: はい。先生に、よくがんばったこと（　）。",
+      "options": [
+        "a. 言いました",
+        "b. 言われました",
+        "c. 言えません",
+        "d. 言いましょう"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>言<rt>い</rt></ruby>いました: mengatakan (aktif)</div><div class=\"exp-row\">b. <ruby>言<rt>い</rt></ruby>われました: dikatakan / dipuji (pasif) ✓</div><div class=\"exp-row\">c. <ruby>言<rt>い</rt></ruby>えません: tidak bisa mengatakan</div><div class=\"exp-row\">d. <ruby>言<rt>い</rt></ruby>いましょう: mari katakan</div><div class=\"exp-divider\"></div><div class=\"exp-row\">B: はい。<ruby>先生<rt>せんせい</rt></ruby>に、よくがんばったこと<u><ruby>言<rt>い</rt></ruby>われました</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">B: Iya. Saya dibilang guru bahwa saya sudah berusaha dengan baik.</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q23",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 8,
+      "prompt": "8. A: 自転車を借りて、サイクリングしませんか？<br>B: （　）……。私、自転車乗れないんです……。",
+      "options": [
+        "a. ありがとうございます",
+        "b. いいですね",
+        "c. どうですか",
+        "d. ごめんなさい"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">a. ありがとうございます: terima kasih</div><div class=\"exp-row\">b. いいですね: ide bagus, ya</div><div class=\"exp-row\">c. どうですか: bagaimana menurutmu?</div><div class=\"exp-row\">d. ごめんなさい: maaf ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">B: <u>ごめんなさい</u>……。<ruby>私<rt>わたし</rt></ruby>、<ruby>自転車<rt>じてんしゃ</rt></ruby><ruby>乗<rt>の</rt></ruby>れないんです……。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">B: Maaf ya... saya tidak bisa naik sepeda. (Digunakan untuk menolak ajakan secara sopan.)</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q24",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 9,
+      "prompt": "9. A: 準備は、もう終わりましたか？<br>B: まだ（　）。あと少しかかります。",
+      "options": [
+        "a. 終わります",
+        "b. 終わっていません",
+        "c. 終わりました",
+        "d. 終わっています"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>終<rt>お</rt></ruby>わります: akan selesai</div><div class=\"exp-row\">b. <ruby>終<rt>お</rt></ruby>わっていません: belum selesai ✓</div><div class=\"exp-row\">c. <ruby>終<rt>お</rt></ruby>わりました: sudah selesai</div><div class=\"exp-row\">d. <ruby>終<rt>お</rt></ruby>わっています: sudah dalam keadaan selesai</div><div class=\"exp-divider\"></div><div class=\"exp-row\">B: まだ<u><ruby>終<rt>お</rt></ruby>わっていません</u>。あと<ruby>少<rt>すこ</rt></ruby>しかかります。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">B: Belum selesai. Masih butuh sedikit waktu lagi. (まだ + 〜ていません.)</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q25",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 10,
+      "prompt": "10. A: 資料のこのページ（　）、コピーしてください。<br>B: わかりました。",
+      "options": [
+        "a. とか",
+        "b. しか",
+        "c. だけ",
+        "d. くらい"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">a. とか: seperti; misalnya</div><div class=\"exp-row\">b. しか: hanya (diikuti bentuk negatif)</div><div class=\"exp-row\">c. だけ: hanya; saja (diikuti bentuk positif) ✓</div><div class=\"exp-row\">d. くらい: kira-kira; sekitar</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: <ruby>資料<rt>しりょう</rt></ruby>のこのページ<u>だけ</u>、コピーしてください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">A: Tolong fotokopi halaman ini saja dari dokumen tersebut.</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q26",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 11,
+      "prompt": "11. A: あの店、いつも混んでいて、時間がかかりますよね。<br>B: ええ。でも、昨日は空いていて、10分（　）待ちませんでしたよ。",
+      "options": [
+        "a. しか",
+        "b. だけ",
+        "c. くらい",
+        "d. とか"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. しか: hanya (diikuti bentuk negatif 待ちませんでした) ✓</div><div class=\"exp-row\">b. だけ: hanya (biasanya positif)</div><div class=\"exp-row\">c. くらい: kira-kira; sekitar</div><div class=\"exp-row\">d. とか: seperti; misalnya</div><div class=\"exp-divider\"></div><div class=\"exp-row\">B: ええ。でも、<ruby>昨日<rt>きのう</rt></ruby>は<ruby>空<rt>す</rt></ruby>いていて、10<ruby>分<rt>ぷん</rt></ruby><u>しか</u><ruby>待<rt>ま</rt></ruby>ちませんでしたよ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">B: Iya. Tapi kemarin sepi, jadi saya cuma menunggu 10 menit saja. (しか + bentuk negatif.)</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q27",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 12,
+      "prompt": "12. A: かぜをひいているね、じゃ、ゆっくり休んで、（　）。<br>B: うん、ありがとう。",
+      "options": [
+        "a. よろしく",
+        "b. おだいじに",
+        "c. こちらこそ"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. よろしく: mohon bantuannya; salam</div><div class=\"exp-row\">b. おだいじに: semoga lekas sembuh ✓</div><div class=\"exp-row\">c. こちらこそ: sama-sama; justru saya yang berterima kasih</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: かぜをひいているね、じゃ、ゆっくり<ruby>休<rt>やす</rt></ruby>んで、<u>おだいじに</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">A: Kamu lagi masuk angin/flu ya, kalau begitu istirahat yang cukup, semoga lekas sembuh. (Ungkapan おだいじに dipakai untuk mendoakan orang yang sedang sakit agar cepat sembuh.)</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q28",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 13,
+      "prompt": "13. A: コーヒーと　お茶と　どちらが（　）。<br>B: お茶、お願いします。",
+      "options": [
+        "a. よろしいですか",
+        "b. おせわになりますか",
+        "c. けっこうですか"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. よろしいですか: baik / mau yang mana? (bentuk sopan いいですか) ✓</div><div class=\"exp-row\">b. おせわになりますか: ×</div><div class=\"exp-row\">c. けっこうですか: cukup? (biasanya tidak dipakai memilih dua benda)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: コーヒーとお<ruby>茶<rt>ちゃ</rt></ruby>と、どちらが<u>よろしいですか</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">A: Kopi atau teh, mana yang Anda inginkan?</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q29",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 14,
+      "prompt": "14. A: あ、手伝いましょうか。<br>B: いえいえ、大丈夫ですよ。このレポートを書いてしまうので、（　）。",
+      "options": [
+        "a. おさきにどうぞ",
+        "b. いらっしゃいませ",
+        "c. おかえりなさい"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. おさきにどうぞ: silakan duluan ✓</div><div class=\"exp-row\">b. いらっしゃいませ: selamat datang (di toko)</div><div class=\"exp-row\">c. おかえりなさい: selamat datang kembali (di rumah)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">B: このレポートを<ruby>書<rt>か</rt></ruby>いてしまうので、<u>おさきにどうぞ</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">B: Tidak usah, tidak apa-apa. Saya selesaikan laporan ini dulu, silakan pulang duluan.</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q30",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "conv",
+      "question_order": 15,
+      "prompt": "15. A: 仕事は　どうですか。<br>B: 仕事は　ちょっと　大変ですが、（　）。",
+      "options": [
+        "a. 勉強になりました。",
+        "b. おひさしぶりですね",
+        "c. すごく　忙しいです"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>勉強<rt>べんきょう</rt></ruby>になりました: menjadi pengalaman belajar yang berharga ✓</div><div class=\"exp-row\">b. おひさしぶりですね: lama tidak berjumpa, ya</div><div class=\"exp-row\">c. すごく<ruby>忙<rt>いそが</rt></ruby>しいです: sangat sibuk</div><div class=\"exp-divider\"></div><div class=\"exp-row\">B: <ruby>仕事<rt>しごと</rt></ruby>はちょっと<ruby>大変<rt>たいへん</rt></ruby>ですが、<u><ruby>勉強<rt>べんきょう</rt></ruby>になりました</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">B: Pekerjaannya agak berat, tapi jadi pengalaman belajar yang sangat berharga. (が menunjukkan kontras positif.)</div>",
+      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q31",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 1,
+      "prompt": "1. 何の行事について、質問していますか。",
+      "options": [
+        "a.",
+        "b.",
+        "c."
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. gambar a: perayaan Natal (membuka hadiah di dekat pohon Natal)</div><div class=\"exp-row\">b. gambar b: <ruby>成人式<rt>せいじんしき</rt></ruby> / perayaan dengan kimono ✓</div><div class=\"exp-row\">c. gambar c: <ruby>こどもの日<rt>こどものひ</rt></ruby> (hiasan baju zirah kabuto)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>何<rt>なん</rt></ruby>の<ruby>行事<rt>ぎょうじ</rt></ruby>について、<ruby>質問<rt>しつもん</rt></ruby>していますか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dengarkan audio dan pilih gambar acara/perayaan yang sesuai dengan isi pertanyaan. Pilihan yang tepat adalah gambar b.</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q31.mp3",
+      "audio_label": "Audio Q31 (Z09-05)",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_images/q31.jpg"
+    },
+    {
+      "id": "jft-2024-12-q32",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 2,
+      "prompt": "2. 何をすると言っていますか？",
+      "options": [
+        "a. 海外旅行に行く",
+        "b. 赤い飾りを飾る",
+        "c. 田舎に帰る"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>海外旅行<rt>かいがいりょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>く: pergi berwisata ke luar negeri</div><div class=\"exp-row\">b. <ruby>赤<rt>あか</rt></ruby>い<ruby>飾<rt>かざ</rt></ruby>りを<ruby>飾<rt>かざ</rt></ruby>る: menghias dengan hiasan merah</div><div class=\"exp-row\">c. <ruby>田舎<rt>いなか</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>る: pulang kampung ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>何<rt>なに</rt></ruby>をすると<ruby>言<rt>い</rt></ruby>っていますか？</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dengarkan audio untuk mengetahui rencana kegiatan pembicara. Jawaban yang sesuai adalah pulang kampung (田舎に帰る).</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q32.mp3",
+      "audio_label": "Audio Q32 (Z09-17)",
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q33",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 3,
+      "prompt": "3. 何をすると言っていますか？",
+      "options": [
+        "a. 水をかけ合う",
+        "b. パーティーをする",
+        "c. 赤い飾りを飾る"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>水<rt>みず</rt></ruby>をかけ<ruby>合<rt>あ</rt></ruby>う: saling menyiram air</div><div class=\"exp-row\">b. パーティーをする: mengadakan pesta ✓</div><div class=\"exp-row\">c. <ruby>赤<rt>あか</rt></ruby>い<ruby>飾<rt>かざ</rt></ruby>りを<ruby>飾<rt>かざ</rt></ruby>る: menghias dengan hiasan merah</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>何<rt>なに</rt></ruby>をすると<ruby>言<rt>い</rt></ruby>っていますか？</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dengarkan audio untuk mengetahui kegiatan yang akan dilakukan. Jawaban yang sesuai adalah mengadakan pesta (パーティーをする).</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q33.mp3",
+      "audio_label": "Audio Q33 (Z09-18)",
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q34",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 4,
+      "prompt": "4. 将来になりたい姿はどれですか。",
+      "options": [
+        "a.",
+        "b.",
+        "c.",
+        "d."
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. gambar a: menjadi koki sushi / bekerja di restoran ✓</div><div class=\"exp-row\">b. gambar b: menjadi guru di kelas</div><div class=\"exp-row\">c. gambar c: bersantai di tepi pantai</div><div class=\"exp-row\">d. gambar d: membuka toko/bengkel sendiri</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>将来<rt>しょうらい</rt></ruby>になりたい<ruby>姿<rt>すがた</rt></ruby>はどれですか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dengarkan audio tentang cita-cita masa depan pembicara. Pilihan yang tepat adalah gambar a.</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q34.mp3",
+      "audio_label": "Audio Q34 (Z18-04)",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_images/q34.jpg"
+    },
+    {
+      "id": "jft-2024-12-q35",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 5,
+      "prompt": "5-1. 店長は日本に来てどのぐらいですか。",
+      "options": [
+        "a. 1年",
+        "b. 5年",
+        "c. 10年"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">a. 1<ruby>年<rt>ねん</rt></ruby>: 1 tahun</div><div class=\"exp-row\">b. 5<ruby>年<rt>ねん</rt></ruby>: 5 tahun</div><div class=\"exp-row\">c. 10<ruby>年<rt>ねん</rt></ruby>: 10 tahun ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>店長<rt>てんちょう</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>てどのぐらいですか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dengarkan wawancara dengan manajer toko (店長). Lama tinggalnya di Jepang adalah 10 tahun.</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q35.mp3",
+      "audio_label": "Audio Q35–Q36 (Z18-12)",
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q36",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 6,
+      "prompt": "5-2. 店長は日本について、どう思いますか。",
+      "options": [
+        "a. きれいで楽しい",
+        "b. 便利で住みやすい",
+        "c. 寒くて汚い"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. きれいで<ruby>楽<rt>たの</rt></ruby>しい: bersih dan menyenangkan</div><div class=\"exp-row\">b. <ruby>便利<rt>べんり</rt></ruby>で<ruby>住<rt>す</rt></ruby>みやすい: praktis dan nyaman ditinggali ✓</div><div class=\"exp-row\">c. <ruby>寒<rt>さむ</rt></ruby>くて<ruby>汚<rt>きたな</rt></ruby>い: dingin dan kotor</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>店長<rt>てんちょう</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>について、どう<ruby>思<rt>おも</rt></ruby>いますか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Menurut manajer toko dalam audio, Jepang adalah negara yang praktis dan nyaman ditinggali (便利で住みやすい).</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q35.mp3",
+      "audio_label": "Audio Q35–Q36 (Z18-12)",
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q37",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 7,
+      "prompt": "6. 話の内容に関係のあるものはどれですか。",
+      "options": [
+        "a.",
+        "b.",
+        "c.",
+        "d."
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. gambar a: mendengarkan musik/video sambil duduk dengan tablet ✓</div><div class=\"exp-row\">b. gambar b: berbelanja sayuran di supermarket</div><div class=\"exp-row\">c. gambar c: menabuh drum bersama</div><div class=\"exp-row\">d. gambar d: menelepon / video call seseorang</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>話<rt>はなし</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>のあるものはどれですか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dengarkan isi percakapan dan pilih gambar yang berkaitan dengan topik tersebut. Jawaban yang sesuai adalah gambar a.</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q37.mp3",
+      "audio_label": "Audio Q37 (Z17-04)",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_images/q37.jpg"
+    },
+    {
+      "id": "jft-2024-12-q38",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 8,
+      "prompt": "7. ティアラさんは、今の日本語について、どういっていますか。",
+      "options": [
+        "a. 全然わからない",
+        "b. だいたいわかる",
+        "c. 知らないことばが多くて大変"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>全然<rt>ぜんぜん</rt></ruby>わからない: sama sekali tidak mengerti</div><div class=\"exp-row\">b. だいたいわかる: sebagian besar mengerti ✓</div><div class=\"exp-row\">c. <ruby>知<rt>し</rt></ruby>らないことばが<ruby>多<rt>おお</rt></ruby>くて<ruby>大変<rt>たいへん</rt></ruby>: banyak kata yang tidak diketahui sehingga sulit</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> ティアラさんは、<ruby>今<rt>いま</rt></ruby>の<ruby>日本語<rt>にほんご</rt></ruby>について、どういっていますか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Berdasarkan audio, Tiara-san mengatakan bahwa bahasa Jepang saat ini sebagian besar sudah ia pahami (だいたいわかる).</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q38.mp3",
+      "audio_label": "Audio Q38 (Z17-09)",
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q39",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 9,
+      "prompt": "8. どこに行けばいいですか。",
+      "options": [
+        "a. 小学校",
+        "b. 総合福祉センター",
+        "c. スーパー",
+        "d. 携帯電話のショップ"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>小学校<rt>しょうがっこう</rt></ruby>: sekolah dasar</div><div class=\"exp-row\">b. <ruby>総合福祉センター<rt>そうごうふくしせんたー</rt></ruby>: pusat kesejahteraan umum</div><div class=\"exp-row\">c. スーパー: supermarket</div><div class=\"exp-row\">d. <ruby>携帯電話<rt>けいたいでんわ</rt></ruby>のショップ: toko ponsel ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> どこに<ruby>行<rt>い</rt></ruby>けばいいですか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dengarkan petunjuk lokasi pada audio. Tempat yang harus dituju adalah toko ponsel (携帯電話のショップ).</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q39.mp3",
+      "audio_label": "Audio Q39 (Z16-20)",
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q40",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 10,
+      "prompt": "9. 何について知らせていますか。",
+      "options": [
+        "a. 火事",
+        "b. 台風",
+        "c. 津波",
+        "d. 地震"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>火事<rt>かじ</rt></ruby>: kebakaran</div><div class=\"exp-row\">b. <ruby>台風<rt>たいふう</rt></ruby>: topan; angin taifun ✓</div><div class=\"exp-row\">c. <ruby>津波<rt>つなみ</rt></ruby>: tsunami</div><div class=\"exp-row\">d. <ruby>地震<rt>じしん</rt></ruby>: gempa bumi</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>何<rt>なに</rt></ruby>について<ruby>知<rt>し</rt></ruby>らせていますか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pengumuman pada audio memberikan informasi peringatan mengenai angin topan (台風).</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q40.mp3",
+      "audio_label": "Audio Q40 (Z16-02)",
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q41",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 11,
+      "prompt": "10-1. 消火器の使い方について、説明を聞いています。最初にすることは何ですか？",
+      "options": [
+        "a.",
+        "b.",
+        "c.",
+        "d."
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. gambar a: melepas selang</div><div class=\"exp-row\">b. gambar b: menarik pin pengaman di bagian atas tabung ✓</div><div class=\"exp-row\">c. gambar c: menekan tuas</div><div class=\"exp-row\">d. gambar d: mengarahkan selang ke api</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>最初<rt>さいしょ</rt></ruby>にすることは<ruby>何<rt>なん</rt></ruby>ですか？</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Langkah pertama saat menggunakan alat pemadam api ringan (消火器) adalah menarik pin pengamannya terlebih dahulu (gambar b).</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q41.mp3",
+      "audio_label": "Audio Q41–Q42 (Z16-10)",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_images/q41.jpg"
+    },
+    {
+      "id": "jft-2024-12-q42",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 12,
+      "prompt": "10-2. どして、火の下にふんしゃしなければなりませんか？",
+      "options": [
+        "a. 火がきえるようにする",
+        "b. 水がでるようにする"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>火<rt>ひ</rt></ruby>がきえるようにする: supaya api bisa padam ✓</div><div class=\"exp-row\">b. <ruby>水<rt>みず</rt></ruby>がでるようにする: supaya air bisa keluar</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> どうして、<ruby>火<rt>ひ</rt></ruby>の<ruby>下<rt>した</rt></ruby>にふんしゃしなければなりませんか？</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Penyemprotan diarahkan ke bagian dasar/bawah api supaya sumber api bisa segera padam (火がきえるようにする).</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q41.mp3",
+      "audio_label": "Audio Q41–Q42 (Z16-10)",
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q43",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 13,
+      "prompt": "11. どんなことに気をつけますか？",
+      "options": [
+        "a. ごみを分別する",
+        "b. 部屋の電気は消す",
+        "c. 自分のストローとボトルを持ち歩く",
+        "d. お皿を洗うときは水を止める"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. ごみを<ruby>分別<rt>ぶんべつ</rt></ruby>する: memilah sampah</div><div class=\"exp-row\">b. <ruby>部屋<rt>へや</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>は<ruby>消<rt>け</rt></ruby>す: mematikan lampu kamar ✓</div><div class=\"exp-row\">c. <ruby>自分<rt>じぶん</rt></ruby>のストローとボトルを<ruby>持<rt>も</rt></ruby>ち<ruby>歩<rt>ある</rt></ruby>く: membawa sedotan dan botol sendiri</div><div class=\"exp-row\">d. お<ruby>皿<rt>さら</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>うときは<ruby>水<rt>みず</rt></ruby>を<ruby>止<rt>と</rt></ruby>める: mematikan air saat mencuci piring</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> どんなことに<ruby>気<rt>き</rt></ruby>をつけますか？</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Hal yang perlu diperhatikan menurut pembicara dalam audio adalah mematikan lampu kamar (部屋の電気は消す).</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q43.mp3",
+      "audio_label": "Audio Q43 (Z15-04)",
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q44",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 14,
+      "prompt": "12. ペットボトルは、どうやって捨てますか。",
+      "options": [
+        "a.",
+        "b.",
+        "c."
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">a. gambar a: dibuang utuh bersama tutup dan label pada hari Rabu</div><div class=\"exp-row\">b. gambar b: botol dibuang Senin/Kamis, tutup dan label dibuang hari Rabu</div><div class=\"exp-row\">c. gambar c: botol dibuang hari Rabu, tutup dan label dilepas lalu dibuang Senin/Kamis ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> ペットボトルは、どうやって<ruby>捨<rt>す</rt></ruby>てますか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Botol PET dibuang terpisah: bagian botol dibuang hari Rabu, sedangkan tutup dan labelnya dilepas lalu dibuang pada hari Senin/Kamis (gambar c).</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q44.mp3",
+      "audio_label": "Audio Q44 (Z15-10)",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_images/q44.jpg"
+    },
+    {
+      "id": "jft-2024-12-q45",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "listening",
+      "question_order": 15,
+      "prompt": "13. 銀行のATMでお金をおろそうとしています。最後にすることは何ですか。",
+      "options": [
+        "a.",
+        "b.",
+        "c.",
+        "d."
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. gambar a: memasukkan kartu ke mesin ATM</div><div class=\"exp-row\">b. gambar b: memilih perlu/tidaknya struk transaksi (ご利用明細) ✓</div><div class=\"exp-row\">c. gambar c: memilih penukaran uang pecahan</div><div class=\"exp-row\">d. gambar d: memasukkan nominal uang yang ingin ditarik</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>最後<rt>さいご</rt></ruby>にすることは<ruby>何<rt>なん</rt></ruby>ですか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Langkah terakhir pada layar ATM sebelum transaksi selesai adalah memilih apakah memerlukan struk transaksi (ご利用明細) atau tidak (gambar b).</div>",
+      "mondai_header": "聴解 (Listening Comprehension)",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q45.mp3",
+      "audio_label": "Audio Q45 (Z14-05)",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_images/q45.jpg"
+    },
+    {
+      "id": "jft-2024-12-q46",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 1,
+      "prompt": "<div style=\"background:var(--bg-soft,#f4f7f5);border:1px solid var(--border,#dce3df);border-radius:10px;padding:12px 14px;margin:8px 0 12px;line-height:1.8;\">なおとさん、<br><br>急に 部長は本社に 行かせました。午後の 会議に 使うしりょうを じゅんびしなくてはいけないんですが、もう時間がなくて、まだやっていません。なおとさん、それをコピーしてくれませんか。できなければ、受付の マリーさんに たのんでみてください。めいわくを かけて、すみません。夕方まで本社に いるかもしれません。3時間までに、まだ ここにもどって来なければ、会議に けっせきします。じゃ、お願いします。(＞人＜;)<br><br>ゆこ</div>1. ゆこさんが していない ことは どれですか。",
+      "options": [
+        "a. 今日は 早退したことです。",
+        "b. 2時間に ここにもどって来たら、会議に出ることです。",
+        "c. なおとさんに しりょうを コピーさせたことです。"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>今日<rt>きょう</rt></ruby>は<ruby>早退<rt>そうたい</rt></ruby>したことです: pulang lebih awal hari ini ✓</div><div class=\"exp-row\">b. 2<ruby>時間<rt>じかん</rt></ruby>にここにもどって<ruby>来<rt>き</rt></ruby>たら、<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>出<rt>で</rt></ruby>ることです: kalau kembali dalam 2 jam, ikut rapat</div><div class=\"exp-row\">c. なおとさんにしりょうをコピーさせたことです: meminta Naoto-san memfotokopi dokumen</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「<ruby>急<rt>きゅう</rt></ruby>に<ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>本社<rt>ほんしゃ</rt></ruby>に<ruby>行<rt>い</rt></ruby>かせました。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Yuko pergi ke kantor pusat atas perintah kepala bagian, bukan pulang lebih awal (早退). Jadi pernyataan a yang tidak dilakukan Yuko.</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q47",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 2,
+      "prompt": "<div style=\"background:var(--bg-soft,#f4f7f5);border:1px solid var(--border,#dce3df);border-radius:10px;padding:12px 14px;margin:8px 0 12px;line-height:1.8;\">昨日、私は はじめて 日本語の 試験を 受けました。試験の名前は「日本語能力試験」です。レベルは N5、N4、N3、N2、N1 があって、いちばん やさしいのは N5 で、いちばん難しいのは N1 です。私が受けたレベルは N4 でした。質問は たくさん 答えられましたから、あまり 難しくなかったと 思っています。毎日 いっしょけんめいに 勉強しているので、試験にごうかくするかどうか 心配していません。</div>2. 私は 昨日の試験について、どう思っていますか。",
+      "options": [
+        "a. よく 試験を じゅんびしていますから、安心しました。",
+        "b. 試験は ぜんぜん 簡単じゃありませんでした。",
+        "c. 試験の しっぱいすることに 不安してしまいました。"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. よく<ruby>試験<rt>しけん</rt></ruby>をじゅんびしていますから、<ruby>安心<rt>あんしん</rt></ruby>しました: merasa tenang karena sudah mempersiapkan ujian dengan baik ✓</div><div class=\"exp-row\">b. <ruby>試験<rt>しけん</rt></ruby>はぜんぜん<ruby>簡単<rt>かんたん</rt></ruby>じゃありませんでした: ujiannya sama sekali tidak mudah</div><div class=\"exp-row\">c. <ruby>試験<rt>しけん</rt></ruby>のしっぱいすることに<ruby>不安<rt>ふあん</rt></ruby>してしまいました: merasa cemas akan gagal</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「<ruby>毎日<rt>まいにち</rt></ruby>いっしょけんめいに<ruby>勉強<rt>べんきょう</rt></ruby>しているので、<ruby>試験<rt>しけん</rt></ruby>にごうかくするかどうか<ruby>心配<rt>しんぱい</rt></ruby>していません。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Karena belajar dengan sungguh-sungguh setiap hari, penulis merasa tenang dan tidak khawatir soal kelulusannya.</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q48",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 3,
+      "prompt": "<div style=\"background:var(--bg-soft,#f4f7f5);border:1px solid var(--border,#dce3df);border-radius:10px;padding:12px 14px;margin:8px 0 12px;line-height:1.8;\">インドネシアには きせつが 二つありますが、日本に 四つ あります。インドネシアのきせつは うきと かんきが あります。かんきより うきのほうが 好きです。今は もう一年 日本に 住んでいますから、大好きな きせつが かわったと 思っていました。<br><br>それは こうようの きせつです。毎日 涼しいし、けしきもきれいだし、このきせつの 食べ物も おいしいです。ときどき 雨が降っても、ずっと好きです。</div>3. 私は 日本に 来てから、どんな きせつが 好きに なりましたか。",
+      "options": [
+        "a. うき",
+        "b. はる",
+        "c. あき"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">a. うき: musim hujan (<ruby>雨季<rt>うき</rt></ruby>)</div><div class=\"exp-row\">b. はる: musim semi (<ruby>春<rt>はる</rt></ruby>)</div><div class=\"exp-row\">c. あき: musim gugur (<ruby>秋<rt>あき</rt></ruby>) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「それは<u>こうよう</u>のきせつです。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Musim daun berubah warna merah/kuning (紅葉 / こうよう) adalah ciri khas musim gugur (あき).</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q49",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 4,
+      "prompt": "<div style=\"text-align:center;margin:10px 0;\"><img src=\"https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_images/q49_library.jpg\" style=\"max-width:100%;border-radius:10px;\" alt=\"\"></div>4-1. どのぐらい借りられますか？",
+      "options": [
+        "a. 13日間",
+        "b. 14日間",
+        "c. 15日間",
+        "d. 16日間"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">a. 13<ruby>日間<rt>にちかん</rt></ruby>: 13 hari</div><div class=\"exp-row\">b. 14<ruby>日間<rt>にちかん</rt></ruby>: 14 hari</div><div class=\"exp-row\">c. 15<ruby>日間<rt>にちかん</rt></ruby>: 15 hari ✓</div><div class=\"exp-row\">d. 16<ruby>日間<rt>にちかん</rt></ruby>: 16 hari</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「・15にちかん、かりることができます。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pada bagian 〇かりるとき tertulis jelas bahwa buku/barang dapat dipinjam selama 15 hari.</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q50",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 5,
+      "prompt": "<div style=\"text-align:center;margin:10px 0;\"><img src=\"https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_images/q49_library.jpg\" style=\"max-width:100%;border-radius:10px;\" alt=\"\"></div>4-2. 返す日がおくれるときは、どうしますか。",
+      "options": [
+        "a. 図書館にメールする",
+        "b. 図書館に電話する",
+        "c. 図書館に行く",
+        "d. 何もしない"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>図書館<rt>としょかん</rt></ruby>にメールする: mengirim email ke perpustakaan</div><div class=\"exp-row\">b. <ruby>図書館<rt>としょかん</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>する: menelepon perpustakaan ✓</div><div class=\"exp-row\">c. <ruby>図書館<rt>としょかん</rt></ruby>に<ruby>行<rt>い</rt></ruby>く: pergi ke perpustakaan</div><div class=\"exp-row\">d. <ruby>何<rt>なに</rt></ruby>もしない: tidak melakukan apa-apa</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「かえす ひが おくれるときは としょかんに <u>でんわして</u> ください。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Jika terlambat mengembalikan, peminjam diminta untuk menelepon perpustakaan (図書館に電話する).</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q51",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 6,
+      "prompt": "<div style=\"background:var(--bg-soft,#f4f7f5);border:1px solid var(--border,#dce3df);border-radius:10px;padding:12px 14px;margin:8px 0 12px;line-height:1.8;\">日曜日はお菓子工場を見学します。9時10分にさくら川駅西口に集まってください。おくれないように来てください。見学のときは、写真をとってもかまいませんが、カメラを忘れたりなくしたりする人が多いので、注意してください。質問をしたりメモをとったりしてもかまいませんが、説明を聞くときはしずかに聞きましょう。また、見学の後、お菓子を食べさせてもらえますが、のこったお菓子やごみは、かならず持って帰るようにしてください。</div>5. 工場見学で、してはいけないことは何ですか？",
+      "options": [
+        "a. 写真をとる",
+        "b. 質問をする",
+        "c. 大きい声で話す",
+        "d. お菓子を食べる"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>写真<rt>しゃしん</rt></ruby>をとる: mengambil foto (diperbolehkan)</div><div class=\"exp-row\">b. <ruby>質問<rt>しつもん</rt></ruby>をする: bertanya (diperbolehkan)</div><div class=\"exp-row\">c. <ruby>大<rt>おお</rt></ruby>きい<ruby>声<rt>こえ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>す: berbicara dengan suara keras ✓</div><div class=\"exp-row\">d. お<ruby>菓子<rt>かし</rt></ruby>を<ruby>食<rt>た</rt></ruby>べる: makan kue (diperbolehkan setelah kunjungan)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「<ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くときは<u>しずかに<ruby>聞<rt>き</rt></ruby>きましょう</u>。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat mendengarkan penjelasan harus tenang, sehingga berbicara dengan suara keras tidak diperbolehkan.</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q52",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 7,
+      "prompt": "<div style=\"background:var(--bg-soft,#f4f7f5);border:1px solid var(--border,#dce3df);border-radius:10px;padding:12px 14px;margin:8px 0 12px;line-height:1.8;\">山本さんへ<br><br>先週のお花見では大変ありがとうございました。はじめて日本の桜を見ましたが、上野公園の桜はとてもきれいで、忘れることができません。写真もたくさんとったので、できたらお送りします。また、山本さんが作ってくれたお弁当もとてもおいしかったです。特に卵焼きがおいしかったので、今度、作り方を教えてくださいませんか。来月の山登りも楽しみですね。あした、図書館で山のガイドブックを借りるつもりです。おすすめの本があったら教えてくださいね。<br><br>王レイ</div>6-1. 王さんはあした、何をしますか？",
+      "options": [
+        "a. 山本さんに卵焼きの作り方を教える",
+        "b. 山登りのガイドブックを借りる",
+        "c. 上野公園で桜を見る",
+        "d. 山登りに行く"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>山本<rt>やまもと</rt></ruby>さんに<ruby>卵焼<rt>たまごや</rt></ruby>きの<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を<ruby>教<rt>おし</rt></ruby>える: mengajari Yamamoto-san cara membuat tamagoyaki</div><div class=\"exp-row\">b. <ruby>山登<rt>やまのぼ</rt></ruby>りのガイドブックを<ruby>借<rt>か</rt></ruby>りる: meminjam buku panduan mendaki gunung ✓</div><div class=\"exp-row\">c. <ruby>上野公園<rt>うえのこうえん</rt></ruby>で<ruby>桜<rt>さくら</rt></ruby>を<ruby>見<rt>み</rt></ruby>る: melihat bunga sakura di Taman Ueno</div><div class=\"exp-row\">d. <ruby>山登<rt>やまのぼ</rt></ruby>りに<ruby>行<rt>い</rt></ruby>く: pergi mendaki gunung</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「あした、<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>山<rt>やま</rt></ruby>のガイドブックを<u><ruby>借<rt>か</rt></ruby>りるつもりです</u>。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Besok Ou-san berencana meminjam buku panduan gunung di perpustakaan.</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q53",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 8,
+      "prompt": "<div style=\"background:var(--bg-soft,#f4f7f5);border:1px solid var(--border,#dce3df);border-radius:10px;padding:12px 14px;margin:8px 0 12px;line-height:1.8;\">山本さんへ<br><br>先週のお花見では大変ありがとうございました。はじめて日本の桜を見ましたが、上野公園の桜はとてもきれいで、忘れることができません。写真もたくさんとったので、できたらお送りします。また、山本さんが作ってくれたお弁当もとてもおいしかったです。特に卵焼きがおいしかったので、今度、作り方を教えてくださいませんか。来月の山登りも楽しみですね。あした、図書館で山のガイドブックを借りるつもりです。おすすめの本があったら教えてくださいね。<br><br>王レイ</div>6-2. 王さんはどうして、上野公園の桜を忘れることができませんか。",
+      "options": [
+        "a. 桜がとてもきれいです。",
+        "b. 山本さんが作ったお弁当がおいしかったです。",
+        "c. 花見でたくさん花を見ました。",
+        "d. 山登りに行くことです。"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>桜<rt>さくら</rt></ruby>がとてもきれいです: karena bunga sakuranya sangat indah ✓</div><div class=\"exp-row\">b. <ruby>山本<rt>やまもと</rt></ruby>さんが<ruby>作<rt>つく</rt></ruby>ったお<ruby>弁当<rt>べんとう</rt></ruby>がおいしかったです: karena bekal buatan Yamamoto-san enak</div><div class=\"exp-row\">c. <ruby>花見<rt>はなみ</rt></ruby>でたくさん<ruby>花<rt>はな</rt></ruby>を<ruby>見<rt>み</rt></ruby>ました: karena melihat banyak bunga saat hanami</div><div class=\"exp-row\">d. <ruby>山登<rt>やまのぼ</rt></ruby>りに<ruby>行<rt>い</rt></ruby>くことです: karena akan pergi mendaki gunung</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「<ruby>上野公園<rt>うえのこうえん</rt></ruby>の<ruby>桜<rt>さくら</rt></ruby>は<u>とてもきれいで</u>、<ruby>忘<rt>わす</rt></ruby>れることができません。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Alasan Ou-san tidak bisa melupakan sakura di Taman Ueno adalah karena bunganya sangat indah.</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q54",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 9,
+      "prompt": "<div style=\"background:var(--bg-soft,#f4f7f5);border:1px solid var(--border,#dce3df);border-radius:10px;padding:12px 14px;margin:8px 0 12px;line-height:1.8;\">富士山の一番上まで登ったことがありますか。富士山は3776メートルですが、そこには神社があります。富士山に登った人は、まず神社へ行って、神様にあいさつをします。神社の隣には、小さな建物があって、富士山に登った人はそこに泊まることができます。お風呂はありません。また食堂ではカレーやそばを食べることができます。小さな店もあって、お土産を買うことができます。それから、郵便局もあって、手紙を出すことができます。</div>7. 富士山の一番上で、できないことは何ですか？",
+      "options": [
+        "a. 買い物をすること",
+        "b. はがきを送ること",
+        "c. 食事をすること",
+        "d. 体を洗うこと"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>をすること: berbelanja (bisa di toko kecil)</div><div class=\"exp-row\">b. はがきを<ruby>送<rt>おく</rt></ruby>ること: mengirim kartu pos/surat (bisa di kantor pos)</div><div class=\"exp-row\">c. <ruby>食事<rt>しょくじ</rt></ruby>をすること: makan (bisa di kantin)</div><div class=\"exp-row\">d. <ruby>体<rt>からだ</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>うこと: mandi / membersihkan badan ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「お<ruby>風呂<rt>ふろ</rt></ruby>は<u>ありません</u>。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Di puncak Gunung Fuji tidak ada pemandian (お風呂), sehingga tidak bisa mandi/membersihkan badan.</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q55",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 10,
+      "prompt": "<div style=\"background:var(--bg-soft,#f4f7f5);border:1px solid var(--border,#dce3df);border-radius:10px;padding:12px 14px;margin:8px 0 12px;line-height:1.8;\">今週の連休は 家族と いっしょにキャンプに行った。ふじさんの 近くで、にはく 三日だった。じゅんびが ちょっと 大変だったが、楽しかった。父と 妹は テントのじゅんびを した。母は 食べ物、飲み物、服の じゅんびをした。僕は退院したばかりなので、みんなのじゅんびを 手伝えなかった。体がちょっと 弱いけど、父は キャンプに行かせて、家族と キャンプの楽しさの写真や ビデオを とった。</div>8. 僕は どうして みんなの じゅんびを 手伝えなくなりましたか。",
+      "options": [
+        "a. お父さんが キャンプに 行かせませんでした。",
+        "b. 病気が なおった ばかりです。",
+        "c. 家族が できるだけ キャンプの じゅんびを よくしましたから。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. お<ruby>父<rt>とう</rt></ruby>さんがキャンプに<ruby>行<rt>い</rt></ruby>かせませんでした: ayah tidak mengizinkan ikut berkemah</div><div class=\"exp-row\">b. <ruby>病気<rt>びょうき</rt></ruby>がなおったばかりです: baru saja sembuh dari sakit ✓</div><div class=\"exp-row\">c. <ruby>家族<rt>かぞく</rt></ruby>ができるだけキャンプのじゅんびをよくしましたから: karena keluarga menyiapkan perkemahan dengan baik</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「<ruby>僕<rt>ぼく</rt></ruby>は<u><ruby>退院<rt>たいいん</rt></ruby>したばかり</u>なので、みんなのじゅんびを<ruby>手伝<rt>てつだ</rt></ruby>えなかった。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">退院したばかり artinya baru saja keluar dari rumah sakit (baru sembuh dari sakit), sehingga tidak bisa membantu persiapan.</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q56",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 11,
+      "prompt": "<div style=\"text-align:center;margin:10px 0;\"><img src=\"https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_images/q54_sign.jpg\" style=\"max-width:100%;border-radius:10px;\" alt=\"\"></div>9. どんな意味ですか？",
+      "options": [
+        "a. 食べ物と飲み物を買ってはいけない",
+        "b. 食べ物と飲み物を持って来てはいけない",
+        "c. 食べ物と飲み物を捨ててはいけない"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>と<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を<ruby>買<rt>か</rt></ruby>ってはいけない: tidak boleh membeli makanan dan minuman</div><div class=\"exp-row\">b. <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>と<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>来<rt>き</rt></ruby>てはいけない: tidak boleh membawa makanan dan minuman ✓</div><div class=\"exp-row\">c. <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>と<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を<ruby>捨<rt>す</rt></ruby>ててはいけない: tidak boleh membuang makanan dan minuman</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk tanda:</strong> 「<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>、<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>の<u><ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>み</u>はご<ruby>遠慮<rt>えんりょ</rt></ruby>ください」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">持ち込み artinya membawa masuk barang dari luar, dan ご遠慮ください adalah larangan sopan, sehingga artinya dilarang membawa makanan dan minuman.</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q57",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 12,
+      "prompt": "<div style=\"text-align:center;margin:10px 0;\"><img src=\"https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_images/q55_sns.jpg\" style=\"max-width:100%;border-radius:10px;\" alt=\"\"></div>10-1. ダニエルさんは何を食べましたか？",
+      "options": [
+        "a. カレーとサテー",
+        "b. 焼き鳥とお好み焼き",
+        "c. たこ焼きとからあげ"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. カレーとサテー: kari dan sate ✓</div><div class=\"exp-row\">b. <ruby>焼<rt>や</rt></ruby>き<ruby>鳥<rt>とり</rt></ruby>とお<ruby>好<rt>この</rt></ruby>み<ruby>焼<rt>や</rt></ruby>き: yakitori dan okonomiyaki</div><div class=\"exp-row\">c. たこ<ruby>焼<rt>や</rt></ruby>きとからあげ: takoyaki dan karaage</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「バングラデシュの<u>カレー</u>とインドネシアの<u>サテー</u>を<ruby>食<rt>た</rt></ruby>べました。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Di unggahan SNS-nya, Daniel menulis bahwa ia makan kari Bangladesh dan sate Indonesia.</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q58",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 13,
+      "prompt": "<div style=\"text-align:center;margin:10px 0;\"><img src=\"https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_images/q55_sns.jpg\" style=\"max-width:100%;border-radius:10px;\" alt=\"\"></div>10-2. ステージでは何をやっていましたか？",
+      "options": [
+        "a. カラオケ大会やゲーム大会",
+        "b. パフォーマンス",
+        "c. バンブーダンス"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. カラオケ<ruby>大会<rt>たいかい</rt></ruby>やゲーム<ruby>大会<rt>たいかい</rt></ruby>: lomba karaoke dan lomba permainan ✓</div><div class=\"exp-row\">b. パフォーマンス: pertunjukan umum</div><div class=\"exp-row\">c. バンブーダンス: tari bambu</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「ステージでは、<u>カラオケ<ruby>大会<rt>たいかい</rt></ruby>やゲーム<ruby>大会<rt>たいかい</rt></ruby></u>などがありました。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tertulis jelas bahwa di panggung diadakan lomba karaoke, lomba permainan, dan acara lainnya.</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q59",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 14,
+      "prompt": "<div style=\"text-align:center;margin:10px 0;\"><img src=\"https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_images/q57_bousai.jpg\" style=\"max-width:100%;border-radius:10px;\" alt=\"\"></div>11. 防災訓練は何をしますか？",
+      "options": [
+        "a. さくら小学校校庭でそうじします",
+        "b. 避難所をたてる",
+        "c. 通訳練習をします",
+        "d. 消火訓練をします"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">a. さくら<ruby>小学校校庭<rt>しょうがっこうこうてい</rt></ruby>でそうじします: bersih-bersih di halaman SD Sakura</div><div class=\"exp-row\">b. <ruby>避難所<rt>ひなんじょ</rt></ruby>をたてる: mendirikan tempat pengungsian</div><div class=\"exp-row\">c. <ruby>通訳練習<rt>つうやくれんしゅう</rt></ruby>をします: latihan menerjemahkan</div><div class=\"exp-row\">d. <ruby>消火訓練<rt>しょうかくんれん</rt></ruby>をします: latihan memadamkan api ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk poster:</strong> 「【<ruby>訓練内容<rt>くんれんないよう</rt></ruby>】<ruby>通報訓練<rt>つうほうくんれん</rt></ruby>・<ruby>避難訓練<rt>ひなんくんれん</rt></ruby>・<u><ruby>消火訓練<rt>しょうかくんれん</rt></ruby></u>・AED<ruby>訓練<rt>くんれん</rt></ruby>など」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Salah satu kegiatan yang tertulis dalam isi pelatihan bencana adalah latihan pemadaman api (消火訓練).</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "jft-2024-12-q60",
+      "exam_format": "jft-basic",
+      "session": "2024-12",
+      "section_id": "reading",
+      "question_order": 15,
+      "prompt": "<div style=\"text-align:center;margin:10px 0;\"><img src=\"https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_images/q58_board.jpg\" style=\"max-width:100%;border-radius:10px;\" alt=\"\"></div>12. この案内板から、わかることは何ですか。",
+      "options": [
+        "a. 自転車を借りることができます。",
+        "b. インドネシア料理があります。",
+        "c. 公園に行くことができません。",
+        "d. 自動車を借りることができます。"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">a. <ruby>自転車<rt>じてんしゃ</rt></ruby>を<ruby>借<rt>か</rt></ruby>りることができます: bisa menyewa sepeda ✓</div><div class=\"exp-row\">b. インドネシア<ruby>料理<rt>りょうり</rt></ruby>があります: tersedia masakan Indonesia</div><div class=\"exp-row\">c. <ruby>公園<rt>こうえん</rt></ruby>に<ruby>行<rt>い</rt></ruby>くことができません: tidak bisa pergi ke taman</div><div class=\"exp-row\">d. <ruby>自動車<rt>じどうしゃ</rt></ruby>を<ruby>借<rt>か</rt></ruby>りることができます: bisa menyewa mobil</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Petunjuk papan:</strong> 「<ruby>観光案内所<rt>かんこうあんないじょ</rt></ruby>・<u>レンタサイクル</u>」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">レンタサイクル (rental cycle) artinya penyewaan sepeda, sehingga pengunjung bisa menyewa sepeda di tempat tersebut.</div>",
+      "mondai_header": "読解 (Reading Comprehension)",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    }
+  ]
+}
