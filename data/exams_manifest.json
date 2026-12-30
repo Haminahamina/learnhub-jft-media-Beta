@@ -1,0 +1,13 @@
+{
+  "updated": "2026-12-30",
+  "exams": {
+    "jft-basic:dasar-1": {
+      "url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/data/jft_basic_dasar_1.json",
+      "v": 1
+    },
+    "jft-basic:dasar-2": {
+      "url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/data/jft_basic_dasar_2.json",
+      "v": 3
+    }
+  }
+}
