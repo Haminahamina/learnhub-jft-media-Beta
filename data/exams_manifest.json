@@ -9,5 +9,15 @@
       "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jft_basic_dasar_2.json",
       "v": 3
     }
+  },
+  "kotoba": {
+    "mnn1": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/kotoba_mnn1.json",
+      "v": 1
+    },
+    "mnn2": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/kotoba_mnn2.json",
+      "v": 1
+    }
   }
 }
