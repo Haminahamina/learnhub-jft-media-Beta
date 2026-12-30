@@ -1,0 +1,2135 @@
+{
+  "version": 1,
+  "exam_format": "jlpt-n2",
+  "session": "2010-07",
+  "questions": [
+    {
+      "id": "n2_1007_m1",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 1,
+      "prompt": "これからも様々な国との<u>相互</u>理解を深めていこうと思う。",
+      "options": [
+        "1. しょうご",
+        "2. しょうごう",
+        "3. そうご",
+        "4. そうごう"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. しょうご: <ruby>正午<rt>しょうご</rt></ruby> (tengah hari)</div><div class=\"exp-row\">2. しょうごう: <ruby>照合<rt>しょうごう</rt></ruby> (pencocokan)</div><div class=\"exp-row\">3. そうご: <ruby>相互<rt>そうご</rt></ruby> (saling; timbal balik) ✓</div><div class=\"exp-row\">4. そうごう: <ruby>総合<rt>そうごう</rt></ruby> (menyeluruh; komprehensif)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">これからも様々な国との<u><ruby>相互<rt>そうご</rt></ruby></u><ruby>理解<rt>りかい</rt></ruby>を深めていこうと思う。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ke depannya saya ingin terus memperdalam saling pengertian dengan berbagai negara.</div>",
+      "mondai_header": "問題1 ＿＿＿の言葉の読み方として最もよいものを、1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m2",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 2,
+      "prompt": "この料理は<u>辛くて</u>食べられない。",
+      "options": [
+        "1. からくて",
+        "2. くさくて",
+        "3. にがくて",
+        "4. しぶくて"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. からくて: <ruby>辛<rt>から</rt></ruby>くて (pedas) ✓</div><div class=\"exp-row\">2. くさくて: <ruby>臭<rt>くさ</rt></ruby>くて (bau busuk)</div><div class=\"exp-row\">3. にがくて: <ruby>苦<rt>にが</rt></ruby>くて (pahit)</div><div class=\"exp-row\">4. しぶくて: <ruby>渋<rt>しぶ</rt></ruby>くて (sepat)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この<ruby>料理<rt>りょうり</rt></ruby>は<u><ruby>辛<rt>から</rt></ruby>くて</u>食べられない。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Masakan ini terlalu pedas sehingga tidak bisa dimakan.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m3",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 3,
+      "prompt": "晴れている日は、この山頂からすばらしい<u>景色</u>が見える。",
+      "options": [
+        "1. けいしき",
+        "2. けしき",
+        "3. けいいろ",
+        "4. けいろ"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. けいしき: <ruby>形式<rt>けいしき</rt></ruby> (format; bentuk)</div><div class=\"exp-row\">2. けしき: <ruby>景色<rt>けしき</rt></ruby> (pemandangan) ✓</div><div class=\"exp-row\">3. けいいろ: ×</div><div class=\"exp-row\">4. けいろ: <ruby>経路<rt>けいろ</rt></ruby> (rute; jalur)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">晴れている日は、この<ruby>山頂<rt>さんちょう</rt></ruby>からすばらしい<u><ruby>景色<rt>けしき</rt></ruby></u>が見える。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pada hari cerah, dari puncak gunung ini terlihat pemandangan yang luar biasa.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m4",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 4,
+      "prompt": "このお金は、何かあったときに<u>備えて</u>残しておこう。",
+      "options": [
+        "1. ととのえて",
+        "2. たくわえて",
+        "3. かかえて",
+        "4. そなえて"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. ととのえて: <ruby>整<rt>ととの</rt></ruby>えて (merapikan; menyiapkan)</div><div class=\"exp-row\">2. たくわえて: <ruby>蓄<rt>たくわ</rt></ruby>えて (menabung; menyimpan)</div><div class=\"exp-row\">3. かかえて: <ruby>抱<rt>かか</rt></ruby>えて (memeluk; menanggung)</div><div class=\"exp-row\">4. そなえて: <ruby>備<rt>そな</rt></ruby>えて (bersiap-siaga; berjaga-jaga) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">このお金は、何かあったときに<u><ruby>備<rt>そな</rt></ruby>えて</u>残しておこう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Mari sisihkan uang ini sebagai persediaan kalau terjadi sesuatu.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m5",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 5,
+      "prompt": "今から、<u>防災</u>訓練を行います。",
+      "options": [
+        "1. ぼうえん",
+        "2. ぼうさい",
+        "3. ほうえん",
+        "4. ほうさい"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. ぼうえん: ×</div><div class=\"exp-row\">2. ぼうさい: <ruby>防災<rt>ぼうさい</rt></ruby> (pencegahan bencana) ✓</div><div class=\"exp-row\">3. ほうえん: <ruby>望遠<rt>ぼうえん</rt></ruby> (<ruby>望遠鏡<rt>ぼうえんきょう</rt></ruby>)</div><div class=\"exp-row\">4. ほうさい: ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\">今から、<u><ruby>防災<rt>ぼうさい</rt></ruby></u><ruby>訓練<rt>くんれん</rt></ruby>を行います。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Mulai sekarang, kita akan melaksanakan latihan pencegahan bencana.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m6",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 6,
+      "prompt": "彼はとても<u>れいぎ</u>正しいです。",
+      "options": [
+        "1. 札義",
+        "2. 札儀",
+        "3. 礼義",
+        "4. 礼儀"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. 札義: × (kanji <ruby>札<rt>ふだ</rt></ruby> = label/uang kertas)</div><div class=\"exp-row\">2. 札儀: ×</div><div class=\"exp-row\">3. 礼義: × (yang tepat adalah <ruby>儀<rt>ぎ</rt></ruby>)</div><div class=\"exp-row\">4. <ruby>礼儀<rt>れいぎ</rt></ruby>: sopan santun; tata krama ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">彼はとても<u><ruby>礼儀<rt>れいぎ</rt></ruby></u>正しいです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dia sangat sopan santun dan bertata krama baik.</div>",
+      "mondai_header": "問題2 ＿＿＿の言葉を漢字で書くとき、最もよいものを1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m7",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 7,
+      "prompt": "彼は苦労を重ねて、社長にまで<u>しゅっせ</u>した。",
+      "options": [
+        "1. 出成",
+        "2. 出世",
+        "3. 昇成",
+        "4. 昇世"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 出成: ×</div><div class=\"exp-row\">2. <ruby>出世<rt>しゅっせ</rt></ruby>: sukses dalam karier; naik jabatan ✓</div><div class=\"exp-row\">3. 昇成: ×</div><div class=\"exp-row\">4. 昇世: ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\">彼は<ruby>苦労<rt>くろう</rt></ruby>を重ねて、社長にまで<u><ruby>出世<rt>しゅっせ</rt></ruby></u>した。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Setelah melalui banyak kerja keras, ia berhasil meniti karier hingga menjadi direktur utama.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m8",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 8,
+      "prompt": "この店は<u>でんとう</u>の味を守り続けている。",
+      "options": [
+        "1. 伝授",
+        "2. 伝承",
+        "3. 伝統",
+        "4. 伝達"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>伝授<rt>でんじゅ</rt></ruby>: mengajarkan/mewariskan ilmu rahasia</div><div class=\"exp-row\">2. <ruby>伝承<rt>でんしょう</rt></ruby>: pewarisan lisan/tradisi turun-temurun</div><div class=\"exp-row\">3. <ruby>伝統<rt>でんとう</rt></ruby>: tradisi ✓</div><div class=\"exp-row\">4. <ruby>伝達<rt>でんたつ</rt></ruby>: penyampaian pesan/informasi</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この店は<u><ruby>伝統<rt>でんとう</rt></ruby></u>の味を守り続けている。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Toko ini terus menjaga cita rasa tradisionalnya.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m9",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 9,
+      "prompt": "そんなに<u>あせらなくても</u>大丈夫ですよ。",
+      "options": [
+        "1. 焦らなくても",
+        "2. 騒らなくても",
+        "3. 競らなくても",
+        "4. 暴らなくても"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>焦<rt>あせ</rt></ruby>らなくても: tidak perlu terburu-buru/panik ✓</div><div class=\"exp-row\">2. 騒らなくても: × (<ruby>騒<rt>さわ</rt></ruby>ぐ = membuat gaduh)</div><div class=\"exp-row\">3. 競らなくても: × (<ruby>競<rt>きそ</rt></ruby>う = bersaing)</div><div class=\"exp-row\">4. 暴らなくても: × (<ruby>暴<rt>あば</rt></ruby>れる = mengamuk)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">そんなに<u><ruby>焦<rt>あせ</rt></ruby>らなくても</u>大丈夫ですよ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tidak perlu terlalu terburu-buru/panik seperti itu, tidak apa-apa.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m10",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 10,
+      "prompt": "大学に入学してから、一人で<u>くらして</u>います。",
+      "options": [
+        "1. 幕らして",
+        "2. 募らして",
+        "3. 暮らして",
+        "4. 墓らして"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 幕らして: × (<ruby>幕<rt>まく</rt></ruby> = tirai)</div><div class=\"exp-row\">2. 募らして: × (<ruby>募<rt>つの</rt></ruby>る = merekrut; makin kuat)</div><div class=\"exp-row\">3. <ruby>暮<rt>く</rt></ruby>らして: menjalani hidup; tinggal ✓</div><div class=\"exp-row\">4. 墓らして: × (<ruby>墓<rt>はか</rt></ruby> = kuburan)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">大学に入学してから、一人で<u><ruby>暮<rt>く</rt></ruby>らして</u>います。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Sejak masuk universitas, saya tinggal/hidup sendiri.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m11",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 11,
+      "prompt": "今日の講演のテーマは、教育の（　）問題についてです。",
+      "options": [
+        "1. 諸",
+        "2. 複",
+        "3. 雑",
+        "4. 類"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>諸<rt>しょ</rt></ruby>: berbagai (<ruby>諸問題<rt>しょもんだい</rt></ruby> = berbagai masalah) ✓</div><div class=\"exp-row\">2. <ruby>複<rt>ふく</rt></ruby>: ganda; jamak</div><div class=\"exp-row\">3. <ruby>雑<rt>ざつ</rt></ruby>: campur aduk; kasar</div><div class=\"exp-row\">4. <ruby>類<rt>るい</rt></ruby>: jenis; kategori</div><div class=\"exp-divider\"></div><div class=\"exp-row\">今日の<ruby>講演<rt>こうえん</rt></ruby>のテーマは、教育の<u><ruby>諸<rt>しょ</rt></ruby></u>問題についてです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tema ceramah hari ini adalah mengenai berbagai permasalahan pendidikan.</div>",
+      "mondai_header": "問題3 （　）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m12",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 12,
+      "prompt": "駅前の商店（　）で、買い物して帰ろう。",
+      "options": [
+        "1. 帯",
+        "2. 域",
+        "3. 街",
+        "4. 町"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>帯<rt>たい</rt></ruby>: zona; sabuk</div><div class=\"exp-row\">2. <ruby>域<rt>いき</rt></ruby>: wilayah; area</div><div class=\"exp-row\">3. <ruby>街<rt>がい</rt></ruby>: <ruby>商店街<rt>しょうてんがい</rt></ruby> (deretan toko/pusat pertokoan) ✓</div><div class=\"exp-row\">4. <ruby>町<rt>まち</rt></ruby>: kota kecil</div><div class=\"exp-divider\"></div><div class=\"exp-row\">駅前の<ruby>商店<rt>しょうてん</rt></ruby><u><ruby>街<rt>がい</rt></ruby></u>で、買い物して帰ろう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ayo belanja di deretan pertokoan depan stasiun sebelum pulang.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m13",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 13,
+      "prompt": "夏休みに旅行に行きたいので、（　）収入のアルバイトを探している。",
+      "options": [
+        "1. 上",
+        "2. 良",
+        "3. 優",
+        "4. 高"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>上<rt>じょう</rt></ruby>: atas</div><div class=\"exp-row\">2. <ruby>良<rt>りょう</rt></ruby>: baik</div><div class=\"exp-row\">3. <ruby>優<rt>ゆう</rt></ruby>: unggul</div><div class=\"exp-row\">4. <ruby>高<rt>こう</rt></ruby>: tinggi (<ruby>高収入<rt>こうしゅうにゅう</rt></ruby> = berpenghasilan tinggi) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">夏休みに旅行に行きたいので、<u><ruby>高<rt>こう</rt></ruby></u><ruby>収入<rt>しゅうにゅう</rt></ruby>のアルバイトを探している。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Karena ingin pergi berwisata saat liburan musim panas, saya sedang mencari kerja paruh waktu berpenghasilan tinggi.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m14",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 14,
+      "prompt": "来週の会議には、社長と（　）社長も出席する予定だ。",
+      "options": [
+        "1. 準",
+        "2. 副",
+        "3. 補",
+        "4. 助"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>準<rt>じゅん</rt></ruby>: semi; quasi</div><div class=\"exp-row\">2. <ruby>副<rt>ふく</rt></ruby>: wakil (<ruby>副社長<rt>ふくしゃちょう</rt></ruby> = wakil direktur) ✓</div><div class=\"exp-row\">3. <ruby>補<rt>ほ</rt></ruby>: pelengkap; pengganti</div><div class=\"exp-row\">4. <ruby>助<rt>じょ</rt></ruby>: asisten; penolong</div><div class=\"exp-divider\"></div><div class=\"exp-row\">来週の会議には、社長と<u><ruby>副<rt>ふく</rt></ruby></u>社長も<ruby>出席<rt>しゅっせき</rt></ruby>する予定だ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pada rapat minggu depan, direktur utama dan wakil direktur juga dijadwalkan hadir.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m15",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 15,
+      "prompt": "疲れると、集中（　）が落ちて仕事が進まなくなる。",
+      "options": [
+        "1. 能",
+        "2. 考",
+        "3. 気",
+        "4. 力"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>能<rt>のう</rt></ruby>: kemampuan (tidak membentuk 集中能)</div><div class=\"exp-row\">2. <ruby>考<rt>こう</rt></ruby>: pemikiran</div><div class=\"exp-row\">3. <ruby>気<rt>き</rt></ruby>: perasaan; semangat</div><div class=\"exp-row\">4. <ruby>力<rt>りょく</rt></ruby>: daya (<ruby>集中力<rt>しゅうちゅうりょく</rt></ruby> = daya konsentrasi) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">疲れると、<ruby>集中<rt>しゅうちゅう</rt></ruby><u><ruby>力<rt>りょく</rt></ruby></u>が落ちて仕事が進まなくなる。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Kalau lelah, daya konsentrasi menurun sehingga pekerjaan jadi tidak berjalan lancar.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m16",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 16,
+      "prompt": "今週は忙しかったから、週末は家で（　）テレビを見ていた。",
+      "options": [
+        "1. のろのろ",
+        "2. のんびり",
+        "3. ぐるぐる",
+        "4. ぐっすり"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. のろのろ: lamban; terseok-seok</div><div class=\"exp-row\">2. のんびり: santai; tenang tanpa beban ✓</div><div class=\"exp-row\">3. ぐるぐる: berputar-putar</div><div class=\"exp-row\">4. ぐっすり: tidur pulas/nyenyak</div><div class=\"exp-divider\"></div><div class=\"exp-row\">今週は忙しかったから、週末は家で<u>のんびり</u>テレビを見ていた。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Karena minggu ini sibuk, saat akhir pekan saya bersantai menonton TV di rumah.</div>",
+      "mondai_header": "問題4 （　）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m17",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 17,
+      "prompt": "マラソンでは周りの人にあわせようとしないで、（　）で走るといい。",
+      "options": [
+        "1. テクニック",
+        "2. フレッシュ",
+        "3. アプローチ",
+        "4. マイペース"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. テクニック: teknik</div><div class=\"exp-row\">2. フレッシュ: segar</div><div class=\"exp-row\">3. アプローチ: pendekatan</div><div class=\"exp-row\">4. マイペース: sesuai ritme sendiri ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">マラソンでは周りの人にあわせようとしないで、<u>マイペース</u>で走るといい。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dalam maraton, sebaiknya jangan memaksakan diri mengikuti orang sekitar, berlarilah dengan ritme sendiri.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m18",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 18,
+      "prompt": "あの店はサービスがいいと（　）だ。",
+      "options": [
+        "1. 評判",
+        "2. 評価",
+        "3. 診断",
+        "4. 決断"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>評判<rt>ひょうばん</rt></ruby>: reputasi; buah bibir yang terkenal ✓</div><div class=\"exp-row\">2. <ruby>評価<rt>ひょうか</rt></ruby>: penilaian; evaluasi</div><div class=\"exp-row\">3. <ruby>診断<rt>しんだん</rt></ruby>: diagnosis</div><div class=\"exp-row\">4. <ruby>決断<rt>けつだん</rt></ruby>: keputusan tegas</div><div class=\"exp-divider\"></div><div class=\"exp-row\">あの店はサービスがいいと<u><ruby>評判<rt>ひょうばん</rt></ruby></u>だ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Toko itu terkenal/bereputasi baik karena pelayanannya yang bagus.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m19",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 19,
+      "prompt": "彼女とは久しぶりに会ったので、何時間話しても話が（　）。",
+      "options": [
+        "1. 枯れない",
+        "2. 限らない",
+        "3. 尽きない",
+        "4. 衰えない"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>枯<rt>か</rt></ruby>れない: tidak layu/kering</div><div class=\"exp-row\">2. <ruby>限<rt>かぎ</rt></ruby>らない: tidak selalu; tidak terbatas</div><div class=\"exp-row\">3. <ruby>尽<rt>つ</rt></ruby>きない: tidak pernah habis (<ruby>話が尽きない<rt>はなしがつきない</rt></ruby>) ✓</div><div class=\"exp-row\">4. <ruby>衰<rt>おとろ</rt></ruby>えない: tidak melemah/merosot</div><div class=\"exp-divider\"></div><div class=\"exp-row\">彼女とは久しぶりに会ったので、何時間話しても話が<u><ruby>尽<rt>つ</rt></ruby>きない</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Karena sudah lama tidak bertemu dengannya, berapa jam pun mengobrol pembicaraan kami tidak ada habisnya.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m20",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 20,
+      "prompt": "練習の成果が（　）できれば、きっと優勝できるだろう。",
+      "options": [
+        "1. 発揮",
+        "2. 発生",
+        "3. 発行",
+        "4. 発明"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>発揮<rt>はっき</rt></ruby>: menunjukkan/mengerahkan secara maksimal ✓</div><div class=\"exp-row\">2. <ruby>発生<rt>はっせい</rt></ruby>: terjadi; timbul</div><div class=\"exp-row\">3. <ruby>発行<rt>はっこう</rt></ruby>: penerbitan</div><div class=\"exp-row\">4. <ruby>発明<rt>はつめい</rt></ruby>: penemuan</div><div class=\"exp-divider\"></div><div class=\"exp-row\">練習の成果が<u><ruby>発揮<rt>はっき</rt></ruby></u>できれば、きっと<ruby>優勝<rt>ゆうしょう</rt></ruby>できるだろう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Jika hasil latihan bisa ditunjukkan secara maksimal, pasti bisa menjadi juara.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m21",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 21,
+      "prompt": "この表現は（　）でわかりにくい。",
+      "options": [
+        "1. 軟弱",
+        "2. 質素",
+        "3. あいまい",
+        "4. ささやか"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>軟弱<rt>なんじゃく</rt></ruby>: lemah; lembek</div><div class=\"exp-row\">2. <ruby>質素<rt>しっそ</rt></ruby>: sederhana; bersahaja</div><div class=\"exp-row\">3. あいまい (<ruby>曖昧<rt>あいまい</rt></ruby>): samar; ambigu ✓</div><div class=\"exp-row\">4. ささやか: sederhana; kecil namun bermakna</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この<ruby>表現<rt>ひょうげん</rt></ruby>は<u>あいまい</u>でわかりにくい。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ungkapan ini ambigu sehingga sulit dipahami.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m22",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 22,
+      "prompt": "この切符は、明日まで（　）です。",
+      "options": [
+        "1. 利点",
+        "2. 権利",
+        "3. 効用",
+        "4. 有効"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>利点<rt>りてん</rt></ruby>: keuntungan; kelebihan</div><div class=\"exp-row\">2. <ruby>権利<rt>けんり</rt></ruby>: hak</div><div class=\"exp-row\">3. <ruby>効用<rt>こうよう</rt></ruby>: kegunaan; manfaat</div><div class=\"exp-row\">4. <ruby>有効<rt>ゆうこう</rt></ruby>: berlaku; efektif ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この切符は、明日まで<u><ruby>有効<rt>ゆうこう</rt></ruby></u>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tiket ini berlaku sampai besok.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m23",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 23,
+      "prompt": "<u>とりあえず</u>社長に電話で話しておいた。",
+      "options": [
+        "1. さっき",
+        "2. すぐに",
+        "3. 一応",
+        "4. 直接"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. さっき: tadi</div><div class=\"exp-row\">2. すぐに: segera</div><div class=\"exp-row\">3. <ruby>一応<rt>いちおう</rt></ruby>: untuk sementara; setidaknya sudah ✓</div><div class=\"exp-row\">4. <ruby>直接<rt>ちょくせつ</rt></ruby>: secara langsung</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><u><ruby>一応<rt>いちおう</rt></ruby></u>（とりあえず）社長に電話で話しておいた。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Untuk sementara saya sudah membicarakannya dengan direktur lewat telepon.</div>",
+      "mondai_header": "問題5 ＿＿＿の言葉に意味が最も近いものを、1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m24",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 24,
+      "prompt": "友人がバイクを安く<u>ゆずって</u>くれた。",
+      "options": [
+        "1. 売って",
+        "2. 貸して",
+        "3. 預かって",
+        "4. 直して"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>売<rt>う</rt></ruby>って: menjual (di sini konteksnya melepas/menjual barang milik sendiri dengan murah) ✓</div><div class=\"exp-row\">2. <ruby>貸<rt>か</rt></ruby>して: meminjamkan</div><div class=\"exp-row\">3. <ruby>預<rt>あず</rt></ruby>かって: menjaga/menerima titipan</div><div class=\"exp-row\">4. <ruby>直<rt>なお</rt></ruby>して: memperbaiki</div><div class=\"exp-divider\"></div><div class=\"exp-row\">友人がバイクを安く<u><ruby>売<rt>う</rt></ruby>って</u>（ゆずって）くれた。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Teman saya menjual/melepas motornya kepada saya dengan harga murah.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m25",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 25,
+      "prompt": "<u>雑談</u>をしているときにいいアイディアが浮かんだ。",
+      "options": [
+        "1. あいさつ",
+        "2. おしゃべり",
+        "3. 説明",
+        "4. 報告"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. あいさつ: salam</div><div class=\"exp-row\">2. おしゃべり: obrolan santai ✓</div><div class=\"exp-row\">3. <ruby>説明<rt>せつめい</rt></ruby>: penjelasan</div><div class=\"exp-row\">4. <ruby>報告<rt>ほうこく</rt></ruby>: laporan</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><u>おしゃべり</u>（<ruby>雑談<rt>ざつだん</rt></ruby>）をしているときにいいアイディアが浮かんだ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat sedang mengobrol santai, sebuah ide bagus muncul di pikiran saya.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m26",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 26,
+      "prompt": "うちの犬はとても<u>かしこい</u>。",
+      "options": [
+        "1. 頭がいい",
+        "2. 足が速い",
+        "3. めずらしい",
+        "4. おとなしい"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>頭<rt>あたま</rt></ruby>がいい: pintar; cerdas ✓</div><div class=\"exp-row\">2. <ruby>足<rt>あし</rt></ruby>が速い: larinya cepat</div><div class=\"exp-row\">3. めずらしい: langka</div><div class=\"exp-row\">4. おとなしい: tenang; penurut</div><div class=\"exp-divider\"></div><div class=\"exp-row\">うちの犬はとても<u><ruby>頭<rt>あたま</rt></ruby>がいい</u>（かしこい）。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Anjing di rumah saya sangat pintar.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m27",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 27,
+      "prompt": "彼の話はいつも<u>大げさ</u>だ。",
+      "options": [
+        "1. エネルギーがある",
+        "2. ユーモアがある",
+        "3. オープンだ",
+        "4. オーバーだ"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. エネルギーがある: penuh energi</div><div class=\"exp-row\">2. ユーモアがある: humoris</div><div class=\"exp-row\">3. オープンだ: terbuka</div><div class=\"exp-row\">4. オーバーだ: berlebihan; melebih-lebihkan ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">彼の話はいつも<u>オーバーだ</u>（<ruby>大<rt>おお</rt></ruby>げさだ）。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ceritanya selalu dilebih-lebihkan.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m28",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 28,
+      "prompt": "取材",
+      "options": [
+        "1. 学期末試験の範囲を友達に取材しました。",
+        "2. デパートに買い物に行く前に、営業時間を取材しておこう。",
+        "3. インターネットは、簡単に地図を取材できるので便利です。",
+        "4. あの選手の練習の様子を取材した時は、とても緊張しました。"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: untuk bertanya materi ujian ke teman dipakai <ruby>聞<rt>き</rt></ruby>く.</div><div class=\"exp-row\">2. Salah: untuk mengecek jam buka toko dipakai <ruby>調<rt>しら</rt></ruby>べる.</div><div class=\"exp-row\">3. Salah: untuk memperoleh/melihat peta di internet dipakai <ruby>入手<rt>にゅうしゅ</rt></ruby>する / <ruby>見<rt>み</rt></ruby>る.</div><div class=\"exp-row\">4. Benar: <ruby>取材<rt>しゅざい</rt></ruby> berarti meliput/mengumpulkan bahan berita atau wawancara. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">あの選手の練習の様子を<u><ruby>取材<rt>しゅざい</rt></ruby></u>した時は、とても緊張しました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat meliput suasana latihan atlet itu, saya merasa sangat gugup.</div>",
+      "mondai_header": "問題6 次の言葉の使い方として最もよいものを、1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m29",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 29,
+      "prompt": "きっかけ",
+      "options": [
+        "1. 季節のきっかけは風邪をひきやすい。",
+        "2. 友人に写真をほめられたのがきっかけで、本格的に勉強を始めた。",
+        "3. その意見に反対するきっかけは、主観的すぎるからだ。",
+        "4. 今回は時間がないので、次のきっかけに訪れようと思う。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: pergantian musim adalah 季節の<ruby>変<rt>か</rt></ruby>わり<ruby>目<rt>め</rt></ruby>.</div><div class=\"exp-row\">2. Benar: きっかけ berarti pemicu/awal mula suatu tindakan atau kejadian. ✓</div><div class=\"exp-row\">3. Salah: alasan menentang pendapat adalah <ruby>理由<rt>りゆう</rt></ruby>.</div><div class=\"exp-row\">4. Salah: kesempatan berikutnya adalah 次の<ruby>機会<rt>きかい</rt></ruby>.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">友人に写真をほめられたのが<u>きっかけ</u>で、本格的に勉強を始めた。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Berawal dari foto saya dipuji oleh teman, saya pun mulai belajar secara serius.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m30",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 30,
+      "prompt": "深刻",
+      "options": [
+        "1. 彼は動物に対して深刻な愛情を持っている。",
+        "2. 家族との時間を深刻に過ごしている。",
+        "3. 彼は深刻な悩みをかかえているようだ。",
+        "4. テストが近いので、深刻に勉強した。"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: kasih sayang yang mendalam adalah <ruby>深<rt>ふか</rt></ruby>い.</div><div class=\"exp-row\">2. Salah: menghabiskan waktu dengan berharga adalah <ruby>大切<rt>たいせつ</rt></ruby>に.</div><div class=\"exp-row\">3. Benar: <ruby>深刻<rt>しんこく</rt></ruby> dipakai untuk masalah/kekhawatiran yang serius dan berat. ✓</div><div class=\"exp-row\">4. Salah: belajar dengan giat adalah <ruby>一生懸命<rt>いっしょうけんめい</rt></ruby> / <ruby>真剣<rt>しんけん</rt></ruby>に.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">彼は<u><ruby>深刻<rt>しんこく</rt></ruby></u>な<ruby>悩<rt>なや</rt></ruby>みをかかえているようだ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Sepertinya ia sedang menyimpan masalah yang serius.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m31",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 31,
+      "prompt": "続出",
+      "options": [
+        "1. 満員電車から乗客が続出してきた。",
+        "2. 暑さのせいで気分が悪くなる人が続出した。",
+        "3. 最近は、天気の悪い日が続出している。",
+        "4. 薬で治ったと思っていた風邪が続出した。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: penumpang keluar satu per satu/terus-menerus adalah 次々に降りてきた.</div><div class=\"exp-row\">2. Benar: <ruby>続出<rt>ぞくしゅつ</rt></ruby> berarti muncul/terjadi secara berturut-turut dalam jumlah banyak (sering untuk hal buruk/kasus). ✓</div><div class=\"exp-row\">3. Salah: hari bercuaca buruk berturut-turut adalah <ruby>続<rt>つづ</rt></ruby>いている.</div><div class=\"exp-row\">4. Salah: penyakit kambuh kembali adalah <ruby>再発<rt>さいはつ</rt></ruby>した.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">暑さのせいで気分が悪くなる人が<u><ruby>続出<rt>ぞくしゅつ</rt></ruby></u>した。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Akibat cuaca panas, orang-orang yang merasa tidak enak badan bermunculan berturut-turut.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m32",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 32,
+      "prompt": "外見",
+      "options": [
+        "1. 人を外見で判断するのはよくないことだ。",
+        "2. 窓の外見をペンキで白く塗った。",
+        "3. 月の外見はでこぼこしている。",
+        "4. 母は怒っている外見だった。"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Benar: <ruby>外見<rt>がいけん</rt></ruby> berarti penampilan luar (terutama manusia/sikap tampak luar). ✓</div><div class=\"exp-row\">2. Salah: bagian luar jendela adalah <ruby>外側<rt>そとがわ</rt></ruby> / <ruby>枠<rt>わく</rt></ruby>.</div><div class=\"exp-row\">3. Salah: permukaan bulan adalah <ruby>表面<rt>ひょうめん</rt></ruby>.</div><div class=\"exp-row\">4. Salah: tampak sedang marah adalah 怒っている<ruby>様子<rt>ようす</rt></ruby>.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">人を<u><ruby>外見<rt>がいけん</rt></ruby></u>で<ruby>判断<rt>はんだん</rt></ruby>するのはよくないことだ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Menilai orang hanya dari penampilan luarnya saja adalah hal yang tidak baik.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m33",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 33,
+      "prompt": "このレストランは、客の予算（　）いくつかのコースを用意してくれる。",
+      "options": [
+        "1. に比べて",
+        "2. に先立って",
+        "3. に応じて",
+        "4. に向けて"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. に比べて: dibandingkan dengan</div><div class=\"exp-row\">2. に先立って: sebelum; mendahului</div><div class=\"exp-row\">3. に<ruby>応<rt>おう</rt></ruby>じて: menyesuaikan dengan; sesuai dengan ✓</div><div class=\"exp-row\">4. に向けて: menuju; ditujukan untuk</div><div class=\"exp-divider\"></div><div class=\"exp-row\">このレストランは、客の<ruby>予算<rt>よさん</rt></ruby><u>に<ruby>応<rt>おう</rt></ruby>じて</u>いくつかのコースを用意してくれる。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Restoran ini menyiapkan beberapa paket menu sesuai dengan anggaran pelanggan.</div>",
+      "mondai_header": "問題7 つぎの文の（　）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m34",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 34,
+      "prompt": "学校に来る（　）財布を忘れたのに気づいた。",
+      "options": [
+        "1. とちゅうで",
+        "2. ついでに",
+        "3. なかで",
+        "4. うちに"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. とちゅうで: di tengah perjalanan menuju ✓</div><div class=\"exp-row\">2. ついでに: sekalian</div><div class=\"exp-row\">3. なかで: di dalam; di tengah situasi</div><div class=\"exp-row\">4. うちに: selagi; sebelum berubah</div><div class=\"exp-divider\"></div><div class=\"exp-row\">学校に来る<u>とちゅうで</u>財布を忘れたのに気づいた。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Di tengah perjalanan datang ke sekolah, saya menyadari lupa membawa dompet.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m35",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 35,
+      "prompt": "踏切事故のために、2時間（　）、電車がストップしました。",
+      "options": [
+        "1. につき",
+        "2. につれ",
+        "3. にわたり",
+        "4. にともない"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. につき: karena; per (satuan)</div><div class=\"exp-row\">2. につれ: seiring dengan</div><div class=\"exp-row\">3. にわたり: berlangsung selama; meliputi jangka waktu/area ✓</div><div class=\"exp-row\">4. にともない: seiring dengan; disertai</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>踏切<rt>ふみきり</rt></ruby>事故のために、2時間<u>にわたり</u>、電車がストップしました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Akibat kecelakaan di perlintasan kereta api, kereta berhenti beroperasi selama 2 jam.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m36",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 36,
+      "prompt": "一回失敗したくらいで、（　）そこまで悪く言わなくてもいいだろう。",
+      "options": [
+        "1. なにを",
+        "2. なにが",
+        "3. なにも",
+        "4. なにで"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. なにを: apa (objek)</div><div class=\"exp-row\">2. なにが: apa (subjek)</div><div class=\"exp-row\">3. なにも: tidak perlu sampai segitunya (diikuti bentuk negatif) ✓</div><div class=\"exp-row\">4. なにで: dengan apa</div><div class=\"exp-divider\"></div><div class=\"exp-row\">一回失敗したくらいで、<u>なにも</u>そこまで悪く言わなくてもいいだろう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Hanya karena gagal sekali saja, tidak perlu sampai berkata seburuk itu kan.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m37",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 37,
+      "prompt": "田中選手は前大会に続いて、今大会でも優勝を果たした。彼の今後の活躍に周囲の期待は高まる（　）。",
+      "options": [
+        "1. 中心だ",
+        "2. 事情だ",
+        "3. 原因だ",
+        "4. 一方だ"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. 中心だ: menjadi pusat</div><div class=\"exp-row\">2. 事情だ: alasan/keadaan</div><div class=\"exp-row\">3. 原因だ: penyebab</div><div class=\"exp-row\">4. <ruby>一方<rt>いっぽう</rt></ruby>だ: terus meningkat/berubah ke satu arah saja ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">彼の今後の<ruby>活躍<rt>かつやく</rt></ruby>に周囲の期待は高まる<u><ruby>一方<rt>いっぽう</rt></ruby>だ</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Harapan orang-orang di sekitarnya terhadap kiprahnya di masa depan terus meningkat.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m38",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 38,
+      "prompt": "これだけ景気が悪いのに、税金を上げようとするのは、わたしたち国民には理解（　）。",
+      "options": [
+        "1. しすぎる",
+        "2. しがたい",
+        "3. しかねない",
+        "4. しがちだ"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. しすぎる: terlalu melakukan</div><div class=\"exp-row\">2. しがたい: sulit untuk dilakukan (secara logika/perasaan) ✓</div><div class=\"exp-row\">3. しかねない: berisiko/bisa saja terjadi (hal buruk)</div><div class=\"exp-row\">4. しがちだ: cenderung sering melakukan</div><div class=\"exp-divider\"></div><div class=\"exp-row\">これだけ<ruby>景気<rt>けいき</rt></ruby>が悪いのに、税金を上げようとするのは、わたしたち国民には理解<u>しがたい</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Di saat kondisi ekonomi seburuk ini, upaya menaikkan pajak sulit dipahami oleh kami para warga negara.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m39",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 39,
+      "prompt": "（メールで）田中です。先日お話があったスピーチの件なんですが、ぜひわたしに（　）。",
+      "options": [
+        "1. やっていただけないでしょうか",
+        "2. やらせていただけないでしょうか",
+        "3. やってもよろしいでしょうか",
+        "4. やらせてもよろしいでしょうか"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. やっていただけないでしょうか: meminta lawan bicara yang melakukannya</div><div class=\"exp-row\">2. やらせていただけないでしょうか: memohon izin dengan sopan agar saya boleh melakukannya ✓</div><div class=\"exp-row\">3. やってもよろしいでしょうか: bentuk izin biasa (kurang merendah dalam email bisnis)</div><div class=\"exp-row\">4. やらせてもよろしいでしょうか: kausatif tidak tepat dengan ～てもよろしい</div><div class=\"exp-divider\"></div><div class=\"exp-row\">先日お話があったスピーチの件なんですが、ぜひわたしに<u>やらせていただけないでしょうか</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">(Dalam email) Ini Tanaka. Terkait pidato yang dibicarakan tempo hari, sudikah Anda mengizinkan saya untuk melakukannya?</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m40",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 40,
+      "prompt": "山下「田中君、きみ、また大阪に出張なんだって？」<br>田中「ええ、そうなんですよ。ついこの前も出張に（　）なんですけどねえ。」",
+      "options": [
+        "1. 行かれたまま",
+        "2. 行かされたまま",
+        "3. 行かれたばかり",
+        "4. 行かされたばかり"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. 行かれたまま: bentuk pasif tidak tepat, ～まま = masih dibiarkan</div><div class=\"exp-row\">2. 行かされたまま: dibiarkan disuruh pergi (tidak cocok untuk kejadian baru selesai)</div><div class=\"exp-row\">3. 行かれたばかり: baru saja pergi (bentuk hormat/pasif tidak cocok untuk diri sendiri)</div><div class=\"exp-row\">4. 行かされたばかり: baru saja disuruh pergi (pasif kausatif + ばかり) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">ついこの前も<ruby>出張<rt>しゅっちょう</rt></ruby>に<u>行かされたばかり</u>なんですけどねえ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tanaka: 'Iya, benar. Padahal baru saja beberapa waktu lalu saya juga disuruh dinas ke luar kota.'</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m41",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 41,
+      "prompt": "仕事の合間にときどき遠くを見る（　）、目が疲れにくくなった。",
+      "options": [
+        "1. ようにしたところに",
+        "2. ようにしたところ",
+        "3. までになったところに",
+        "4. までになったところ"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. ようにしたところに: saat sedang mencoba (tidak tepat untuk menyatakan hasil)</div><div class=\"exp-row\">2. ようにしたところ: ketika mencoba membiasakan, ternyata hasilnya... ✓</div><div class=\"exp-row\">3. までになったところに: ×</div><div class=\"exp-row\">4. までになったところ: sampai taraf (tidak cocok untuk kebiasaan yang dicoba)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">仕事の<ruby>合間<rt>あいま</rt></ruby>にときどき遠くを見る<u>ようにしたところ</u>、目が疲れにくくなった。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ketika saya mencoba membiasakan sesekali melihat jauh di sela pekerjaan, mata jadi tidak mudah lelah.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m42",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 42,
+      "prompt": "人間の脳に関する研究で明らかになったことはまだほんの一部（　）、その研究は着実に進んできた。",
+      "options": [
+        "1. にすぎないとすると",
+        "2. にかかわらないとすると",
+        "3. にすぎないとはいえ",
+        "4. にかかわらないとはいえ"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. にすぎないとすると: jika dianggap hanya sebagian kecil (pengandaian tidak cocok)</div><div class=\"exp-row\">2. にかかわらないとすると: tidak tepat secara makna</div><div class=\"exp-row\">3. にすぎないとはいえ: meskipun hanya sebagian kecil saja ✓</div><div class=\"exp-row\">4. にかかわらないとはいえ: tidak tepat secara makna</div><div class=\"exp-divider\"></div><div class=\"exp-row\">明らかになったことはまだほんの一部<u>にすぎないとはいえ</u>、その研究は<ruby>着実<rt>ちゃくじつ</rt></ruby>に進んできた。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Meskipun hal yang terungkap dari penelitian otak manusia masih sebagian kecil saja, penelitian tersebut telah berkembang dengan pasti.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m43",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 43,
+      "prompt": "会議の目的は新商品のアイディアを自由に出し合う（　）が、結局、上司に意見が優先されて終わった。",
+      "options": [
+        "1. ことにあったはずだ",
+        "2. ことにあったためだ",
+        "3. のにあったはずだ",
+        "4. のにあったためだ"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. ことにあったはずだ: seharusnya terletak pada (～はずだが menyatakan ekspektasi vs kenyataan) ✓</div><div class=\"exp-row\">2. ことにあったためだ: karena (tidak nyambung dengan が di belakang)</div><div class=\"exp-row\">3. のにあったはずだ: partikel の kurang tepat setelah 出し合う untuk tujuan (目的は～ことだ)</div><div class=\"exp-row\">4. のにあったためだ: ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\">会議の目的は新商品のアイディアを自由に出し合う<u>ことにあったはずだ</u>が、結局、上司に意見が優先されて終わった。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tujuan rapat seharusnya adalah untuk bebas saling bertukar ide produk baru, tetapi pada akhirnya berakhir dengan pendapat atasan yang diutamakan.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m44",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 44,
+      "prompt": "残業が続いて体を壊したときに、自分の人生は（　）と思って、転職を決めた。",
+      "options": [
+        "1. このままならないのではないか",
+        "2. このままがいいのではないか",
+        "3. このままよりいいのだろうか",
+        "4. このままでいいのだろうか"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. このままならないのではないか: pola tidak alami</div><div class=\"exp-row\">2. このままがいいのではないか: bukankah begini saja baik (bertentangan dengan keputusan pindah kerja)</div><div class=\"exp-row\">3. このままよりいいのだろうか: apakah lebih baik daripada sekarang (tidak alami)</div><div class=\"exp-row\">4. このままでいいのだろうか: apakah tidak apa-apa jika hidupku terus seperti ini? ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">自分の人生は<u>このままでいいのだろうか</u>と思って、<ruby>転職<rt>てんしょく</rt></ruby>を決めた。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat kesehatan menurun akibat lembur terus-menerus, saya berpikir 'apakah hidupku tidak apa-apa terus seperti ini?' lalu memutuskan pindah kerja.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m45",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 45,
+      "prompt": "A「先週の授業、どこまで進んだ？」<br>B「3課の文法の練習問題を ＿＿＿ ＿＿＿ ★ ＿＿＿ 終わったよ。」",
+      "options": [
+        "1. で",
+        "2. 解いた",
+        "3. ところ",
+        "4. まで"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">Urutan benar: [2. 解いた] [3. ところ] [4. まで] [1. で]</div><div class=\"exp-row\">1. で: posisi ke-4</div><div class=\"exp-row\">2. 解いた: posisi ke-1</div><div class=\"exp-row\">3. ところ: posisi ke-2</div><div class=\"exp-row\">4. まで: posisi ke-3 (★) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">3課の文法の練習問題を <u>解いた</u> <u>ところ</u> <u>まで</u> <u>で</u> 終わったよ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">B: 'Pelajaran minggu lalu selesai sampai bagian mengerjakan soal latihan tata bahasa bab 3.'</div>",
+      "mondai_header": "問題8 つぎの文の ★ に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m46",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 46,
+      "prompt": "ひとくちに ＿＿＿ ★ ＿＿＿ ＿＿＿ 材料はさまざまだ。",
+      "options": [
+        "1. それぞれの店",
+        "2. といっても",
+        "3. によって",
+        "4. カレーライス"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">Urutan benar: [4. カレーライス] [2. といっても] [1. それぞれの店] [3. によって]</div><div class=\"exp-row\">1. それぞれの店: posisi ke-3</div><div class=\"exp-row\">2. といっても: posisi ke-2 (★) ✓</div><div class=\"exp-row\">3. によって: posisi ke-4</div><div class=\"exp-row\">4. カレーライス: posisi ke-1</div><div class=\"exp-divider\"></div><div class=\"exp-row\">ひとくちに <u>カレーライス</u> <u>といっても</u> <u>それぞれの店</u> <u>によって</u> 材料はさまざまだ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Meskipun sama-sama disebut nasi kari, bahan-bahannya berbeda-beda tergantung masing-masing toko.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m47",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 47,
+      "prompt": "田中さんはいつも ＿＿＿ ＿＿＿ ★ ＿＿＿ 自分では何もしない。",
+      "options": [
+        "1. 文句を言う",
+        "2. ばかりで",
+        "3. 人の",
+        "4. やることに"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">Urutan benar: [3. 人の] [4. やることに] [1. 文句を言う] [2. ばかりで]</div><div class=\"exp-row\">1. 文句を言う: posisi ke-3 (★) ✓</div><div class=\"exp-row\">2. ばかりで: posisi ke-4</div><div class=\"exp-row\">3. 人の: posisi ke-1</div><div class=\"exp-row\">4. やることに: posisi ke-2</div><div class=\"exp-divider\"></div><div class=\"exp-row\">田中さんはいつも <u>人の</u> <u>やることに</u> <u>文句を言う</u> <u>ばかりで</u> 自分では何もしない。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tanaka selalu hanya mengeluh terhadap apa yang dilakukan orang lain, sementara dia sendiri tidak melakukan apa pun.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m48",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 48,
+      "prompt": "ジョン「この『りかい』という言葉はどういう意味ですか。」<br>アリ「ああ、確か『わかる』 ＿＿＿ ★ ＿＿＿ ＿＿＿ んですけど。」",
+      "options": [
+        "1. 意味だった",
+        "2. という",
+        "3. ような",
+        "4. と思う"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">Urutan benar: [2. という] [3. ような] [1. 意味だった] [4. と思う]</div><div class=\"exp-row\">1. 意味だった: posisi ke-3</div><div class=\"exp-row\">2. という: posisi ke-1</div><div class=\"exp-row\">3. ような: posisi ke-2 (★) ✓</div><div class=\"exp-row\">4. と思う: posisi ke-4</div><div class=\"exp-divider\"></div><div class=\"exp-row\">ああ、確か『わかる』 <u>という</u> <u>ような</u> <u>意味だった</u> <u>と思う</u> んですけど。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ali: 'Ah, kalau tidak salah artinya seperti \"mengerti/paham\".'</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m49",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 49,
+      "prompt": "毎年、合格者の80パーセントが ＿＿＿ ＿＿＿ ★ ＿＿＿ この試験に合格するのは簡単ではないだろう。",
+      "options": [
+        "1. 実務経験という",
+        "2. わたしが",
+        "3. ことからすると",
+        "4. 未経験者の"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">Urutan benar: [1. 実務経験という] [3. ことからすると] [4. 未経験者の] [2. わたしが]</div><div class=\"exp-row\">1. 実務経験という: posisi ke-1</div><div class=\"exp-row\">2. わたしが: posisi ke-4</div><div class=\"exp-row\">3. ことからすると: posisi ke-2</div><div class=\"exp-row\">4. 未経験者の: posisi ke-3 (★) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">毎年、合格者の80パーセントが <u>実務経験という</u> <u>ことからすると</u> <u>未経験者の</u> <u>わたしが</u> この試験に合格するのは簡単ではないだろう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Melihat kenyataan bahwa setiap tahun 80% peserta yang lulus memiliki pengalaman kerja praktis, tidak mudah bagi saya yang belum berpengalaman untuk lulus ujian ini.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m50",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 50,
+      "prompt": "<div class=\"dokkai-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.85;\">\n<p>　テレビや雑誌では、よく「血液型性格判断」が取り上げられます。これは、血液型によって性格が決まっている、言い換えれば、血液型がわかれば大体の性格もわかるという［ 50 ］です。</p>\n<p>　その血液型性格判断によると、人の性格は、A型、B型、O型、AB型の血液型ごとに決まっているのだそうです。しかし、この世界には何十億人もの人が［ 51-a ］、人の性格をたった4種類に分類することが［ 51-b ］。</p>\n<p>　血液型は親から子への遺伝によって、4種類のうち、どの型になるかが決まります。つまり、［ 52-a ］は生まれてから死ぬまで、変わることはほぼありません。一方、［ 52-b ］はどうでしょうか。［ 52-c ］に関して言えば、子どものときは我慢が苦手だったが、成長とともに我慢できるようになるといったことも少なくないでしょう。</p>\n<p>　また、ある調査によると、自分の血液型がどんな性格かということを聞いて、知らないうちに自分の性格がその性格に近づいてしまっているということもあるそうです。「私はA型だから、こういう性格なんだ」という思い込みで、性格が作られている可能性も否定できないというのです。［ 53 ］、性格と血液型に関係はあると言えるかもしれませんが、それは血液型で性格が決まるということではありません。</p>\n<p>　こう考えると、やはり、血液型によって性格がたった4種類に分けられるとは［ 54 ］。</p>\n</div>［ 50 ］に入るものはどれか。",
+      "options": [
+        "1. 点",
+        "2. もの",
+        "3. 場合",
+        "4. 結果"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 点: poin; aspek (tidak tepat di sini)</div><div class=\"exp-row\">2. もの: sesuatu yang dianggap demikian / gagasan umum (～というものです) ✓</div><div class=\"exp-row\">3. 場合: kasus; situasi</div><div class=\"exp-row\">4. 結果: hasil</div><div class=\"exp-divider\"></div><div class=\"exp-row\">血液型がわかれば大体の性格もわかるという<u>もの</u>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Kalimat menjelaskan pengertian umum 'tes kepribadian golongan darah': gagasan bahwa jika golongan darah diketahui, garis besar kepribadian juga diketahui.</div>",
+      "mondai_header": "問題9 次の文章を読んで、文章の文法として50から54の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m51",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 51,
+      "prompt": "［ 51 ］の a と b に入る組み合わせとして最もよいものはどれか。",
+      "options": [
+        "1. a いるわけですから　／　b できたのではないかと考えます",
+        "2. a いるわけですから　／　b できるのかと疑問に思います",
+        "3. a いるからこそ　／　b 疑問に思われなかったのです",
+        "4. a いるからこそ　／　b できなかったのだと考えられます"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: kontradiktif dengan しかし (seharusnya meragukan, bukan setuju).</div><div class=\"exp-row\">2. Benar: 'karena ada miliaran orang, saya meragukan apakah kepribadian bisa diklasifikasikan hanya menjadi 4 jenis.' ✓</div><div class=\"exp-row\">3. Salah: tidak sesuai konteks.</div><div class=\"exp-row\">4. Salah: bentuk lampau tidak tepat untuk opini penulis sekarang.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この世界には何十億人もの人が<u>いるわけですから</u>、人の性格をたった4種類に分類することが<u>できるのかと疑問に思います</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Karena di dunia ini ada miliaran manusia, saya meragukan apakah kepribadian manusia bisa dikelompokkan hanya ke dalam 4 jenis.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m52",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 52,
+      "prompt": "［ 52 ］の a・b・c に入る組み合わせとして最もよいものはどれか。",
+      "options": [
+        "1. a 性格　／　b 血液型　／　c 血液型",
+        "2. a 性格　／　b 血液型　／　c 性格",
+        "3. a 血液型　／　b 性格　／　c 性格",
+        "4. a 血液型　／　b 性格　／　c 血液型"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: golongan darah tidak berubah, kepribadian bisa berubah.</div><div class=\"exp-row\">2. Salah: terbalik antara a dan b.</div><div class=\"exp-row\">3. Benar: yang hampir tidak berubah seumur hidup adalah golongan darah (a), lalu dibandingkan dengan kepribadian (b & c) yang bisa berubah seiring pertumbuhan. ✓</div><div class=\"exp-row\">4. Salah: c merujuk pada contoh belajar bersabar, yaitu kepribadian.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">つまり、<u>血液型</u>は生まれてから死ぬまで、変わることはほぼありません。一方、<u>性格</u>はどうでしょうか。<u>性格</u>に関して言えば…</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Golongan darah diwariskan dari orang tua dan hampir tidak berubah seumur hidup, sedangkan kepribadian dapat berubah seiring bertumbuh dewasa.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m53",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 53,
+      "prompt": "［ 53 ］に入るものはどれか。",
+      "options": [
+        "1. それが本当ならば",
+        "2. それと比べても",
+        "3. そうあるべきなので",
+        "4. それが前提でなかったら"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. それが本当ならば: jika hal itu benar ✓</div><div class=\"exp-row\">2. それと比べても: dibandingkan dengan itu</div><div class=\"exp-row\">3. そうあるべきなので: karena seharusnya begitu</div><div class=\"exp-row\">4. それが前提でなかったら: jika itu bukan prasyaratnya</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><u>それが本当ならば</u>、性格と血液型に関係はあると言えるかもしれませんが、それは血液型で性格が決まるということではありません。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Merujuk pada hasil survei sebelumnya (keyakinan diri memengaruhi kepribadian): 'jika hal itu benar, mungkin ada kaitannya, namun bukan berarti golongan darah menentukan kepribadian.'</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m54",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 54,
+      "prompt": "［ 54 ］に入るものはどれか。",
+      "options": [
+        "1. 言われてこなかったのです",
+        "2. 言われていないのでしょう",
+        "3. 言えないことはないのです",
+        "4. 言えないのではないでしょうか"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. 言われてこなかったのです: selama ini tidak dikatakan</div><div class=\"exp-row\">2. 言われていないのでしょう: mungkin tidak dikatakan</div><div class=\"exp-row\">3. 言えないことはないのです: bukan berarti tidak bisa dikatakan (setuju)</div><div class=\"exp-row\">4. 言えないのではないでしょうか: bukankah tidak bisa dikatakan demikian? (menyimpulkan pendapat penulis dengan halus) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">こう考えると、やはり、血液型によって性格がたった4種類に分けられるとは<u>言えないのではないでしょうか</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Jika dipikir demikian, bukankah tidak bisa dikatakan bahwa kepribadian dapat dibagi hanya menjadi 4 jenis berdasarkan golongan darah?</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m55",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 55,
+      "prompt": "<div class=\"dokkai-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.85;\">\n<p>　人間の心理にはハロー（後光）効果といって、最初に受けた印象を強めていく傾向があります。例えばお会いした時に清潔な印象をうけると、その人の部屋が本当は汚かったとしても「部屋はいつもきれいに片づいているに違いない。人間関係もきっとさわやかでしょう」などと、こちらが勝手にその人のよいイメージを重ねていきます。</p>\n<p>　反対にだらしない印象を受けると、部屋の中をピカピカにしていても「家の中も汚いだろう」と悪い印象を重ねてしまうようです。</p>\n<p style=\"text-align:right; font-size:0.9em;\">（岩下宣子「実践　マナー塾」2009年4月18日付日本経済新聞による）</p>\n</div>筆者はハロー効果をどのように説明しているか。",
+      "options": [
+        "1. 新しいイメージを次々に重ねてことで、最初の印象は次第に変化していく。",
+        "2. 初対面のときに受けた印象は、その後に持つイメージに影響を与えていく。",
+        "3. だれとでもよい関係を築いておけば、初対面の人にもよいイメージを与えられる。",
+        "4. 最初に悪い印象を与えてしまっても、その後の付き合いでイメージは変えられる。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: bacaan menyatakan kesan awal diperkuat, bukan berubah.</div><div class=\"exp-row\">2. Benar: '最初に受けた印象を強めていく傾向' dan menumpuk citra baik/buruk berdasarkan kesan awal tersebut. ✓</div><div class=\"exp-row\">3. Salah: tidak disebutkan dalam bacaan.</div><div class=\"exp-row\">4. Salah: bacaan justru menyatakan kesan buruk awal membuat orang terus menumpuk kesan buruk.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">初対面のときに受けた印象は、その後に持つイメージに<ruby>影響<rt>えいきょう</rt></ruby>を与えていく。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Penulis menjelaskan efek halo sebagai kecenderungan kesan pertama yang diterima akan memengaruhi dan memperkuat citra seseorang di benak kita selanjutnya.</div>",
+      "mondai_header": "問題10 次の（1）から（5）の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m56",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 56,
+      "prompt": "<div class=\"dokkai-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.85;\">\n<p>　木を植えることはいいことだ。われわれは無条件にそう考えがちだ。</p>\n<p>　でも、乾燥地帯に木を植えれば、少ししかない水が吸い取られる。悪くすると地下水が枯れ、川の流量も減る。</p>\n<p>　よく考えてみれば当たり前のことだろう。しかし、森林の役割を重視するあまり、自然の循環を忘れた「<u>植林神話</u>」が世界に広がっているそうだ。</p>\n<p style=\"text-align:right; font-size:0.9em;\">（伊藤智章「窓」2008年2月20日付朝日新聞夕刊による）</p>\n</div>「植林神話」とはどのようなものか。",
+      "options": [
+        "1. 乾燥地帯の地下水を増やすには、環境に適した木を植える必要があると考えること",
+        "2. 自然界の水の循環を考慮して、場所を選んで木を植えたほうがいいと考えること",
+        "3. 自然界における森林の役割に注目し、木を植えるのはいいことだと考えること",
+        "4. 乾燥地帯での森林の役割を見直して、木をどんどん植えるようと考えること"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: justru kebalikan dari mitos yang dikritik.</div><div class=\"exp-row\">2. Salah: bacaan menyebut mitos itu melupakan siklus alam.</div><div class=\"exp-row\">3. Benar: '森林の役割を重視するあまり、自然の循環を忘れた' dan anggapan tanpa syarat bahwa menanam pohon selalu baik. ✓</div><div class=\"exp-row\">4. Salah: tidak disebutkan meninjau ulang peran hutan di daerah kering untuk terus menanam.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">自然界における森林の<ruby>役割<rt>やくわり</rt></ruby>に注目し、木を植えるのはいいことだと考えること</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">'Mitos penghijauan' adalah anggapan yang terlalu menekankan peran hutan dan lupa pada siklus air alami, sehingga selalu menganggap menanam pohon pasti baik.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m57",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 57,
+      "prompt": "<div class=\"dokkai-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.85;\">\n<p style=\"text-align:right;\">2010年6月28日</p>\n<p>販売店各位</p>\n<p style=\"text-align:right;\">西東薬品株式会社<br>販売部長　南　五郎</p>\n<p style=\"text-align:center;\"><u>アンケート実施についてのお願い</u></p>\n<p>拝啓</p>\n<p>　いつもお世話になっております。</p>\n<p>　昨年夏に販売を開始いたしました商品「エネルギーZ」は、おかげさまで順調に売り上げを伸ばしてまいりました。来月、本製品販売1周年を迎えるにあたり、製品の使用効果、値段などについてお客様のご感想やご希望をうかがいたくアンケートを実施することにいたしました。</p>\n<p>　つきましては、本製品をお買い上げのお客様へのアンケート用紙の配布および<u>ご協力</u>の呼びかけをお願いいたします。</p>\n<p>　販売店のみなさまにはご面倒をおかけいたしますが、よろしくお願い申し上げます。</p>\n<p style=\"text-align:right;\">敬具</p>\n</div><u>ご協力</u>とあるが、だれが何に協力するのか。",
+      "options": [
+        "1. 販売店が、この製品の売り上げをさらに伸ばすことに協力する。",
+        "2. 販売店が、お客様にアンケート用紙を渡すことに協力する。",
+        "3. この製品を買った人が、それを他の人にすすめることに協力する。",
+        "4. この製品を買った人が、アンケートに答えることに協力する。"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: surat meminta kerja sama terkait survei, bukan promosi penjualan.</div><div class=\"exp-row\">2. Salah: '配布' (membagikan kertas survei) adalah permintaan kepada toko, sedangkan 'ご協力の呼びかけ' (mengajak kerja sama) ditujukan kepada pembeli agar mengisi survei.</div><div class=\"exp-row\">3. Salah: tidak ada permintaan merekomendasikan ke orang lain.</div><div class=\"exp-row\">4. Benar: 'お客様へのアンケート用紙の配布およびご協力の呼びかけ' meminta toko mengajak pelanggan yang membeli produk untuk bekerja sama mengisi survei. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この製品を買った人が、アンケートに答えることに<ruby>協力<rt>きょうりょく</rt></ruby>する。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pembeli produk yang diajak bekerja sama untuk menjawab kuesioner survei.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m58",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 58,
+      "prompt": "<div class=\"dokkai-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.85;\">\n<p>　国際宇宙ステーションは、地球から約400km離れたところを回る巨大な有人実験施設である。宇宙では、地球から運ばれる水はコップ1杯30〜40万円に相当するほど高価なものとなるが、2008年に、ステーションで使用した水をリサイクルする装置が設置された。再生された水は飲料水や実験のほか、酸素を作り出すのにも使われる。いずれ装置が完全に機能すれば、地球から新たに水を運ぶことも不要になる。</p>\n</div>再生装置が完全に機能すると、国際宇宙ステーションで使われる水はどうなると述べているか。",
+      "options": [
+        "1. 実験や酸素を作るときには地球から運ばれた水が使用される。",
+        "2. 使用後の水はリサイクルされ、再生装置からすべて供給される。",
+        "3. 飲料水は地球からの水を使用し、ほかは再生装置から供給される。",
+        "4. 地球から運ばれる水と再生装置で作られた水の両方が使用される。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: air hasil daur ulang dipakai untuk minum, eksperimen, dan produksi oksigen.</div><div class=\"exp-row\">2. Benar: 'いずれ装置が完全に機能すれば、地球から新たに水を運ぶことも不要になる。' ✓</div><div class=\"exp-row\">3. Salah: air minum juga berasal dari air daur ulang.</div><div class=\"exp-row\">4. Salah: tidak perlu lagi membawa air baru dari bumi.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">使用後の水はリサイクルされ、<ruby>再生<rt>さいせい</rt></ruby>装置からすべて<ruby>供給<rt>きょうきゅう</rt></ruby>される。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Jika alat daur ulang berfungsi sempurna, tidak perlu lagi mengirim air dari bumi sehingga seluruh kebutuhan air dipasok dari hasil daur ulang.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m59",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 59,
+      "prompt": "<div class=\"dokkai-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.85;\">\n<p>　ほめるという行為は、本来、自然な気持ちのあらわれです。「ほめる教育」におけるほめるという行為は、この点において異なります。自然な気持ちのあらわれなどではなく、ほかのねらいをもった（注）きわめて意図的な行為です。</p>\n<p>　（中略）「ほめる教育」の場合には、ほめることそのものは本来の目的ではないのです。本来の目的は、ほめることを通して相手に影響をあたえることです。相手の心と行動に影響をあたえ、やる気を出させたり、自信をもたせたり、伸びていくようにする。つまり、こちらが望んでいるような方向へ向かわせることがねらいなのです。</p>\n<p style=\"text-align:right; font-size:0.9em;\">（伊藤進『ほめるな』による）</p>\n<p style=\"font-size:0.85em; color:var(--text-muted);\">（注）きわめて：非常に</p>\n</div>「ほめる教育」におけるほめる行為とはどのようなものか。",
+      "options": [
+        "1. 相手を伸ばしたいという目的を持った行為である。",
+        "2. 相手自身が望む方向へ向かうようにする行為である。",
+        "3. 相手に自分が感じたことをそのまま伝える行為である。",
+        "4. 相手に自然な気持ちを表現させようとする行為である。"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Benar: 'やる気を出させたり、自信をもたせたり、伸びていくようにする' dengan tujuan yang disengaja. ✓</div><div class=\"exp-row\">2. Salah: teks menyebut 'こちらが望んでいるような方向' (arah yang diinginkan pemberi pujian).</div><div class=\"exp-row\">3. Salah: teks tegas menyebut bukan ungkapan perasaan alami.</div><div class=\"exp-row\">4. Salah: tidak disebutkan dalam teks.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">相手を伸ばしたいという目的を持った<ruby>行為<rt>こうい</rt></ruby>である。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Memuji dalam 'pendidikan berbasis pujian' adalah tindakan yang sangat disengaja dengan tujuan membuat lawan bicara termotivasi dan berkembang.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m60",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 60,
+      "prompt": "<div class=\"dokkai-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.85;\">\n<p>　<u>①会話の技術は、運転技術とよく似ています。</u>ボーッと運転をしていると、事故を起こしかねません。たとえば、数人で楽しく盛り上がっているときに、いきなり入ってきて、自分の話を始める人がいます。あれは、高速道路に加速しないで進入してくる車のようなもので、本人は気づかなくても、入った途端にクラッシュ（注1）して入るのです。</p>\n<p>　グループに加わりたいときは、まず黙って話を聞くことです。<u>②うなずきながらエンジンを温め</u>、他の車と速度を同じくして会話に加わると、流れにうまく乗ることができます。</p>\n<p>　そのうえで、自分の話ばかりしないように注意すること。人は誰でも、自分の話をしたがっているのですから。会話は、ボールゲームのようなものです。サッカーでもバスケットボールでも、ひとりでボールを独占していたら、次からは遊んでもらえなくなります。</p>\n<p>　みんなで話しているとき、自分がどれだけ話をしたのか、常に意識していることも必要です。特に、大勢で話しているときは、発言しない人により多くの意識を配ってください。おとなしい人は無視されがちですが、同じ場にいることに敬意を払って、その人にも（注2）話を振らないと。</p>\n<p>　つくづく思いますけれど、会話ほど、個人のレベル差が大きいものはありません。充実した会話をしたいのであれば、それなりの準備や練習は必要なのです。私は練習することで得るものは大きいと思いますよ。その中に、人生を変える出会いや幸運が（注3）潜んでいるのではないでしょうか。</p>\n<p style=\"text-align:right; font-size:0.9em;\">（斎藤孝「できる人」の極意！による）</p>\n<p style=\"font-size:0.85em; color:var(--text-muted);\">（注1）クラッシュする：衝突事故を起こす　（注2）話を振る：話す機会を与える　（注3）潜んでいる：隠れている</p>\n</div>①<u>会話の技術は、運転技術とよく似ています</u>とあるが、この文章ではどんなところが似ていると述べているか。",
+      "options": [
+        "1. 運転で他の車に注意が払える人は会話でも他者に敬意が払えるところ",
+        "2. 会話も車の運転も技術が高ければ仲間と楽しい時間を過ごせるところ",
+        "3. 会話も車の運転のように他者とペースを合わせることが求められるところ",
+        "4. 車の運転で事故を起こさない人は会話も同じように慎重に進められるところ"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: tidak membahas hubungan kemampuan menyetir dan rasa hormat secara langsung.</div><div class=\"exp-row\">2. Salah: fokus perumpamaan bukan sekadar bersenang-senang dengan skill tinggi.</div><div class=\"exp-row\">3. Benar: '他の車と速度を同じくして会話に加わると、流れにうまく乗ることができます。' ✓</div><div class=\"exp-row\">4. Salah: bukan perbandingan sifat pengemudi tanpa kecelakaan.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">会話も車の運転のように他者とペースを合わせることが求められるところ</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Kemiripannya adalah sama-sama perlu menyesuaikan kecepatan/ritme dengan orang lain agar tidak 'tabrakan' saat masuk ke arus percakapan.</div>",
+      "mondai_header": "問題11 次の（1）から（3）の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m61",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 61,
+      "prompt": "②<u>うなずきながらエンジンを温め</u>とあるが、ここではどういうことか。",
+      "options": [
+        "1. 人の話に軽く返事をしながら車のエンジンを温めること",
+        "2. 自分の話を聞いてもらいながらグループの話も聞くこと",
+        "3. まずは人の話を聞きながら会話に加わる準備をすること",
+        "4. 静かに自分の話しをしながら次の話題に移るのを待つこと"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: 'エンジンを温め' adalah metafora, bukan benar-benar memanaskan mesin mobil.</div><div class=\"exp-row\">2. Salah: teks menyatakan 'まず黙って話を聞く'.</div><div class=\"exp-row\">3. Benar: mendengarkan sambil mengangguk terlebih dulu sebagai persiapan masuk ke obrolan. ✓</div><div class=\"exp-row\">4. Salah: tidak disebutkan berbicara pelan sambil menunggu topik baru.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">まずは人の話を聞きながら会話に加わる準備をすること</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya mula-mula mendengarkan perkataan orang lain dengan mengangguk sebagai pemanasan sebelum ikut berbicara.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m62",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 62,
+      "prompt": "みんなで会話をしているときには、どのような注意が必要だと述べているか。",
+      "options": [
+        "1. 自分の発言量を意識しながら、おとなしい人にも話してもらうようにすること",
+        "2. 発言が少ない人やおとなしい人の話をよく聞き、それに答えるようにすること",
+        "3. ふだん発言しない人も、みんなの話をよく聞いて会話に参加するようにすること",
+        "4. おとなしい人も、大勢で話すときは意識して他の人に話しかけるようにすること"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Benar: '自分がどれだけ話をしたのか、常に意識' dan '発言しない人により多くの意識を配って...その人にも話を振らないと'. ✓</div><div class=\"exp-row\">2. Salah: tidak menekankan menjawab secara khusus.</div><div class=\"exp-row\">3. Salah: saran ditujukan kepada pembicara/kelompok, bukan menyuruh orang pendiam memaksa diri.</div><div class=\"exp-row\">4. Salah: saran ditujukan agar peserta memperhatikan orang pendiam.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">自分の発言量を意識しながら、おとなしい人にも話してもらうようにすること</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat mengobrol beramai-ramai, kita perlu sadar seberapa banyak kita berbicara dan memberi kesempatan bicara kepada orang yang pendiam.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m63",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 63,
+      "prompt": "<div class=\"dokkai-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.85;\">\n<p>　2000年から2001年にかけて、全国紙として有名な新聞が、基本の活字を少し大きなものに変えました。地方紙も同じだったと思います。高齢者人口の増加が原因でしょうが、新聞を読む人の総数の中で、（注1）老眼鏡を必要とする人の割合が増えたからです。</p>\n<p>　新聞だって「お客様は神様」でしょうから、その「神様」のニーズに沿って紙面を変えるということは、とうぜんのことです。その案内の記事では、これまでの活字と新しい活字を比較して、いかに見やすくなったかがしめされていて、わかりやすく納得できるものでした。そして、各社ほとんど同じことを書いていたと思いますが、紙面の大きさは変えないわけだから、「文字が大きくなった分、文字数を減らさねばなりません。そこで、記事は（注2）要点をおさえ簡略化して適切化をはかる」というような説明になっていました。なるほどと思う一方、<u>①これまではそうでなかったのかな</u>とも思いました。</p>\n<p>　大きな活字の本も出まわるようになってきました。とくに辞書は同じ内容で同じデザインで大きな（注4）版のものが出て、老眼鏡なしでも利用できるとありがたがられています。ただサイズが大きくなった分、大きく重いという欠点もありますが、その快適さに換えられないという人には<u>②問題になりません</u>。</p>\n<p style=\"text-align:right; font-size:0.9em;\">（光野有次『みんなでつくるバリアフリー』による）</p>\n<p style=\"font-size:0.85em; color:var(--text-muted);\">（注1）老眼鏡：年をとって近くが見えにくくなった人のための眼鏡　（注2）要点をおさえる：要点をつかむ　（注3）適切化をはかる：適切になるようにする　（注4）版：ここでは、サイズ</p>\n</div>新聞の文字が大きくなった理由は何か。",
+      "options": [
+        "1. 文字を大きくすることで要点がわかりやすくなること",
+        "2. 小さい文字が読みにくい高齢の読者が多くなったこと",
+        "3. 紙面に余裕ができるように記事の表現を簡略化したこと",
+        "4. 高齢者から情報を絞ったほうがよいという意見があったこと"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: penyederhanaan adalah akibat dari membesarnya huruf, bukan alasannya.</div><div class=\"exp-row\">2. Benar: '高齢者人口の増加が原因でしょうが、新聞を読む人の総数の中で、老眼鏡を必要とする人の割合が増えたからです。' ✓</div><div class=\"exp-row\">3. Salah: terbalik sebab-akibatnya.</div><div class=\"exp-row\">4. Salah: tidak ada opini seperti itu dalam teks.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">小さい文字が読みにくい高齢の読者が多くなったこと</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Alasan ukuran huruf koran diperbesar adalah meningkatnya jumlah pembaca lanjut usia yang membutuhkan kacamata baca.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m64",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 64,
+      "prompt": "①<u>これまではそうでなかった</u>とは、どういう意味か。",
+      "options": [
+        "1. 以前の紙面は活字の大きさを内容ほど重視していなかった。",
+        "2. 以前の紙面は高齢の読者のニーズに十分こたえていなかった。",
+        "3. 以前の紙面は重要な情報が簡潔にまとめて書かれていなかった。",
+        "4. 以前の紙面は読者が納得できるほど詳しく説明していなかった。"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: merujuk langsung pada kalimat sebelumnya tentang merangkum poin penting.</div><div class=\"exp-row\">2. Salah: penulis sudah memaklumi penyesuaian untuk pembaca lansia.</div><div class=\"exp-row\">3. Benar: merujuk pada kalimat '要点をおさえ簡略化して適切化をはかる', jadi penulis berpikir 'berarti selama ini tidak begitu ya?'. ✓</div><div class=\"exp-row\">4. Salah: bukan tentang kurang rinci.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">以前の紙面は重要な情報が簡潔にまとめて書かれていなかった。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Penulis merasa heran: jika sekarang artikel dibuat menangkap poin penting dan disederhanakan agar lebih tepat, berarti sebelumnya tidak demikian.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m65",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 65,
+      "prompt": "②<u>問題になりません</u>とあるが、何が問題にならないのか。",
+      "options": [
+        "1. 本を軽くするために活字が小さくなったこと",
+        "2. 老眼鏡を持っていないと少し読みにくいこと",
+        "3. 活字が大きくなって情報が少しだけ減ったこと",
+        "4. 文字が拡大されて辞書が以前より重くなったこと"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: huruf justru diperbesar.</div><div class=\"exp-row\">2. Salah: dengan versi besar, bisa dibaca tanpa kacamata baca.</div><div class=\"exp-row\">3. Salah: isi kamus disebutkan sama persis ('同じ内容').</div><div class=\"exp-row\">4. Benar: 'ただサイズが大きくなった分、大きく重いという欠点もありますが、その快適さに換えられないという人には問題になりません。' ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">文字が拡大されて辞書が以前より重くなったこと</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Kekurangan kamus yang menjadi besar dan berat akibat hurufnya diperbesar tidak menjadi masalah bagi orang yang mengutamakan kenyamanan membaca.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m66",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 66,
+      "prompt": "<div class=\"dokkai-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.85;\">\n<p>　転職を考えることがときどきある。とはいっても、<u>①それほど本気ではない</u>。ただ、もし別の仕事を選んでいたら、自分はどんな人生だったのかを想像してしまう。想像するだけでもけっこう楽しい。いまの仕事に大きな不満はないが、そうかといって格別面白いというわけでもない。もしこの仕事をしてみたら、自分はもっと充実するのかも、とついつい考えてしまうのだ。</p>\n<p>　まあ、隣の芝生はよく見えると言われてしまえばそれまでだが、自分にピッタリの洋服がなかなかないように、（注1）誰しも自分だけの仕事を探しているのだろう。洋服は試着できるが、仕事に関しては、試しにちょっと、というわけにはいかない。もっとも多少働いたとしても、仕事の本質はわからないだろうが。</p>\n<p>　昔に比べれば、われわれの職業選択の幅ははるかに拡がっている。だけど……これが<u>②自分の仕事</u>だと（注2）胸を張って言える人は意外と少ないのではないだろうか。</p>\n<p>　才能があれば、と思う人がいるかもしれない。子供の頃に憧れていた野球選手とか、大学時代に憧れた映画監督になっていたら、たしかに楽しいだろう。でも、現在、私が思うのは、そんな憧れの世界ではない。たとえ平凡な才能でも、自分にピッタリの仕事を探せばよいと思っている。誰しも、自由な職業選択における自分だけの（注3）“必然”を求めているのではないだろうか。</p>\n<p style=\"text-align:right; font-size:0.9em;\">（梅崎修『マンガに教わる仕事学』による）</p>\n<p style=\"font-size:0.85em; color:var(--text-muted);\">（注1）誰しも：誰でも　（注2）胸を張って：自信を持って　（注3）必然：そうなって当然のこと</p>\n</div>①<u>それほど本気ではない</u>理由として、本文から考えられることはどれか。",
+      "options": [
+        "1. いまの仕事が嫌なわけではないこと",
+        "2. いまから転職をするのは難しいこと",
+        "3. いまの仕事がとても充実していること",
+        "4. いままで別の仕事をしたことがないこと"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Benar: 'いまの仕事に大きな不満はないが…' sehingga tidak terlalu serius ingin pindah kerja. ✓</div><div class=\"exp-row\">2. Salah: tidak menyebut kesulitan pindah kerja saat ini.</div><div class=\"exp-row\">3. Salah: penulis menyebut tidak terlalu menarik ('格別面白いというわけでもない').</div><div class=\"exp-row\">4. Salah: tidak disebutkan dalam teks.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">いまの仕事が嫌なわけではないこと</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Alasan penulis tidak terlalu serius ingin pindah kerja adalah karena ia tidak memiliki ketidakpuasan besar terhadap pekerjaannya saat ini.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m67",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 67,
+      "prompt": "②<u>自分の仕事</u>とはどのような仕事か。",
+      "options": [
+        "1. 特別な才能が必要な仕事",
+        "2. 他人がうらやましがる仕事",
+        "3. 自分に最も合っている仕事",
+        "4. 子供の頃から憧れていた仕事"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: penulis menyebut 'たとえ平凡な才能でも'.</div><div class=\"exp-row\">2. Salah: tidak membahas pekerjaan yang membuat orang lain iri.</div><div class=\"exp-row\">3. Benar: '自分にピッタリの仕事を探せばよい' / '自分だけの必然'. ✓</div><div class=\"exp-row\">4. Salah: penulis menegaskan bukan dunia impian masa kecil ('そんな憧れの世界ではない').</div><div class=\"exp-divider\"></div><div class=\"exp-row\">自分に最も合っている仕事</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">'Pekerjaan milik sendiri' adalah pekerjaan yang paling cocok dengan diri sendiri, meski dengan bakat biasa-biasa saja.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m68",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 68,
+      "prompt": "この文章で筆者が言いたいことは何か。",
+      "options": [
+        "1. 職業の選択が自由になり、昔よりも自分に合った仕事を探しやすくなった。",
+        "2. 自由に仕事を選べるので、仕事の本質を理解したいと考える人が増えている。",
+        "3. 自由に仕事を選べる環境で、だれもが自分に適した仕事をしたいと考えている。",
+        "4. 職業の選択の幅が拡がったため、いまではだれでも自由に転職できるようになった。"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: bacaan justru menyebut jarang yang bisa dengan bangga bilang itu pekerjaannya sendiri.</div><div class=\"exp-row\">2. Salah: tidak menyatakan bertambahnya orang yang ingin memahami esensi kerja.</div><div class=\"exp-row\">3. Benar: '誰しも自分だけの仕事を探しているのだろう' dan '誰しも、自由な職業選択における自分だけの“必然”を求めている'. ✓</div><div class=\"exp-row\">4. Salah: bukan membahas bebas berpindah kerja.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">自由に仕事を選べる環境で、だれもが自分に適した仕事をしたいと考えている。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pesan utama penulis adalah di lingkungan pilihan karier yang luas dan bebas ini, setiap orang mencari pekerjaan yang paling cocok untuk dirinya.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m69",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 69,
+      "prompt": "<div class=\"dokkai-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.85;\">\n<p><strong>【A】</strong><br>\n　社内にばかりいると、ビジネスマンとして（注1）人脈も広がらない。そこで、セミナーや勉強会、講演会などに出かけて自己を磨いている人も多いはずだ。しかし意外と、あまりメモもとらず、「聞きっぱなし」という人も多いのではないだろうか。<br>\n　話を聞いているときは「なるほどなあ」と思っていても、それを的確にメモしてなければ、あとになって「あの話は何だったっけ」ということになる。人間は忘れやすい動物なのだ。<br>\n　では、こういうときのメモはどうすればいいか？<br>\n　基本的なことは、話の内容をいちいちすべてメモしまい、ということである。（注2）漫然と聞いて、話したことをすべてメモしていたら、（注3）核心が見えなくなる。そこで、自分の仕事やライフスタイルに関係すること、本当に興味のあることしかメモしないのである。<br>\n<span style=\"display:block; text-align:right; font-size:0.9em;\">（坂戸健司『メモの技術』による）</span></p>\n<p><strong>【B】</strong><br>\n　昔、ある大学者が、尋ねてきた（注4）同郷の後輩の大学生に、一字一句教授のことばをノートにとるのは（注5）愚だと訓えた。いまどきの大学で、ノートをとっている学生はいないけれども、戦前の講義といえば、一字一句ノートするのは常識であった。教授も、筆記に（注6）便なように、一句一句、ゆっくり話したものだ。<br>\n　その大学者はそういう時代に、全部ノートするのは結局頭によく入らないという点に気付いていたらしい。大事な数字のほかは、ごく要点だけをノートに記入する。その方がずっとよく印象に残るというのである。<br>\n　字を書いていると、そちらに気をとられて、（注7）内容がおろすになりやすい。<br>\n<span style=\"display:block; text-align:right; font-size:0.9em;\">（外山滋比古『思考の生理学』による）</span></p>\n<p style=\"font-size:0.85em; color:var(--text-muted);\">（注1）人脈：人のつながり　（注2）漫然と：あまり注意しないで、なんとなく　（注3）核心：一番大切な部分　（注4）同郷の：同じ出身地の　（注5）愚だ：ばかだ　（注6）便なように：便利なように　（注7）内容がおろすになりやすい：内容に注意が向かなくなりやすい</p>\n</div>Aは、なぜメモをとることを勧めているのか。",
+      "options": [
+        "1. 話の内容を忘れないようにするため",
+        "2. 話の内容に集中できるようにするため",
+        "3. 話の内容に興味が持てるようにするため",
+        "4. 話の内容を聞き落とさないようにするため"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Benar: '的確にメモしてなければ、あとになって「あの話は何だったっけ」ということになる。人間は忘れやすい動物なのだ。' ✓</div><div class=\"exp-row\">2. Salah: tidak menyebut tujuan agar lebih fokus.</div><div class=\"exp-row\">3. Salah: mencatat yang memang sudah diminati, bukan agar muncul minat.</div><div class=\"exp-row\">4. Salah: bukan agar tidak salah dengar.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">話の内容を忘れないようにするため</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Teks A menganjurkan mencatat karena manusia mudah lupa sehingga perlu catatan agar tidak lupa isi pembicaraan.</div>",
+      "mondai_header": "問題12 次AとBはそれぞれ、ノートやメモのとり方について書かれた文章である。二つの文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選んでください。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m70",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 70,
+      "prompt": "AとBで共通して述べられていることは何か。",
+      "options": [
+        "1. メモやノートに話の内容のすべては書かないほうがよい。",
+        "2. 聞いたことをすべてメモやノートに書くと記憶に残りやすい。",
+        "3. 印象に残ったことだけを後でメモやノートにまとめるとよい。",
+        "4. メモやノートを的確にとれば話に関心が持てるようになる。"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Benar: A: '話の内容をいちいちすべてメモしまい'; B: '全部ノートするのは結局頭によく入らない...ごく要点だけをノートに記入する'. ✓</div><div class=\"exp-row\">2. Salah: bertentangan dengan keduanya.</div><div class=\"exp-row\">3. Salah: tidak disebutkan merangkumnya belakangan.</div><div class=\"exp-row\">4. Salah: tidak dibahas di B.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">メモやノートに話の内容のすべては書かないほうがよい。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Persamaan A dan B adalah sama-sama menyarankan agar tidak mencatat seluruh isi pembicaraan kata demi kata, melainkan intinya saja.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m71",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 71,
+      "prompt": "<div class=\"dokkai-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.85;\">\n<p style=\"text-align:center;\">（　①　）</p>\n<p>　この言葉は私のオリジナルです。この考え方にたどり着いたのは38歳のときですが、その頃から努力することにたいして抵抗がなくなり、とても生きやすくなりました。</p>\n<p>　私たちはなぜか、中学、高校生の頃に「努力する姿」を人に見せるのをやめてしまいます。試験前の（注1）ガリ勉や運動会前の徒競走の（注2）猛練習などが、人に知られると気恥ずかしくなってしまうのです。</p>\n<p>　その心境は複雑です。まず結果が出なかったとき「あいつ、あれだけやってダメだった」とバカにされるのを恐れます。結果が出ても「あれだけ準備すれば当然だ」と評価が下がるのを恐れます。他者の評価を気にし始めると、いずれにせよ努力を（注3）隠すに越したことはないわけです。</p>\n<p>　それは社会人になっても同じです。得意技について「よほど努力しているのでしょうね」と褒められても、「たいしたことはしていません」と<u>②自分の努力をわざわざ否定してしまったりする</u>わけです。</p>\n<p>　しかし、この「謙遜して努力を隠す対応」はとても危険です。なぜなら、努力しなくていいことへの言い訳になる一方で、努力を「かっこう悪い」とする無意識の（注4）バリアになりかねないためです。</p>\n<p>　もちろん、努力すれば、すべてがなんとかなるわけではありませんが、努力なしでは何も始まりません。そのためには「努力」という言葉を生活に積極的に取り入れ、そのプロセスを楽しむ仕組みをつくらなければなりません。</p>\n<p>　そして、努力を客観視するための測定方法が「時間」なのです。</p>\n<p>　努力をする、しないはあくまで主観ですが、その分量を時間換算する仕組みを取り入れれば、自分がどこまで努力をしたのか、わかりやすく管理できるようになり、（注5）堂々と「〇〇については何年間やってきた」と言えます。</p>\n<p>　例えば、私はよく「文章を書くのが速い」と言われますが、その場合にこう返すのです。「大学卒業から16年間、独立するまで、文章で（注6）顧客にレポートを作る仕事でしたから速くないと困ります」と。</p>\n<p>　努力を時間で測定すれば、時間が有限だからこそ、何を努力するのか自分で考え、決めなければいけません。そうすれば、結果はあとからついてくる、という気持ちになれる魔法の言葉なのです。</p>\n<p style=\"text-align:right; font-size:0.9em;\">（勝間和代「勝間和代の人生を変えるコトバ」2009年4月11日付朝日新聞による）</p>\n<p style=\"font-size:0.85em; color:var(--text-muted);\">（注1）ガリ勉：成績を上げるために勉強ばかりする様子　（注2）猛練習：一生懸命練習すること　（注3）隠すに越したことはない：隠したほうがいい　（注4）バリア：障害となるもの　（注5）堂々と：自信のある様子で　（注6）顧客：大切な客</p>\n</div>（　①　）には、筆者の人生に影響を与えた言葉が入る。それはどれか。",
+      "options": [
+        "1. 努力する姿は、隠すことに価値がある",
+        "2. 努力すれば、他人からの評価は変わる",
+        "3. 努力は、かけた時間によって測定できる",
+        "4. 努力すれば、時間管理も上手になる"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: penulis justru mengkritik sikap menyembunyikan usaha.</div><div class=\"exp-row\">2. Salah: tidak membahas perubahan penilaian orang lain.</div><div class=\"exp-row\">3. Benar: '努力を客観視するための測定方法が「時間」なのです。' / '努力を時間で測定すれば...'. ✓</div><div class=\"exp-row\">4. Salah: waktu dipakai sebagai alat ukur usaha, bukan hasil manajemen waktu.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">努力は、かけた時間によって<ruby>測定<rt>そくてい</rt></ruby>できる</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Kata kunci yang memengaruhi hidup penulis adalah bahwa usaha dapat diukur secara objektif melalui waktu yang dicurahkan.</div>",
+      "mondai_header": "問題13 次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m72",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 72,
+      "prompt": "②<u>自分の努力をわざわざ否定してしまったりする</u>のはなぜだと筆者は述べているか。",
+      "options": [
+        "1. 努力していると感じるのは自分の主観であり、他の人には理解できないから",
+        "2. 自分の努力の結果に対し、他人にいろいろ言われたり思われたりしたくないから",
+        "3. 他の人に比べると自分の努力は不十分で、もっと努力が必要だと思っているから",
+        "4. 自分の努力している姿を見せると、他人から謙虚な人だと思ってもらえないから"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: alasan subjektif tidak menjadi sebab menyangkal usaha.</div><div class=\"exp-row\">2. Benar: takut diejek jika gagal dan takut dinilai biasa saja jika berhasil ('他者の評価を気にし始めると'). ✓</div><div class=\"exp-row\">3. Salah: bukan karena merasa usahanya kurang.</div><div class=\"exp-row\">4. Salah: kerendahan hati justru disebut dampak/bentuk respons, bukan alasan awalnya.</div><div class=\"exp-divider\"></div><div class=\"exp-row\">自分の努力の結果に対し、他人にいろいろ言われたり思われたりしたくないから</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Alasannya adalah kekhawatiran terhadap penilaian orang lain atas hasil usaha kita.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m73",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 73,
+      "prompt": "筆者は「努力」についてどのように述べているか。",
+      "options": [
+        "1. 努力は主観的なものなので、どこまで努力するか自分で決めればよい。",
+        "2. 社会人になったら、努力している姿は他人にあまり見せないほうがよい。",
+        "3. よい結果を出すためには他人に自分の努力している姿を見せることが大切だ。",
+        "4. 何をどれだけ努力したかを確認しながら、努力自体を楽しむことが大切だ。"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: penulis menyarankan mengukurnya secara objektif dengan waktu.</div><div class=\"exp-row\">2. Salah: bertentangan dengan isi teks.</div><div class=\"exp-row\">3. Salah: penekanan bukan pada memamerkan usaha ke orang lain, melainkan mengelolanya sendiri.</div><div class=\"exp-row\">4. Benar: 'そのプロセスを楽しむ仕組みをつくらなければなりません' + mengukur dengan waktu agar jelas seberapa jauh usaha yang dilakukan. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">何をどれだけ努力したかを<ruby>確認<rt>かくにん</rt></ruby>しながら、努力自体を楽しむことが大切だ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Penulis menyatakan penting untuk memilih dan mengonfirmasi seberapa jauh usaha kita (lewat waktu) sembari menikmati proses usaha itu sendiri.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m74",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 74,
+      "prompt": "<div class=\"dokkai-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.85;\">\n<p style=\"text-align:center;\"><strong>2010年度　河山市市民セミナーⅢ<br>「ビジネス場面での効果的なコミュニケーション法」<br>参加者募集のお知らせ</strong></p>\n<p>　仕事をスムーズに進めるためには、コミュニケーションをうまくとることが重要です。このセミナーでは相手に自分の考えを効果的に伝えるためのコミュニケーション法を学びます。</p>\n<p>・<strong>講師</strong>：鈴木花子（心理カウンセラー『社会人のコミュニケーション』秋川出版　著者）<br>\n・<strong>対象</strong>：河山市在住・在勤の18歳以上の社会人（河山市職員を除きます。）<br>\n・<strong>受講料</strong>：無料<br>\n・<strong>定員</strong>：20名（応募者多数の場合は抽選になります。結果ははがきでお知らせします。）<br>\n・<strong>日程</strong>：平成22年10月1日〜10月29日　毎週金曜日　全5回　19:00〜20:30<br>\n・<strong>会場</strong>：河山市市民センター　第一会議室（河山市上町3−5−2）<br>\n・<strong>申し込み方法</strong>：①〜③のいずれかの方法でお申し込みください。<br>\n　①市役所市民課窓口　受付時間：水曜日を除く　9:00〜17:00<br>\n　②はがき（「市民セミナーⅢ参加希望」と明記の上、住所、氏名、年齢、電話番号を記入して、申し込み締め切り日必着で、下記までお送りください。はがき1枚につき1名のみ受付可能です。〒432−0001　河山市本町1−1−1　河山市役所市民課　市民セミナー係）<br>\n　③市役所ホームページ（http://www.city.kawavama.lg.jp/）　市民セミナーのページからお申し込みください。毎日午前2:00〜5:00はホームページの点検作業のため申し込めません。<br>\n・<strong>申し込み締め切り</strong>：平成22年9月17日（金）</p>\n</div>この市民セミナーを受講できるのは次のうちのだれか。",
+      "options": [
+        "1. 市外から河山市の大学に通学している21歳の女性",
+        "2. 河山市のスーパーに勤務している35歳の男性",
+        "3. 河山市外の自宅で学習塾を開いている46歳の女性",
+        "4. 河山市役所の市民課に勤めている53歳の男性"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: bukan pekerja/warga dewasa ('社会人'), melainkan mahasiswi dari luar kota.</div><div class=\"exp-row\">2. Benar: memenuhi semua syarat: berusia ≥18 tahun, bekerja di Kota Kawayama ('在勤'), pekerja dewasa ('社会人'), bukan pegawai pemkot. ✓</div><div class=\"exp-row\">3. Salah: tinggal dan bekerja di luar Kota Kawayama.</div><div class=\"exp-row\">4. Salah: pegawai Kota Kawayama dikecualikan ('河山市職員を除きます').</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>河山市<rt>かわやまし</rt></ruby>のスーパーに勤務している35歳の男性</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Peserta yang memenuhi syarat adalah pekerja berusia 18 tahun ke atas yang tinggal atau bekerja di Kota Kawayama, selain pegawai kota tersebut.</div>",
+      "mondai_header": "問題14 次の河山市市民セミナーの案内を読んで、下の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_m75",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "langread",
+      "question_order": 75,
+      "prompt": "このセミナーの申し込みについて、正しいものはどれか。",
+      "options": [
+        "1. 定員が20名なので早く申し込む必要がある。",
+        "2. 市役所で申し込む場合は、水曜日の決められた時間に行く。",
+        "3. はがきで申し込む場合は、1枚で何人でも申し込むことができる。",
+        "4. ホームページから申し込む場合は、申し込めない時間がある。"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Salah: jika pendaftar melebihi kuota akan diundi ('応募者多数の場合は抽選になります'), bukan siapa cepat dia dapat.</div><div class=\"exp-row\">2. Salah: loket kantor kota tidak menerima pada hari Rabu ('水曜日を除く').</div><div class=\"exp-row\">3. Salah: 1 kartu pos hanya berlaku untuk 1 orang ('はがき1枚につき1名のみ').</div><div class=\"exp-row\">4. Benar: situs web tidak bisa dipakai mendaftar setiap pukul 02.00–05.00 karena pemeliharaan ('毎日午前2:00〜5:00はホームページの点検作業のため申し込めません'). ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">ホームページから申し込む場合は、申し込めない時間がある。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pernyataan yang benar adalah pendaftaran melalui situs web memiliki jam tutup harian (02.00–05.00) untuk pemeliharaan.</div>",
+      "mondai_header": null,
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l1",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 1,
+      "prompt": "1番",
+      "options": [
+        "1. アパートの情報誌を買いに行く",
+        "2. 不動産屋に行く",
+        "3. きぼうのじょうけんを書きだす",
+        "4. 住みたいまちを歩く"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. アパートの情報誌を買いに行く (membeli majalah info apartemen): ×, sudah sedang dilihat sekarang.</div><div class=\"exp-row\">2. 不動産屋に行く (pergi ke agen properti): ×, belum dilakukan sekarang.</div><div class=\"exp-row\">3. きぼうのじょうけんを書きだす (menuliskan syarat yang diinginkan): ×, perempuan sudah melakukannya ('それは一応やったんだけどね').</div><div class=\"exp-row\">4. 住みたいまちを歩く (berjalan-jalan di kota tempat ingin tinggal): ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 女の人はこの後何をしますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>M：青木さん、何見てるの？<br>F：ああ、これ？アパートの情報が載ってる雑誌。今アパート探してるんだ。そういえば、山田君って最近引っ越ししたんだよね。どうやって部屋探したの？<br>M：そうだな。もちろん、不動産屋にも行ったんだけど、不動産屋に行く前に、家賃とか日当たりとか、気になる条件をノートに書き出して、整理してみたよ。<br>F：それは一応やったんだけどね。<br>M：そうなんだ。あと、住みたい町に実際に行ってみるといいよ。運がよければ、歩いているうちによさそうなアパートが見つかるかもしれないし。住みたい町はもう決まってるの？<br>F：うん、一応候補あるの。今日はもう授業ないし、これからちょっと行ってみよう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Perempuan itu sudah mencatat syarat yang diinginkan, jadi setelah ini ia akan langsung pergi berjalan-jalan melihat kota kandidat tempat tinggalnya.</div>",
+      "mondai_header": "問題1 問題1では、まず質問を聞いてください。それから話を聞いて、問題用紙の1から4の中から、最もよいものを一つ選びなさい。",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m1_q1.mp3",
+      "audio_label": "問題1・1番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l2",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 2,
+      "prompt": "2番",
+      "options": [
+        "1. 家具が倒れないようにする",
+        "2. 家具を買うこと",
+        "3. デパートに行って避難用のセットを買う。",
+        "4. 家族の避難場所を決める。"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 家具が倒れないようにする (mencegah perabot tumbang): ×, semua perabot di rumahnya rendah jadi aman.</div><div class=\"exp-row\">2. 家具を買うこと (membeli perabot): ×, tidak disarankan.</div><div class=\"exp-row\">3. デパートに行って避難用のセットを買う。 (pergi ke department store membeli paket evakuasi): ✓</div><div class=\"exp-row\">4. 家族の避難場所を決める。 (menentukan tempat evakuasi keluarga): ×, semua keluarganya tinggal di luar negeri.</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 女の人は地震に備えて何をしておけばいいですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>F：この間の地震、かなり揺れて怖かったね。地震が来た時のために、何かしとかなくちゃって思ってるんだけど、実際にどういうことをすればいいのかな。<br>M：やっぱり怖いのは家具が倒れることだから、本棚とか背の高い家具があったら、かべに固定したほうがいいよ。<br>F：ああ、でも、うちの家具みんな背が低いから、それは大丈夫かな。<br>M：そっか。あ、それから、避難用のセットがある？すぐ持ち出せるように水や食べ物の入れた袋は必ず用意しといたほうがいいって、テレビで言ったよ。<br>F：あ、それは持ってないな。どこで売ってるの？<br>M：デパートとかにあるよ。<br>F：じゃ、探してみる。<br>M：あとは、うちの人と話し合って、家族の避難場所を決めておいたほうがいいよ。<br>F：あ、でも、今家族は皆海外に住んでるから、それは関係ないかな。いろいろありがとう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Satu-satunya persiapan yang belum dimiliki perempuan itu dan relevan baginya adalah membeli paket darurat evakuasi di department store.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m1_q2.mp3",
+      "audio_label": "問題1・2番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l3",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 3,
+      "prompt": "3番",
+      "options": [
+        "1. 0001　01",
+        "2. 0001　02",
+        "3. 0503　02",
+        "4. 0503　09"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 0001　01: ×, 01 adalah pagi (午前中).</div><div class=\"exp-row\">2. 0001　02: ✓: 0001 untuk hari ini (本日) dan 02 untuk siang/sore (午後).</div><div class=\"exp-row\">3. 0503　02: ×, 0503 hanya contoh tanggal 3 Mei.</div><div class=\"exp-row\">4. 0503　09: ×, 09 untuk tidak memilih waktu tertentu.</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 今日の午後の診察を予約するには、どの番号を押せばいいですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>F：山川病院自動予約システムです。最初にご希望のお日を4桁の番号で御入力ください。五月三日なら0503となります。ただし、本日の診察をご希望の方は日ではなく、0001とご入力ください。次に、午前中をご希望なら、続けて01、午後なら、02。特にご希望のない方は09と入力してください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Untuk reservasi pemeriksaan hari ini (0001) pada siang/sore hari (02), nomor yang harus ditekan adalah 0001 02.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m1_q3.mp3",
+      "audio_label": "問題1・3番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l4",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 4,
+      "prompt": "4番",
+      "options": [
+        "1. 田中さんへ：会議の時間が変わりました",
+        "2. 田中さんへ：明日の会議に出席してください",
+        "3. 田中さんへ：サクラ印刷の山川さんに電話してください",
+        "4. 田中さんへ：サクラ印刷の山川さんが再度電話をくださいます"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 会議の時間が変わりました (jam rapat berubah): ×, tidak dibahas.</div><div class=\"exp-row\">2. 明日の会議に出席してください (hadirlah rapat besok): ×, bukan isi pesan.</div><div class=\"exp-row\">3. サクラ印刷の山川さんに電話してください (harap hubungi Yamakawa dari Percetakan Sakura): ✓</div><div class=\"exp-row\">4. サクラ印刷の山川さんが再度電話をくださいます (Yamakawa akan menelepon lagi): ×, perempuan berjanji agar Tanaka yang menelepon balik.</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 女の人は同僚の田中さんにどんなメモを書きますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>F：はい、富士出版です。<br>M：お世話になっております。桜印刷の山川ですが、田中さんはいらっしゃいますか。<br>F：お世話になっております。あいにく田中は席をはずしておりまして、2時からミーティングがあるので、その前には戻る予定ですが。<br>M：そうですか、実は先ほど、私が留守の間、田中さんからお電話をいただいたようで、明日の会議の件だと伝言があったんですが。<br>F：そうですか。では、田中が戻り次第、山川さんに折り返しお電話差し上げるよう伝えましょうか。<br>M：お願いできますか。<br>F：はい、かしこまりました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Perempuan itu berjanji menyampaikan pesan kepada Tanaka agar segera menelepon balik Yamakawa dari Percetakan Sakura begitu kembali ke meja.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m1_q4.mp3",
+      "audio_label": "問題1・4番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l5",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 5,
+      "prompt": "5番",
+      "options": [
+        "1. 字の間違いを直す",
+        "2. さんこうぶんけんの書き方を直す",
+        "3. グラフを直す",
+        "4. ろんぶんのコピーを2部作る"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 字の間違いを直す (memperbaiki salah ketik huruf): ×, memang ada, tapi bukan yang diminta pertama kali.</div><div class=\"exp-row\">2. さんこうぶんけんの書き方を直す (memperbaiki cara tulis daftar pustaka): ×, bukan prioritas pertama.</div><div class=\"exp-row\">3. グラフを直す (memperbaiki grafik yang masih memakai data lama): ✓</div><div class=\"exp-row\">4. ろんぶんのコピーを2部作る (membuat 2 salinan skripsi): ×, tahun ini jumlah pengumpulan menjadi 3 rangkap.</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 学生はこの後、まず何をしなければなりませんか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>男：先生、先日お渡しした論文の件なんですが、見ていただけましたでしょうか。<br>女：うん、よくかけてましたよ。いくつかの字の間違いがあったのと、参考文献の書き方にちょっと気になる点がありましたけどね。<br>男：あ、はい。<br>女：あとは、このグラフの値、これで正しいですか。<br>男：えーと、あ、すみません。直したはずだったんですが、古いほうのデータです。<br>女：大事なところだから、まずはここだけ直して、すぐ見せてください。<br>男：はい、わかりました。<br>女：あ、それから、今年から提出部数が3部になったから、忘れないでね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dosen mengatakan data grafik adalah bagian penting dan meminta mahasiswa memperbaiki grafik tersebut terlebih dulu ('まずはここだけ直して').</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m1_q5.mp3",
+      "audio_label": "問題1・5番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l6",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 6,
+      "prompt": "1番",
+      "options": [
+        "1. 友達とつりに行く",
+        "2. 病院に友達のおみまいに行く",
+        "3. 友達のアパートに行く",
+        "4. 店に自転車を取りに行く"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 友達とつりに行く (memancing bersama teman): ×, rencana awal yang batal karena teman kecelakaan.</div><div class=\"exp-row\">2. 病院に友達のおみまいに行く (menjenguk teman di rumah sakit): ×, hanya saran ibu.</div><div class=\"exp-row\">3. 友達のアパートに行く (pergi ke apartemen teman): ✓</div><div class=\"exp-row\">4. 店に自転車を取りに行く (mengambil sepeda ke toko): ×, sepeda diantar ke apartemen teman.</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 息子は明日、どこに行くといっていますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>息子：明日、午前中から出かけるからね。<br>母親：ああ、友達と釣りに行くんだよね。<br>息子：んん。それが、その友達が先週自転車で転んで、足怪我しちゃってね。今、入院してるんだ。<br>母親：じゃあ、お見舞いに行ってあげなくちゃ。<br>息子：ううん。明日はね、あいつのアパートに行くんだ。<br>母親：えっ。<br>息子：その時の自転車が、修理に出してあってね。直ったから、明日配達してもらうことになったんだ。<br>母親：そう。<br>息子：店に取りに行ってもいいんだけど。おれが乗って、また壊しちゃってもまずいし。<br>母親：それはそうね。<br>息子：あいつ一人暮らしだから、代わりに俺が受け取るってわけ。<br>母親：そうなの。それは御苦労さまね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Anak laki-laki itu menjelaskan bahwa besok ia akan pergi ke apartemen temannya untuk mewakili menerima sepeda yang telah selesai diperbaiki.</div>",
+      "mondai_header": "問題2 問題2では、まず質問を聞いてください。そのあと、問題用紙のせんたくしを読んでください。読む時間があります。それから話を聞いて、問題用紙の1から4の中から、最もよいものを一つ選びなさい。",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m2_q1.mp3",
+      "audio_label": "問題2・1番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l7",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 7,
+      "prompt": "2番",
+      "options": [
+        "1. せんぱいにしょうかいしてもらったから",
+        "2. 大学での専門が役に立ちそうだから",
+        "3. 給料が高いから",
+        "4. 今住んでいるところから通えるから"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. せんぱいにしょうかいしてもらったから (diperkenalkan senior): ×, perusahaan itu juga menerima, tapi bukan yang dipilih.</div><div class=\"exp-row\">2. 大学での専門が役に立ちそうだから (jurusan kuliahnya tampak bisa bermanfaat): ✓</div><div class=\"exp-row\">3. 給料が高いから (gajinya tinggi): ×, gajinya biasa saja ('給料はそんなでもない').</div><div class=\"exp-row\">4. 今住んでいるところから通えるから (bisa pulang-pergi dari rumah sekarang): ×, perusahaannya jauh jadi harus pindah rumah.</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 男の学生が就職する会社を選んだ理由は何ですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>女：就職、決まったんだって。先輩に紹介してもらった、あの会社？<br>男：うーん。あそこも採用の連絡はもらったんだけど、決めたのは先生に紹介してもらった会社。そこだと、大学で勉強したことを活かせそうなんだ。<br>女：そう、それはよかったね。<br>男：仕事はハードだし、帰りも遅くなるらしいんだけどね。<br>女：でも、残業代付くんでしょ。<br>男：まあ、一応ね。それより、会社が遠くて、引っ越しもしなくちゃいけないんだ。それがちょっとね。<br>女：でも、まあ、決まってよかったじゃない。<br>男：そうだね。給料はそんなでもないけど、頑張ってみるよ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Mahasiswa laki-laki itu memilih perusahaan yang diperkenalkan dosen karena ilmu yang dipelajarinya di universitas tampaknya bisa dimanfaatkan di sana.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m2_q2.mp3",
+      "audio_label": "問題2・2番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l8",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 8,
+      "prompt": "3番",
+      "options": [
+        "1. 電車が事故で遅れたから",
+        "2. ドアの近くの人が動かなかったから",
+        "3. ドアが開かなかったから",
+        "4. 電車が止まらなかったから"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 電車が事故で遅れたから (kereta telat karena kecelakaan): ×, ia memaklumi hal itu ('それはしょうがないと思うんだけど').</div><div class=\"exp-row\">2. ドアの近くの人が動かなかったから (orang dekat pintu tidak mau bergeser): ✓</div><div class=\"exp-row\">3. ドアが開かなかったから (pintu tidak terbuka): ×, tidak disebutkan.</div><div class=\"exp-row\">4. 電車が止まらなかったから (kereta tidak berhenti): ×, tidak disebutkan.</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 男の学生はどうして怒っていますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>男：おはよう。<br>女：おはよう。あれっ、今日授業、2時間目からだっけ。<br>男：ううん。1時間目からだよ。ねえ、聞いてよ。今日学校に来るときの電車のことなんだけど。<br>女：うん、どうしたの。<br>男：今朝、事故があったみたいで。いつもより電車が込んでてね。<br>女：うん。<br>男：それはしょうがないと思うんだけど、電車を降りようとしても、どうも近くにいる人が、なかなか動いてくれなくて。<br>女：ええー。<br>男：それで「すみません降ります」って言ったんだけど、結局降りられなくて。<br>女：ええー。大変だったね。<br>男：次の駅まで行っちゃったんだよ。<br>女：そうなんだ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ia kesal karena orang-orang di dekat pintu kereta tidak mau bergeser meskipun sudah diberi tahu 'permisi, saya mau turun', sehingga ia terbawa sampai stasiun berikutnya.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m2_q3.mp3",
+      "audio_label": "問題2・3番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l9",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 9,
+      "prompt": "4番",
+      "options": [
+        "1. 医者に吸うなと言われたから",
+        "2. 身近な人にめいわくがかかるから",
+        "3. 吸えない場所が増えているから",
+        "4. たばこが値上がりしているから"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 医者に吸うなと言われたから (dilarang dokter): ×, dulu tetap merokok meski dilarang dokter.</div><div class=\"exp-row\">2. 身近な人にめいわくがかかるから (berdampak/merepotkan orang terdekat/keluarga): ✓</div><div class=\"exp-row\">3. 吸えない場所が増えているから (tempat larangan merokok bertambah): ×, hanya hal yang membantu bertahan.</div><div class=\"exp-row\">4. たばこが値上がりしているから (harga rokok naik): ×, komentar perempuan.</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 男の人はどうして禁煙することにしたと言っていますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>女：あれっ。たばこ、やめたの？<br>男：うん。禁煙したんだ。<br>女：ええー。前は医者に吸うなと言われても、吸ってたのに。<br>男：うん。実は、結婚してからね、家族への影響も考えるようになってね。<br>女：そう。確かに。たばこは吸う人じゃなくて、周囲の人にも悪いって言われているよね。<br>男：うん。はじめは難しいかなって思ってたんだけど、駅とか、吸えない場所も増えてきてるし。もう、結構続いてるんだ。<br>女：そう。最近、たばこも値上がりしてるし、ちょうどいい機会かもね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pria itu mulai berhenti merokok setelah menikah karena memikirkan dampaknya terhadap keluarga (orang terdekat).</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m2_q4.mp3",
+      "audio_label": "問題2・4番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l10",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 10,
+      "prompt": "5番",
+      "options": [
+        "1. かぜをひいたから",
+        "2. バイトを交代するから",
+        "3. 旅行に行くことになったから",
+        "4. 本をまだ読んでいないから"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. かぜをひいたから (sedang masuk angin): ×, yang sakit adalah teman kerja paruh waktunya.</div><div class=\"exp-row\">2. バイトを交代するから (menggantikan shift kerja paruh waktu teman): ✓</div><div class=\"exp-row\">3. 旅行に行くことになったから (pergi berlibur): ×, itu kejadian sebelumnya saat teman menggantikannya.</div><div class=\"exp-row\">4. 本をまだ読んでいないから (belum membaca buku): ×, hanya menyinggung pengembalian buku pinjaman.</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 女の人はどうして勉強会に参加できませんか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>女：あっ。木村です。明日の勉強会のことなんだけど、悪いけど、急に行けなくなっちゃったの。風邪をひいたから、バイトを代わってほしいって、頼まれちゃって。私も、この前旅行したとき代わってもらったから、断りにくくて。急でごめんね。あと、借りてた本返すの、今度、大学で会ったときでいいかな。また、あとで電話するね。じゃあ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Perempuan itu tidak bisa ikut kelompok belajar besok karena diminta menggantikan shift kerja paruh waktu temannya yang sedang sakit.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m2_q5.mp3",
+      "audio_label": "問題2・5番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l11",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 11,
+      "prompt": "6番",
+      "options": [
+        "1. 流行りにのれたこと",
+        "2. 体力がついたこと",
+        "3. よく眠れるようになったこと",
+        "4. せいしんてきに強くなったこと"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. 流行りにのれたこと (bisa ikut tren): ×, justru membuatnya agak malu.</div><div class=\"exp-row\">2. 体力がついたこと (stamina meningkat): ×, memang tidak mudah lelah, tapi bukan yang paling utama.</div><div class=\"exp-row\">3. よく眠れるようになったこと (tidur lebih nyenyak): ×, juga baik, tapi bukan yang terbaik ('何より').</div><div class=\"exp-row\">4. せいしんてきに強くなったこと (menjadi kuat secara mental): ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 女の人は、ジョギングを始めて、一番良かったことは何だと言っていますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>男：そういえば、先輩ジョギング始めたそうですね。<br>女：そうなの。最近、流行ってるらしいから。流行りにのってるみたいで、何だか恥ずかしいんだけどね。<br>男：はは。ジョギングすると、体力ってつくもんなんですか。<br>女：ううん。そうね。前に比べたら、疲れにくくなったかな。それに、よく眠れるよ。<br>男：そうですか。いいですね。<br>女：うん。それにね。実は何より、気持ちの面でも、すごくいいんだ。何ていうか、例えば、嫌なことがあっても落ち込みにくくなったり。<br>男：へえ。<br>女：だからね。どっちかって言うと、心の健康のために、しばらく続けてみようと思ってるんだ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Hal terbaik ('何より') menurutnya adalah manfaat mental: tidak mudah terpuruk saat mengalami hal tidak menyenangkan.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m2_q6.mp3",
+      "audio_label": "問題2・6番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l12",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 12,
+      "prompt": "1番",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. 鼠の行動について (tentang perilaku tikus): ✓</div><div class=\"exp-row\">2. 鼠の種類について (tentang jenis tikus): ×</div><div class=\"exp-row\">3. リンゴの被害について (tentang kerusakan apel): ×</div><div class=\"exp-row\">4. リンゴの育て方について (tentang cara menanam apel): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 講演のテーマは何でしたか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>先日、リンゴ農家の方に頼まれて、講演会で話してきました。今、リンゴ農家では、鼠による被害が問題になっています。鼠がリンゴの木をかじって、ひどいときには、木が死んでしまうこともあるんですね。いいリンゴを作るためには、鼠の行動を知らないと、対策が立てられません。そこで、鼠の研究をしている私が講演をしたというわけです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dosen tersebut adalah peneliti tikus yang memberi ceramah mengenai perilaku tikus agar petani apel bisa menyusun langkah penanggulangan.</div>",
+      "mondai_header": "問題3 問題3では、問題用紙に何も印刷されていません。この問題は、全体としてどんな内容を聞く問題です。話の前に質問はありません。まず話を聞いてください。それから、質問とせんたくしを聞いて、1から4の中から、最もよいものを一つ選びなさい。",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m3_q1.mp3",
+      "audio_label": "問題3・1番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l13",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 13,
+      "prompt": "2番",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. 飛行機の予約 (reservasi pesawat): ✓</div><div class=\"exp-row\">2. 旅行会社の営業時間 (jam buka agen perjalanan): ×</div><div class=\"exp-row\">3. セミナーの日程 (jadwal seminar): ×</div><div class=\"exp-row\">4. ホテルのキャンセル (pembatalan hotel): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 何についてのメッセージですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>ヒガシ旅行の田中です。あの、お問い合わせいただきました、韓国行きの件でご連絡いたします。ご希望の飛行機はあいにく席がいっぱいでして、キャンセル待ちか次の便への変更が必要となります。次の便でも午後4時には到着しますので、セミナーには間に合うかと思います。こちらは、まだ空席がございます。えー、私は午後8時ごろまでは店におりますので、ご連絡いただけますでしょうか。また、ホテルのご予約なども承っておりますので、よろしくお願いします。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pesan suara dari agen perjalanan itu membahas ketersediaan kursi dan perubahan jadwal pemesanan tiket pesawat ke Korea.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m3_q2.mp3",
+      "audio_label": "問題3・2番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l14",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 14,
+      "prompt": "3番",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 仕事を続ける工夫 (kiat terus bekerja): ×</div><div class=\"exp-row\">2. 収入を増やす工夫 (kiat menambah penghasilan): ×</div><div class=\"exp-row\">3. お金を節約する工夫 (kiat berhemat uang): ✓</div><div class=\"exp-row\">4. 家事の時間を節約する工夫 (kiat menghemat waktu pekerjaan rumah): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> この番組のテーマは何ですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>男：今日は山田美智子さんをゲストにお迎えいたしました。山田さんは、お子さんが生まれたのをきっかけに、専業主婦となられました。そのため、家庭の収入が減り、自然と節約するようになったそうです。いまでは、いろいろと工夫するのが楽しく、すっかり節約が趣味になっているとのことです。今日は、その中から毎日の生活の中で、すぐ実践できることを紹介していただきますので、どうぞ、メモを用意してご覧ください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tema acara TV ini adalah berbagai kiat berhemat uang sehari-hari yang bisa langsung dipraktikkan.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m3_q3.mp3",
+      "audio_label": "問題3・3番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l15",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 15,
+      "prompt": "4番",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 小学生との交流会の内容 (isi acara silaturahmi dengan siswa SD): ×</div><div class=\"exp-row\">2. 小学生との交流会の反省点 (evaluasi/hal yang perlu diperbaiki dari acara dengan siswa SD): ✓</div><div class=\"exp-row\">3. クリスマスパーティの内容 (isi pesta Natal): ×</div><div class=\"exp-row\">4. クリスマスパーティの反省点 (evaluasi pesta Natal): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> リーダーの話の主な内容は何ですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>女：土曜日は、小学生との交流会、お疲れ様でした。子供たちはみんな、とても楽しんでくれていましたよね。先生方や保護者の方も、高く評価してくださったようで、よかったです。ただ、場所に問題があったようにもおもいます。最初は、広くて、動きやすくて、いいな、とおもっていたんですが、逆に広すぎて、子供たちと距離がありました。次回、来月のクリスマスパーティでは、内容だけじゃなく、このような点についても、気をつけたいとおもいます。えー、みなさんは、何か気づいた点はありませんか？</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Inti pembicaraan ketua klub adalah evaluasi kekurangan lokasi pada acara bersama siswa SD agar tidak terulang pada pesta Natal mendatang.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m3_q4.mp3",
+      "audio_label": "問題3・4番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l16",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 16,
+      "prompt": "5番",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 簡単で、楽しい。 (mudah dan menyenangkan): ×</div><div class=\"exp-row\">2. 忙しいが、面白い (sibuk tapi menarik/menyenangkan): ✓</div><div class=\"exp-row\">3. 単調で、つまらない。 (monoton dan membosankan): ×</div><div class=\"exp-row\">4. 仕事は多いが、簡単だ。 (pekerjaannya banyak tapi mudah): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 女の人は、新しい仕事について、どうおもっていますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>男：転職して、一ヶ月だったんだよね。どう？新しい会社は？<br>女：うん、最近やっと慣れてきたかな。覚えることがたくさんあって、結構、夜も遅いんだ。<br>男：そうなんだ。<br>女：うん。前の会社はあまりいそがしくなかったから、その点はよかったけど、単調だし、誰でもできる仕事だったからねえ。今は責任ある仕事をさせてもらえるから、それが、一番の魅力かな。毎日大変だけど、楽しいよ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Meskipun banyak yang harus dihafal dan sering pulang malam (sibuk), perempuan itu merasa pekerjaannya menyenangkan dan menarik karena penuh tanggung jawab.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m3_q5.mp3",
+      "audio_label": "問題3・5番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l17",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 17,
+      "prompt": "1番",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. あっ、電気、もう消すね。 (tidak nyambung): ×</div><div class=\"exp-row\">2. えっ、あたらしいの、買ってこなきゃ。 (respons tepat untuk bohlam mati): ✓</div><div class=\"exp-row\">3. うん、台所、きれいにしてね。 (tidak nyambung): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> あ、台所の電球、切れちゃったよ。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>1. あっ、電気、もう消すね。<br>2. えっ、あたらしいの、買ってこなきゃ。<br>3. うん、台所、きれいにしてね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat diberitahu lampu dapur putus, respons yang alami adalah 'Wah, harus beli yang baru nih.'</div>",
+      "mondai_header": "問題4 問題4では、問題用紙に何も印刷されていません。まず文を聞いてください。それから、それに対する返事を聞いて、1から3の中から、最もよいものを一つ選びなさい。",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m4_q1.mp3",
+      "audio_label": "問題4・1番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l18",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 18,
+      "prompt": "2番",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. あ、ちょっと見てるだけです。 (respons sopan saat hanya melihat-lihat): ✓</div><div class=\"exp-row\">2. いいえ、さっき来たばかりです。 (tidak nyambung): ×</div><div class=\"exp-row\">3. はい、なんでもけっこうです。 (tidak alami untuk pertanyaan staf toko): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> いらっしゃいませ。何かお探しですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>1. あ、ちょっと見てるだけです。<br>2. いいえ、さっき来たばかりです。<br>3. はい、なんでもけっこうです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Jawaban umum dan wajar ketika staf toko bertanya apakah ada yang dicari.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m4_q2.mp3",
+      "audio_label": "問題4・2番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l19",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 19,
+      "prompt": "3番",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 本当に悔しいね。 (belum ada hasil ujian): ×</div><div class=\"exp-row\">2. もう少し頑張るしかないか。 (sudah selesai berusaha): ×</div><div class=\"exp-row\">3. 今度こそ、受かりたいよね。 (sesuai dengan penantian pengumuman lulus): ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> やるだけのことはやったし、あとは合格発表の日を待つだけだね。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>1. 本当に悔しいね。<br>2. もう少し頑張るしかないか。<br>3. 今度こそ、受かりたいよね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat hanya tinggal menunggu hari pengumuman kelulusan, respons tepat adalah 'Kali ini benar-benar ingin lulus ya.'</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m4_q3.mp3",
+      "audio_label": "問題4・3番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l20",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 20,
+      "prompt": "4番",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. お世話になっております。 (salam bisnis tidak tepat): ×</div><div class=\"exp-row\">2. はい、大変おいしかったです。 (belum diminum): ×</div><div class=\"exp-row\">3. すみません。どうぞおかまいなく。 (ungkapan sopan saat ditawari teh): ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> あのう、お茶でもいかがですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>1. お世話になっております。<br>2. はい、大変おいしかったです。<br>3. すみません。どうぞおかまいなく。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ungkapan sopan yang wajar ketika tuan rumah menawarkan teh.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m4_q4.mp3",
+      "audio_label": "問題4・4番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l21",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 21,
+      "prompt": "5番",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. えっ、連絡が必要だったんだ。 (reaksi terhadap teguran harus memberi tahu lebih awal): ✓</div><div class=\"exp-row\">2. そう、今度は教えてもらえるといいね。 (subjek terbalik): ×</div><div class=\"exp-row\">3. 少しでも早く参加したかったんだ。 (tidak nyambung): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> ねえ、山田さん、参加できないのなら、もう少し早く教えてくれなくちゃ。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>1. えっ、連絡が必要だったんだ。<br>2. そう、今度は教えてもらえるといいね。<br>3. 少しでも早く参加したかったんだ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Respons alami terhadap teguran karena tidak memberi tahu lebih awal bahwa berhalangan hadir.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m4_q5.mp3",
+      "audio_label": "問題4・5番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l22",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 22,
+      "prompt": "6番",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. 楽しみにしてるんだ。 (mengiyakan dan antusias akan pergi): ✓</div><div class=\"exp-row\">2. 楽しんできてね。 (diucapkan oleh orang yang tidak pergi): ×</div><div class=\"exp-row\">3. たのしいでしょう。 (tidak alami sebagai jawaban atas '行くんでしょう'): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> たしか、あした中学の時のクラス会だったよね。行くんでしょう。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>1. 楽しみにしてるんだ。<br>2. 楽しんできてね。<br>3. たのしいでしょう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat ditanya 'besok reuni SMP kan, kamu pergi kan?', jawaban alami adalah 'Aku menantikannya.'</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m4_q6.mp3",
+      "audio_label": "問題4・6番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l23",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 23,
+      "prompt": "7番",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. つけておいてくれたんだね。ありがとう。 (tidak sesuai teguran): ×</div><div class=\"exp-row\">2. だって、暗い方が好きだから。 (bertentangan dengan lampu dibiarkan menyala): ×</div><div class=\"exp-row\">3. ごめん。本読んでて、寝ちゃったみたい。 (meminta maaf dan memberi alasan logis): ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 昨日、また電気、つけっぱなしで寝てたね。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>1. つけておいてくれたんだね。ありがとう。<br>2. だって、暗い方が好きだから。<br>3. ごめん。本読んでて、寝ちゃったみたい。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Respons tepat saat ditegur ketiduran membiarkan lampu menyala lagi.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m4_q7.mp3",
+      "audio_label": "問題4・7番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l24",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 24,
+      "prompt": "8番",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. こっちこそ、助かったよ。 (tidak nyambung): ×</div><div class=\"exp-row\">2. うん、忘れないようにするね。 (menyetujui untuk meminjamkan buku nanti): ✓</div><div class=\"exp-row\">3. じゃあ、悪いけど、お願いね。 (posisi terbalik): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> さっき言ってた本、今度、貸してもらえるとうれしいんだけど。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>1. こっちこそ、助かったよ。<br>2. うん、忘れないようにするね。<br>3. じゃあ、悪いけど、お願いね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat diminta meminjamkan buku lain kali, jawaban alami adalah 'Oke, aku usahakan tidak lupa.'</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m4_q8.mp3",
+      "audio_label": "問題4・8番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l25",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 25,
+      "prompt": "9番",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. お会いできて、良かったです。 (tidak diucapkan resepsionis sebelum bertemu): ×</div><div class=\"exp-row\">2. はい、少々お待ちください。 (respons tepat staf resepsionis): ✓</div><div class=\"exp-row\">3. 確かにお約束いたします。 (makna tidak sesuai): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> あのう、こちらで山田課長とお会いする約束なんですが。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>1. お会いできて、良かったです。<br>2. はい、少々お待ちください。<br>3. 確かにお約束いたします。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Respons standar dan sopan dari staf resepsionis ketika tamu menyebutkan janji temu.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m4_q9.mp3",
+      "audio_label": "問題4・9番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l26",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 26,
+      "prompt": "10番",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 大変ご無沙汰しております。 (untuk orang yang sudah lama tak bertemu, bukan perkenalan pertama): ×</div><div class=\"exp-row\">2. はい、相変わらずです。 (tidak cocok saat '初めまして'): ×</div><div class=\"exp-row\">3. 妻がお世話になっております。 (ungkapan sopan tepat dari suami kepada rekan istrinya): ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> ああ、田中さんのご主人ですか。初めまして。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>1. 大変ご無沙汰しております。<br>2. はい、相変わらずです。<br>3. 妻がお世話になっております。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dalam perkenalan pertama dengan kenalan/rekan istri, ungkapan standar suami adalah 'Terima kasih atas bantuannya kepada istri saya.'</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m4_q10.mp3",
+      "audio_label": "問題4・10番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l27",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 27,
+      "prompt": "11番",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. あぶないんだよね。ここ (menyetujui bahwa tikungan itu memang berbahaya): ✓</div><div class=\"exp-row\">2. へえ、痛かったでしょう。 (hampir tertabrak, belum benar-benar tertabrak): ×</div><div class=\"exp-row\">3. ここは問題ないよ。 (bertentangan): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> きのうね、この角で、自転車にぶつかりそうになっちゃったんだ。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>1. あぶないんだよね。ここ<br>2. へえ、痛かったでしょう。<br>3. ここは問題ないよ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat teman cerita hampir tertabrak sepeda di tikungan itu, respons alami adalah 'Di sini memang berbahaya ya.'</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m4_q11.mp3",
+      "audio_label": "問題4・11番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l28",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 28,
+      "prompt": "12番",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. いいえ、とんでもないです。 (tidak tepat untuk permintaan maaf atas kesalahan): ×</div><div class=\"exp-row\">2. 恐縮です。 (kurang tepat untuk situasi dimarahi): ×</div><div class=\"exp-row\">3. 申し訳ございません。 (permintaan maaf resmi yang tepat): ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 君、なんてことをしてくれたんだ。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>1. いいえ、とんでもないです。<br>2. 恐縮です。<br>3. 申し訳ございません。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat dimarahi atasan karena melakukan kesalahan besar, jawaban yang benar adalah meminta maaf dengan '申し訳ございません。'</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m4_q12.mp3",
+      "audio_label": "問題4・12番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l29",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 29,
+      "prompt": "1番",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 「みんなで歌おう」: ×, sedang dipinjam orang lain.</div><div class=\"exp-row\">2. 「懐かしい子供の歌」: ✓: dipilih kembali setelah melihat CD lagu anak dunia berbahasa asing.</div><div class=\"exp-row\">3. 「アニメの歌」: ×, ibu lebih memilih lagu yang dinyanyikannya waktu kecil.</div><div class=\"exp-row\">4. 「世界の子供の歌」: ×, berbahasa asing sehingga tidak jadi dipilih.</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 女の人は、今日、どのCDを借りますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>女：すみません。子供が好きそうな歌のCDを探してるんですけど。この4月に小学校に入ったばかりの子なんですが。<br>男：えーっと、こちらが子供向けのCDコーナーです。「みんなで歌おう」っていうCDが人気があるんですが、えーっと、あー、あいにく「みんなで歌おう」はいま、貸し出し中ですねえ。<br>女：そうですか。<br>男：えーっと、それから、こちらの「懐かしい子供の歌」は、昔懐かしい、小さいお子さん向けの歌ですね。それと、こちらの「アニメの歌」は、テレビの人気アニメの歌を集めたものです。<br>女：えー、いろいろあるんですね。息子には、アニメより、私が子供のころ歌ったような歌を聞かせたいですね。<br>男：あーあと、いろんな国の子供の歌を集めたCDもありますよ。「世界のこどもの歌」っていうんですが、こちらです。<br>女：あー、でもこれ外国語なんですね、やっぱりさっきのにします。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ibu itu menolak CD anime, tidak jadi mengambil CD lagu dunia karena berbahasa asing, dan memilih 'やっぱりさっきのにします' yaitu CD 「懐かしい子供の歌」.</div>",
+      "mondai_header": "問題5 問題5では長めの話を聞きます。メモをとってもかまいません。",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m5_q1.mp3",
+      "audio_label": "問題5・1番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l30",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 30,
+      "prompt": "2番",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 休日に3人で行く (3 orang di hari libur): ×</div><div class=\"exp-row\">2. 休日に2人で行く (2 orang di hari libur): ×</div><div class=\"exp-row\">3. 平日に3人で行く (3 orang di hari kerja/Senin): ✓</div><div class=\"exp-row\">4. 平日に2人で行く (2 orang di hari kerja): ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 遊園地へは、いつ、何人で行きますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>女：今日、遊園地の無料チケットをもらったのよ。<br>男：お、遊園地か。いいねえ。じゃあ今度の日曜日に、3人で行こうか。<br>女：休日だと混むだろうから早い時間に行ったほうがいいかもね。<br>子供：ねえねえ、僕、来週の月曜日、学校お休みだよ。<br>女：あら、そうだったわね。月曜日なら平日だし、空いてそうねえ。ねえ、仕事休めないの？<br>男：うーん、いまちょっと忙しいから、難しいなあ。<br>子供：でも、休みの日は、乗り物に乗るのにも、すごく待たされるって言ってたよ。空いてる日のほうが、たくさん遊べていいよ。<br>女：そうよねえ。仕方ない。じゃあ、お母さんと二人で行こうか。お父さん抜きで、空いてる遊園地で、思い切り楽しんじゃう？<br>男：おいおい、そんな、わかった。何とか休みを取らせてもらうよ。<br>子供：やったあ！</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Akhirnya ayah bersedia mengambil cuti pada hari Senin (hari kerja/平日) sehingga mereka bertiga pergi bersama ke taman hiburan.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m5_q2.mp3",
+      "audio_label": "問題5・2番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l31",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 31,
+      "prompt": "3番（質問1）",
+      "options": [
+        "1. リラックスコース",
+        "2. わくわくコース",
+        "3. ロマンコース",
+        "4. 欲張りコース"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. リラックスコース (pemandian air panas): ×, rencana awalnya saja.</div><div class=\"exp-row\">2. わくわくコース (pengalaman panen & berinteraksi dengan hewan): ✓</div><div class=\"exp-row\">3. ロマンコース (kastel yang terkenal di drama): ×, ini pilihan perempuan.</div><div class=\"exp-row\">4. 欲張りコース (makan soba lokal & belanja): ×, meski menarik, ia memilih pengalaman alam.</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 質問1：男の人はどのコースをえらびましたか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>男1：えー、明日は、皆様にお選びいただけるよう、コースを4つご用意しました。それぞれ、半日のコースなので、午前にひとつ、午後にひとつ、一日にふたつのコースを自由に組み合わせてご参加いただけます。まず、リラックスコース。こちらは、温泉をのんびり楽しむコースです。わくわくコースは、畑での収穫、牧場での動物との触れ合いを体験いただくコースです。ロマンコースでは、ドラマでも話題になりましたお城を訪ね、歴史を肌で感じていただきます。最後に、欲張りコース。このコースでは、地元名産のそばを味わっていただいたあと、大型ショッピングセンターでお買い物をしていただきます。<br>男2：どれにしようか、2人でひとつずつ、好きなの選んで一緒にまわろうか。<br>女：そうねえ。あなたはやっぱり、温泉？<br>男2：うーん、そのつもりだったんだけど、さっきの説明聞いてたら、いろいろ体験してみるのも悪くないかなって。今ってなかなか自然を感じるチャンスもないし。<br>女：いいわねえ。でも、そばはいいの？<br>男2：そばもすてがたいけど、今回はやっぱり、体験かな。<br>女：そう、じゃあ、ひとつはそれね。私は、ドラマで見てからここのお城気になってて、一度見てみたかったんだ。<br>男2：じゃあ、今回はそれで行こうか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pria itu berubah pikiran dari pemandian air panas ke paket pengalaman alam (わくわくコース).</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m5_q3.mp3",
+      "audio_label": "問題5・3番",
+      "image_url": null
+    },
+    {
+      "id": "n2_1007_l32",
+      "exam_format": "jlpt-n2",
+      "session": "2010-07",
+      "section_id": "listening",
+      "question_order": 32,
+      "prompt": "3番（質問2）",
+      "options": [
+        "1. リラックスコース",
+        "2. わくわくコース",
+        "3. ロマンコース",
+        "4. 欲張りコース"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. リラックスコース: ×</div><div class=\"exp-row\">2. わくわくコース: ×, ini pilihan pria.</div><div class=\"exp-row\">3. ロマンコース (mengunjungi kastel yang sedang ramai dibicarakan di drama): ✓</div><div class=\"exp-row\">4. 欲張りコース: ×</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> 質問2：女の人はどのコースをえらびましたか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>男1：えー、明日は、皆様にお選びいただけるよう、コースを4つご用意しました。それぞれ、半日のコースなので、午前にひとつ、午後にひとつ、一日にふたつのコースを自由に組み合わせてご参加いただけます。まず、リラックスコース。こちらは、温泉をのんびり楽しむコースです。わくわくコースは、畑での収穫、牧場での動物との触れ合いを体験いただくコースです。ロマンコースでは、ドラマでも話題になりましたお城を訪ね、歴史を肌で感じていただきます。最後に、欲張りコース。このコースでは、地元名産のそばを味わっていただいたあと、大型ショッピングセンターでお買い物をしていただきます。<br>男2：どれにしようか、2人でひとつずつ、好きなの選んで一緒にまわろうか。<br>女：そうねえ。あなたはやっぱり、温泉？<br>男2：うーん、そのつもりだったんだけど、さっきの説明聞いてたら、いろいろ体験してみるのも悪くないかなって。今ってなかなか自然を感じるチャンスもないし。<br>女：いいわねえ。でも、そばはいいの？<br>男2：そばもすてがたいけど、今回はやっぱり、体験かな。<br>女：そう、じゃあ、ひとつはそれね。私は、ドラマで見てからここのお城気になってて、一度見てみたかったんだ。<br>男2：じゃあ、今回はそれで行こうか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Perempuan itu memilih ロマンコース karena sudah penasaran ingin melihat kastel yang pernah tampil dalam drama.</div>",
+      "mondai_header": null,
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n2_2010_07_listening_audio/m5_q3.mp3",
+      "audio_label": "問題5・3番",
+      "image_url": null
+    }
+  ]
+}
