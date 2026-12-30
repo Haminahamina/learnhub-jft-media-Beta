@@ -12,6 +12,10 @@
     "jft-basic:2026-07": {
       "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jft_basic_2026_07.json",
       "v": 1
+    },
+    "jft-basic:2025-12": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jft_basic_2025_12.json",
+      "v": 1
     }
   },
   "kotoba": {
