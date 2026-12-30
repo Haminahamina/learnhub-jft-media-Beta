@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "exams": {
     "jft-basic:dasar-1": {
       "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jft_basic_dasar_1.json",
@@ -8,6 +8,10 @@
     "jft-basic:dasar-2": {
       "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jft_basic_dasar_2.json",
       "v": 3
+    },
+    "jft-basic:2026-07": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jft_basic_2026_07.json",
+      "v": 1
     }
   },
   "kotoba": {
