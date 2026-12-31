@@ -36,6 +36,10 @@
     "jlpt-n3:2023-12": {
       "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jlpt_n3_2023_12.json",
       "v": 1
+    },
+    "jlpt-n3:2024-07": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jlpt_n3_2024_07.json",
+      "v": 1
     }
   },
   "kotoba": {
