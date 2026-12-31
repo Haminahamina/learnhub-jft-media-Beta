@@ -1,0 +1,1696 @@
+{
+  "version": 1,
+  "exam_format": "jlpt-n5",
+  "session": "2012-12",
+  "questions": [
+    {
+      "id": 1,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 1,
+      "prompt": "すみません、<u>水</u>を ください。",
+      "options": [
+        "1. すい",
+        "2. ずい",
+        "3. みず",
+        "4. みす"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. すい: × (bacaan on'yomi 水 untuk kata majemuk seperti 水曜日 / 水泳)</div><div class=\"exp-row\">2. ずい: × (bacaan keliru dengan dakuten)</div><div class=\"exp-row\">3. みず: air ✓</div><div class=\"exp-row\">4. みす: × (kurang dakuten pada す)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">すみません、<u><ruby>水<rt>みず</rt></ruby></u>を ください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Permisi, minta air putihnya.\" Ketika kanji 水 berdiri sendiri sebagai kata benda 'air', dibaca secara kun'yomi yaitu みず (mizu). Bacaan on'yomi すい hanya dipakai dalam kata majemuk seperti 水曜日 (すいようび) atau 水泳 (すいえい).</div>",
+      "mondai_header": "もんだい1 ＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 2,
+      "prompt": "まいあさ 8じに <u>学校</u>に いきます。",
+      "options": [
+        "1. かくこう",
+        "2. がくこう",
+        "3. かっこう",
+        "4. がっこう"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. かくこう: × (kurang dakuten dan belum terjadi sokuon)</div><div class=\"exp-row\">2. がくこう: × (belum terjadi perubahan bunyi っ dari く+か)</div><div class=\"exp-row\">3. かっこう: × (kurang dakuten pada が)</div><div class=\"exp-row\">4. がっこう: sekolah ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">まいあさ 8じに <u><ruby>学校<rt>がっこう</rt></ruby></u>に いきます。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Setiap pagi jam 8 saya pergi ke sekolah.\" Gabungan kanji 学 (がく) dan 校 (こう) mengalami perubahan bunyi sokuon (konsonan ganda っ): がく + こう → がっこう. Perhatikan dakuten pada が dan huruf kecil っ di tengah.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 3,
+      "prompt": "この コートは <u>安い</u>ですね。",
+      "options": [
+        "1. やすい",
+        "2. かるい",
+        "3. ふるい",
+        "4. うすい"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. やすい (安い): murah ✓</div><div class=\"exp-row\">2. かるい (軽い): ringan</div><div class=\"exp-row\">3. ふるい (古い): lama / tua (untuk benda)</div><div class=\"exp-row\">4. うすい (薄い): tipis</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この コートは <u><ruby>安<rt>やす</rt></ruby>い</u>ですね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Mantel ini murah, ya.\" Kanji 安 pada kata sifat-i 安い dibaca やすい dan berarti 'murah' (atau 'tenang/aman' dalam konteks lain). Opsi lain memakai kanji berbeda: 軽い (かるい = ringan), 古い (ふるい = lama/usang), dan 薄い (うすい = tipis).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 4,
+      "prompt": "きょうは しゅくだいが <u>少ない</u>です。",
+      "options": [
+        "1. すこない",
+        "2. すくない",
+        "3. すごない",
+        "4. すぐない"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. すこない: × (vokal salah)</div><div class=\"exp-row\">2. すくない: sedikit ✓</div><div class=\"exp-row\">3. すごない: × (salah dakuten dan vokal)</div><div class=\"exp-row\">4. すぐない: × (salah dakuten pada く)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">きょうは しゅくだいが <u><ruby>少<rt>すく</rt></ruby>ない</u>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Hari ini PR-nya sedikit.\" Kanji 少 dalam kata sifat-i 少ない dibaca すくない yang berarti 'sedikit' (lawan kata dari 多い / おおい = banyak). Hati-hati jangan tertukar dengan 少し (すこし) yang berarti 'sedikit (keterangan)'.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 5,
+      "prompt": "この ふくは <u>六万円</u>です。",
+      "options": [
+        "1. よんせんえん",
+        "2. ろくせんえん",
+        "3. ろくまんえん",
+        "4. よんまんえん"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. よんせんえん: 4.000 yen (四千円)</div><div class=\"exp-row\">2. ろくせんえん: 6.000 yen (六千円)</div><div class=\"exp-row\">3. ろくまんえん: 60.000 yen ✓</div><div class=\"exp-row\">4. よんまんえん: 40.000 yen (四万円)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この ふくは <u><ruby>六万円<rt>ろくまんえん</rt></ruby></u>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Baju ini harganya 60.000 yen.\" 六 = ろく (6), 万 = まん (puluh ribu / 10.000), 円 = えん (yen). Jadi 六万円 dibaca ろくまんえん. Pengecoh menggunakan 四 (よん = 4) dan 千 (せん = ribu).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 6,
+      "prompt": "その かどを <u>左</u>に まがって ください。",
+      "options": [
+        "1. ひだり",
+        "2. みき",
+        "3. みぎ",
+        "4. ひたり"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. ひだり: kiri ✓</div><div class=\"exp-row\">2. みき: × (salah dakuten dari みぎ)</div><div class=\"exp-row\">3. みぎ: kanan (右)</div><div class=\"exp-row\">4. ひたり: × (kurang dakuten pada り/だ → harus だ)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">その かどを <u><ruby>左<rt>ひだり</rt></ruby></u>に まがって ください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Tolong belok ke kiri di tikungan itu.\" Kanji 左 (kiri) dibaca ひだり dengan だ yang memakai dakuten. Lawannya adalah 右 (みぎ = kanan). Pastikan tidak tertukar bentuk kanji 左 (memakai エ di bawah) dan 右 (memakai 口 di bawah).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 7,
+      "prompt": "えんぴつを <u>三本</u> かして ください。",
+      "options": [
+        "1. さんぽん",
+        "2. さんぼん",
+        "3. さんべん",
+        "4. さんぺん"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. さんぽん: × (salah handakuten; ぽん dipakai untuk 1/6/8/10)</div><div class=\"exp-row\">2. さんぼん: tiga batang ✓</div><div class=\"exp-row\">3. さんべん: × (salah vokal)</div><div class=\"exp-row\">4. さんぺん: × (salah vokal dan handakuten)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">えんぴつを <u><ruby>三本<rt>さんぼん</rt></ruby></u> かして ください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Tolong pinjamkan saya tiga batang pensil.\" Kata bantu bilangan 本 (ほん) berubah menjadi ぼん setelah 三 (さん): さんぼん. Aturan bunyi 本: 1=いっぽん, 2=にほん, 3=さんぼん, 4=よんほん, 5=ごほん, 6=ろっぽん, 8=はっぽん, 10=じゅっぽん.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 8,
+      "prompt": "さとうさんは <u>先月</u> けっこんしました。",
+      "options": [
+        "1. せんげつ",
+        "2. せんしゅう",
+        "3. こんげつ",
+        "4. こんしゅう"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. せんげつ: bulan lalu ✓</div><div class=\"exp-row\">2. せんしゅう: minggu lalu (先週)</div><div class=\"exp-row\">3. こんげつ: bulan ini (今月)</div><div class=\"exp-row\">4. こんしゅう: minggu ini (今週)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">さとうさんは <u><ruby>先月<rt>せんげつ</rt></ruby></u> けっこんしました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Sato-san menikah bulan lalu.\" 先 (せん = lalu/sebelumnya) + 月 (げつ = bulan) = せんげつ (bulan lalu). Perhatikan kata lampau けっこんしました juga cocok dengan penunjuk waktu lampau 先月.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 9,
+      "prompt": "あの <u>山</u>の なまえは なんですか。",
+      "options": [
+        "1. やま",
+        "2. はな",
+        "3. とり",
+        "4. かわ"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. やま: gunung ✓</div><div class=\"exp-row\">2. はな: bunga (花)</div><div class=\"exp-row\">3. とり: burung (鳥)</div><div class=\"exp-row\">4. かわ: sungai (川)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">あの <u><ruby>山<rt>やま</rt></ruby></u>の なまえは なんですか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Apa nama gunung itu?\" Kanji 山 yang berdiri sendiri dibaca secara kun'yomi yaitu やま (gunung). Opsi lainnya adalah benda alam berbeda: 花 (はな = bunga), 鳥 (とり = burung), dan 川 (かわ = sungai).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 10,
+      "prompt": "かんじを <u>九つ</u> おぼえました。",
+      "options": [
+        "1. ななつ",
+        "2. いつつ",
+        "3. やっつ",
+        "4. ここのつ"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. ななつ: 7 buah (七つ)</div><div class=\"exp-row\">2. いつつ: 5 buah (五つ)</div><div class=\"exp-row\">3. やっつ: 8 buah (八つ)</div><div class=\"exp-row\">4. ここのつ: 9 buah ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">かんじを <u><ruby>九<rt>ここの</rt></ruby>つ</u> おぼえました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Saya sudah menghafal sembilan kanji.\" Bilangan tradisional Jepang (～つ) untuk 九 (9) adalah ここのつ. Opsi lain: 七つ (ななつ = 7), 五つ (いつつ = 5), dan 八つ (やっつ = 8).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 11,
+      "prompt": "これは どこの くにの <u>お金</u>ですか。",
+      "options": [
+        "1. おがし",
+        "2. おがね",
+        "3. おかし",
+        "4. おかね"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. おがし: × (salah dakuten dan huruf akhir)</div><div class=\"exp-row\">2. おがね: × (tidak memakai dakuten setelah お)</div><div class=\"exp-row\">3. おかし: kue / camilan (お菓子)</div><div class=\"exp-row\">4. おかね: uang ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">これは どこの くにの <u>お<ruby>金<rt>かね</rt></ruby></u>ですか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Ini uang dari negara mana?\" Kanji 金 dengan awalan sopan お dibaca おかね (uang), tanpa dakuten pada か. Jangan tertukar dengan おかし (お菓子 = camilan/kue).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 12,
+      "prompt": "どうぞ <u>飲んで</u> ください。",
+      "options": [
+        "1. あそんで",
+        "2. ならんで",
+        "3. よんで",
+        "4. のんで"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. あそんで: bermain (遊んで)</div><div class=\"exp-row\">2. ならんで: mengantre / berbaris (並んで)</div><div class=\"exp-row\">3. よんで: membaca / memanggil (読んで / 呼んで)</div><div class=\"exp-row\">4. のんで: minum ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">どうぞ <u><ruby>飲<rt>の</rt></ruby>んで</u> ください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Silakan minum.\" Kanji 飲 (minum) berasal dari kata kerja 飲む (のむ). Bentuk-te dari kelompok kata kerja -む adalah -んで → 飲んで dibaca のんで.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 13,
+      "prompt": "あれが この まちで いちばん <u>たかい</u> ビルです。",
+      "options": [
+        "1. 高い",
+        "2. 高かい",
+        "3. 新い",
+        "4. 新かい"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. 高い (たかい): tinggi / mahal ✓</div><div class=\"exp-row\">2. 高かい: × (kelebihan okurigana か; か sudah ada dalam bacaan 高)</div><div class=\"exp-row\">3. 新い: × (kanji 新 artinya 'baru', harus 新しい)</div><div class=\"exp-row\">4. 新かい: × (kanji dan okurigana salah)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">あれが この まちで いちばん <u><ruby>高<rt>たか</rt></ruby>い</u> ビルです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Itu adalah gedung yang paling tinggi di kota ini.\" Kanji 高 sendiri sudah mencakup bunyi たか, sehingga okurigana-nya cukup い saja: 高い. Bukan 高かい.</div>",
+      "mondai_header": "もんだい2 ＿＿＿の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 14,
+      "prompt": "すずきさんは <u>えいご</u>が できますか。",
+      "options": [
+        "1. 英話",
+        "2. 英説",
+        "3. 英語",
+        "4. 英訳"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 英話: × (bukan penulisan bahasa)</div><div class=\"exp-row\">2. 英説: × (bukan kata yang umum)</div><div class=\"exp-row\">3. 英語 (えいご): bahasa Inggris ✓</div><div class=\"exp-row\">4. 英訳 (えいやく): terjemahan bahasa Inggris</div><div class=\"exp-divider\"></div><div class=\"exp-row\">すずきさんは <u><ruby>英語<rt>えいご</rt></ruby></u>が できますか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Apakah Suzuki-san bisa berbahasa Inggris?\" Untuk menyatakan 'bahasa', selalu gunakan kanji 語 (ご), seperti 日本語 (nihongo), 中国語 (chuugokugo), dan 英語 (eigo). 英話 memakai kanji 話 (berbicara), bukan 語.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 15,
+      "prompt": "たなかさんは きのう <u>やすみ</u>でした。",
+      "options": [
+        "1. 体み",
+        "2. 休み",
+        "3. 仕み",
+        "4. 任み"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 体み: × (kanji 体 = tubuh/badan, mirip dengan 休 tapi ada garis di bawah)</div><div class=\"exp-row\">2. 休み (やすみ): libur / istirahat ✓</div><div class=\"exp-row\">3. 仕み: × (kanji 仕 = bekerja/melayani)</div><div class=\"exp-row\">4. 任み: × (kanji 任 = tugas/menyerahkan)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">たなかさんは きのう <u><ruby>休<rt>やす</rt></ruby>み</u>でした。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Tanaka-san kemarin libur.\" Kanji 休 terdiri dari 亻 (orang) + 木 (pohon), artinya orang yang beristirahat di bawah pohon → 休み (やすみ). Jangan tertukar dengan 体 (からだ = tubuh).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 16,
+      "prompt": "わたしは きょうとで <u>うまれました</u>。",
+      "options": [
+        "1. 主まれました",
+        "2. 生まれました",
+        "3. 佐まれました",
+        "4. 住まれました"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 主まれました: × (主 = tuan/utama)</div><div class=\"exp-row\">2. 生まれました (うまれました): lahir / dilahirkan ✓</div><div class=\"exp-row\">3. 佐まれました: × (tidak ada kata ini)</div><div class=\"exp-row\">4. 住まれました: × (住 = tinggal, bentuk sopan/pasif dari 住む, bukan 'lahir')</div><div class=\"exp-divider\"></div><div class=\"exp-row\">わたしは きょうとで <u><ruby>生<rt>う</rt></ruby>まれました</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Saya lahir di Kyoto.\" Kata kerja 生まれる (うまれる) memakai kanji 生 yang berarti hidup/lahir. Partikel で menunjukkan tempat terjadinya peristiwa kelahiran.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 17,
+      "prompt": "あさから <u>あめ</u>が ぶって います。",
+      "options": [
+        "1. 雪",
+        "2. 風",
+        "3. 雨",
+        "4. 雷"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 雪 (ゆき): salju</div><div class=\"exp-row\">2. 風 (かぜ): angin</div><div class=\"exp-row\">3. 雨 (あめ): hujan ✓</div><div class=\"exp-row\">4. 雷 (かみなり): petir / guntur</div><div class=\"exp-divider\"></div><div class=\"exp-row\">あさから <u><ruby>雨<rt>あめ</rt></ruby></u>が ふって います。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Sejak pagi turun hujan.\" Kanji 雨 (あめ) menggambarkan tetesan air hujan di bawah awan. Opsi pengecoh merupakan kosakata cuaca lain: 雪 (salju), 風 (angin), dan 雷 (petir).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 18,
+      "prompt": "さとうさんと はやしさんの <u>あいだ</u>に たって ください。",
+      "options": [
+        "1. 聞",
+        "2. 間",
+        "3. 開",
+        "4. 問"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 聞 (きく): mendengar</div><div class=\"exp-row\">2. 間 (あいだ): di antara / celah ✓</div><div class=\"exp-row\">3. 開 (あく/ひらく): membuka</div><div class=\"exp-row\">4. 問 (とう/とい): bertanya / pertanyaan</div><div class=\"exp-divider\"></div><div class=\"exp-row\">さとうさんと はやしさんの <u><ruby>間<rt>あいだ</rt></ruby></u>に たって ください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Tolong berdiri di antara Sato-san dan Hayashi-san.\" Keempat kanji sama-sama memakai radikal 門 (gerbang), tetapi isinya berbeda: 日 di dalam = 間 (あいだ = di antara), 耳 = 聞 (mendengar), 开 = 開 (membuka), 口 = 問 (bertanya).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 19,
+      "prompt": "こうえんの <u>きたがわ</u>に としょかんが あります。",
+      "options": [
+        "1. 東がわ",
+        "2. 南がわ",
+        "3. 西がわ",
+        "4. 北がわ"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. 東がわ (ひがしがわ): sisi timur</div><div class=\"exp-row\">2. 南がわ (みなみがわ): sisi selatan</div><div class=\"exp-row\">3. 西がわ (にしがわ): sisi barat</div><div class=\"exp-row\">4. 北がわ (きたがわ): sisi utara ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">こうえんの <u><ruby>北<rt>きた</rt></ruby>がわ</u>に としょかんが あります。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Di sisi utara taman ada perpustakaan.\" Keempat arah mata angin N5: 北 (きた = utara), 南 (みなみ = selatan), 東 (ひがし = timur), 西 (にし = barat).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 20,
+      "prompt": "この <u>わいしゃつ</u>を ください",
+      "options": [
+        "1. ウイシャソ",
+        "2. ウイシャツ",
+        "3. ワイシャソ",
+        "4. ワイシャツ"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. ウイシャソ: × (ウ bukan ワ, ソ bukan ツ)</div><div class=\"exp-row\">2. ウイシャツ: × (ウ bukan ワ)</div><div class=\"exp-row\">3. ワイシャソ: × (huruf akhir ソ bukan ツ)</div><div class=\"exp-row\">4. ワイシャツ: kemeja (white shirt) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この <u>ワイシャツ</u>を ください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Tolong berikan kemeja ini.\" Katakana yang tepat untuk わいしゃつ adalah ワイシャツ: わ→ワ (jangan tertukar dengan ウ), い→イ, しゃ→シャ, つ→ツ (goresan ツ miring dari atas ke bawah, berbeda dengan ソ yang lebih datar/diagonal ke kiri).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 21,
+      "prompt": "ともだちから ざっしを 3（　）もらいました。",
+      "options": [
+        "1. さつ",
+        "2. まい",
+        "3. だい",
+        "4. びき"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. さつ (冊): kata bantu bilangan untuk buku, majalah, buku catatan ✓</div><div class=\"exp-row\">2. まい (枚): untuk benda tipis dan datar (kertas, baju, piring)</div><div class=\"exp-row\">3. だい (台): untuk mesin, alat elektronik, kendaraan</div><div class=\"exp-row\">4. びき (匹): untuk hewan kecil/sedang (selain burung)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">ともだちから ざっしを 3<u>さつ</u> もらいました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Saya menerima 3 buah majalah dari teman.\" Majalah (ざっし) termasuk bahan bacaan berbentuk jilid/buku, sehingga kata bantu bilangan yang tepat adalah 冊 (さつ) → 3さつ (さんさつ).</div>",
+      "mondai_header": "もんだい3 （ ）に なにが はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 22,
+      "prompt": "でんきを つけましたから、へやが（　）です。",
+      "options": [
+        "1. さむい",
+        "2. きたない",
+        "3. あかるい",
+        "4. せまい"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. さむい (寒い): dingin (cuaca/suhu)</div><div class=\"exp-row\">2. きたない (汚い): kotor</div><div class=\"exp-row\">3. あかるい (明るい): terang ✓</div><div class=\"exp-row\">4. せまい (狭い): sempit</div><div class=\"exp-divider\"></div><div class=\"exp-row\">でんきを つけましたから、へやが <u>あかるい</u>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Karena lampu sudah dinyalakan, kamarnya menjadi terang.\" Hubungan sebab-akibat dengan から (karena) → menyalakan lampu (でんきをつける) membuat ruangan terang (あかるい), bukan dingin, kotor, atau sempit.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 23,
+      "prompt": "びょういんは えきから（　）ですから、バスで いきましょう。",
+      "options": [
+        "1. ながい",
+        "2. ふとい",
+        "3. とおい",
+        "4. ひろい"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. ながい (長い): panjang (benda/waktu)</div><div class=\"exp-row\">2. ふとい (太い): tebal / gemuk (bentuk tabung/kaki)</div><div class=\"exp-row\">3. とおい (遠い): jauh ✓</div><div class=\"exp-row\">4. ひろい (広い): luas</div><div class=\"exp-divider\"></div><div class=\"exp-row\">びょういんは えきから <u>とおい</u>ですから、バスで いきましょう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Karena rumah sakitnya jauh dari stasiun, ayo pergi naik bus.\" Alasan memilih naik bus (バスでいきましょう) adalah karena jaraknya jauh (とおい). Lawan katanya adalah 近い (ちかい = dekat).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 24,
+      "prompt": "（　）が ありませんから、じかんが わかりません。",
+      "options": [
+        "1. かぎ",
+        "2. じしょ",
+        "3. さいふ",
+        "4. とけい"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. かぎ (鍵): kunci</div><div class=\"exp-row\">2. じしょ (辞書): kamus</div><div class=\"exp-row\">3. さいふ (財布): dompet</div><div class=\"exp-row\">4. とけい (時計): jam (jam tangan / jam dinding) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><u>とけい</u>が ありませんから、じかんが わかりません。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Karena tidak punya jam, saya tidak tahu pukul berapa sekarang.\" Petunjuk konteksnya adalah じかんがわかりません (tidak tahu waktu/jam), jadi benda yang dimaksud pasti とけい (jam).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 25,
+      "prompt": "かばんは いすの うえに（　）ください。",
+      "options": [
+        "1. のって",
+        "2. おいて",
+        "3. まって",
+        "4. すわって"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. のって (乗って): naik (kendaraan) — subjeknya orang</div><div class=\"exp-row\">2. おいて (置いて): meletakkan / menaruh ✓</div><div class=\"exp-row\">3. まって (待って): menunggu</div><div class=\"exp-row\">4. すわって (座って): duduk</div><div class=\"exp-divider\"></div><div class=\"exp-row\">かばんは いすの うえに <u>おいて</u> ください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Tolong letakkan tasnya di atas kursi.\" Objeknya adalah かばん (tas), sehingga kata kerja yang tepat adalah 置く (おく = meletakkan) → bentuk-te おいて. Pola に置く berarti 'meletakkan di...'.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 26,
+      "prompt": "あそこの しんごうで（　）を わたりましょう。",
+      "options": [
+        "1. ちかてつ",
+        "2. ちず",
+        "3. でぐち",
+        "4. みち"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. ちかてつ (地下鉄): kereta bawah tanah</div><div class=\"exp-row\">2. ちず (地図): peta</div><div class=\"exp-row\">3. でぐち (出口): pintu keluar</div><div class=\"exp-row\">4. みち (道): jalan ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">あそこの しんごうで <u>みち</u>を わたりましょう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Ayo menyeberangi jalan di lampu lalu lintas di sana.\" Kata kerja 渡る (わたる = menyeberang) dengan partikel を berpasangan alami dengan 道 (みち = jalan) atau 橋 (はし = jembatan).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 27,
+      "prompt": "この でんしゃは とうきょうえきを 9じに（　）。",
+      "options": [
+        "1. おります",
+        "2. でます",
+        "3. かえります",
+        "4. はじまります"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. おります (降ります): turun (dari kendaraan)</div><div class=\"exp-row\">2. でます (出ます): berangkat / keluar dari ✓</div><div class=\"exp-row\">3. かえります (帰ります): pulang</div><div class=\"exp-row\">4. はじまります (始まります): mulai</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この でんしゃは とうきょうえきを 9じに <u>でます</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Kereta ini berangkat dari Stasiun Tokyo pada pukul 9.\" Untuk kendaraan yang meninggalkan stasiun, digunakan pola [場所]を出る (とうきょうえきをでます). おりる (turun) dipakai dengan subjek penumpang, bukan kereta.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 28,
+      "prompt": "ことしの なつは あついですから、（　）が ほしいです。",
+      "options": [
+        "1. ラジオ",
+        "2. ストーブ",
+        "3. エアコン",
+        "4. テレビ"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. ラジオ: radio</div><div class=\"exp-row\">2. ストーブ: pemanas ruangan (kompor penghangat)</div><div class=\"exp-row\">3. エアコン: AC (pendingin udara) ✓</div><div class=\"exp-row\">4. テレビ: televisi</div><div class=\"exp-divider\"></div><div class=\"exp-row\">ことしの なつは あついですから、<u>エアコン</u>が ほしいです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Karena musim panas tahun ini sangat panas, saya ingin AC.\" Karena konteksnya なつはあついです (musim panasnya panas), alat elektronik yang dibutuhkan untuk mendinginkan ruangan adalah エアコン (air conditioner).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 29,
+      "prompt": "わたしの（　）は、ちちと ははと わたしの 3にんです。",
+      "options": [
+        "1. きょうだい",
+        "2. こども",
+        "3. りょうしん",
+        "4. かぞく"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. きょうだい (兄弟): saudara kandung</div><div class=\"exp-row\">2. こども (子供): anak-anak</div><div class=\"exp-row\">3. りょうしん (両親): kedua orang tua (hanya ayah dan ibu = 2 orang)</div><div class=\"exp-row\">4. かぞく (家族): keluarga ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">わたしの <u>かぞく</u>は、ちちと ははと わたしの 3にんです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Keluarga saya terdiri dari 3 orang: ayah, ibu, dan saya.\" Karena menyebutkan 3 orang (termasuk 'saya' sendiri), istilah yang tepat adalah かぞく (keluarga). Hati-hati dengan pengecoh りょうしん (orang tua), yang tidak mencakup diri sendiri.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 30,
+      "prompt": "あそこの ドアから なかに（　）ください。",
+      "options": [
+        "1. はいって",
+        "2. のぼって",
+        "3. ついて",
+        "4. とまって"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. はいって (入って): masuk ✓</div><div class=\"exp-row\">2. のぼって (登って/上って): naik / mendaki</div><div class=\"exp-row\">3. ついて (着いて): tiba / sampai</div><div class=\"exp-row\">4. とまって (止まって/泊まって): berhenti / menginap</div><div class=\"exp-divider\"></div><div class=\"exp-row\">あそこの ドアから なかに <u>はいって</u> ください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Silakan masuk ke dalam lewat pintu di sana.\" Pola [pintu]から中に入る berarti 'masuk ke dalam melalui...'. Bentuk-te dari 入る (はいる) adalah はいって.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 31,
+      "prompt": "いま <u>ごはんを つくって います</u>。",
+      "options": [
+        "1. いま べんきょうを して います",
+        "2. いま せんたくを して います",
+        "3. いま りょうりを して います",
+        "4. いま れんしゅうを して います"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. いま べんきょうを して います: sedang belajar sekarang</div><div class=\"exp-row\">2. いま せんたくを して います: sedang mencuci pakaian sekarang</div><div class=\"exp-row\">3. いま りょうりを して います: sedang memasak sekarang ✓</div><div class=\"exp-row\">4. いま れんしゅうを して います: sedang berlatih sekarang</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><u>ごはんを つくって います</u> ＝ <u>りょうりを して います</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Sekarang saya sedang membuat nasi/makanan (memasak).\" Ungkapan ごはんをつくる (membuat makanan) memiliki arti yang sama dengan りょうりをする (memasak).</div>",
+      "mondai_header": "もんだい4 ＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 32,
+      "prompt": "わたしは まいあさ <u>さんぽして います</u>。",
+      "options": [
+        "1. わたしは まいあさ あるいて います",
+        "2. わたしは まいあさ およいで います",
+        "3. わたしは まいあさ はしって います",
+        "4. わたしは まいあさ はたらいて います"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. あるいて います (歩いています): sedang berjalan kaki ✓</div><div class=\"exp-row\">2. およいで います (泳いでいます): sedang berenang</div><div class=\"exp-row\">3. はしって います (走っています): sedang berlari</div><div class=\"exp-row\">4. はたらいて います (働いています): sedang bekerja</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><u>さんぽして います</u> ≒ <u>あるいて います</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Setiap pagi saya jalan-jalan santai.\" さんぽする (berjalan-jalan santai) paling dekat maknanya dengan あるく (berjalan kaki), bukan berlari (はしる), berenang (およぐ), atau bekerja (はたらく).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 33,
+      "prompt": "わたしは <u>どうぶつ</u>が すきです。",
+      "options": [
+        "1. わたしは くるまや ひこうきが すきです。",
+        "2. わたしは いぬや ねこが すきです。",
+        "3. わたしは こうちゃや コーヒーが すきです。",
+        "4. わたしは ケーキや チョコレートが すきです。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. くるまや ひこうき: mobil dan pesawat (kendaraan)</div><div class=\"exp-row\">2. いぬや ねこ: anjing dan kucing (hewan) ✓</div><div class=\"exp-row\">3. こうちゃや コーヒー: teh hitam dan kopi (minuman)</div><div class=\"exp-row\">4. ケーキや チョコレート: kue dan cokelat (makanan manis)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><u>どうぶつ</u> → <u>いぬや ねこ</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Saya suka hewan.\" どうぶつ (動物) berarti hewan/binatang. Contoh hewan adalah anjing (いぬ) dan kucing (ねこ), sehingga kalimat kedua memiliki makna yang sesuai.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 34,
+      "prompt": "もりさんは 「<u>そぼ</u>は いま、いえに いません」と いいました。",
+      "options": [
+        "1. もりさんの おかあさんは いま、いえに いません。",
+        "2. もりさんの おとうさんは いま、いえに いません。",
+        "3. もりさんの おばあさんは いま、いえに いません。",
+        "4. もりさんの おじいさんは いま、いえに いません。"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. おかあさん: ibu (母 / はは)</div><div class=\"exp-row\">2. おとうさん: ayah (父 / ちち)</div><div class=\"exp-row\">3. おばあさん: nenek ✓</div><div class=\"exp-row\">4. おじいさん: kakek (祖父 / そふ)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><u>そぼ</u>（自分の祖母） ＝ もりさんの <u>おばあさん</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Mori-san berkata, 'Nenek saya sekarang tidak ada di rumah.'\" そぼ (祖母) adalah sebutan merendah untuk nenek sendiri, dan saat dibicarakan oleh orang lain disebut おばあさん. Jangan tertukar dengan そふ (祖父 = kakek / おじいさん).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "kosakata",
+      "question_order": 35,
+      "prompt": "この ジュースは <u>まずい</u>です。",
+      "options": [
+        "1. この ジュースは つめたくないです。",
+        "2. この ジュースは おいしくないです。",
+        "3. この ジュースは からくないです。",
+        "4. この ジュースは すっぱくないです。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. つめたくないです: tidak dingin</div><div class=\"exp-row\">2. おいしくないです: tidak enak ✓</div><div class=\"exp-row\">3. からくないです: tidak pedas</div><div class=\"exp-row\">4. すっぱくないです: tidak asam</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><u>まずい</u>です ＝ <u>おいしくない</u>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Jus ini tidak enak.\" Kata sifat-i まずい berarti 'tidak enak' (lawan kata dari おいしい). Jadi maknanya sama dengan おいしくないです.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 1,
+      "prompt": "<ruby>西川<rt>にしかわ</rt></ruby>「はじめまして、<ruby>私<rt>わたし</rt></ruby>は A<ruby>銀行<rt>ぎんこう</rt></ruby>（　）<ruby>西川<rt>にしかわ</rt></ruby>です。」<br><ruby>中山<rt>なかやま</rt></ruby>「はじめまして、<ruby>中山<rt>なかやま</rt></ruby>です。」",
+      "options": [
+        "1. や",
+        "2. が",
+        "3. を",
+        "4. の"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. や: dan (menyebut contoh sebagian)</div><div class=\"exp-row\">2. が: penanda subjek</div><div class=\"exp-row\">3. を: penanda objek</div><div class=\"exp-row\">4. の: milik / dari (menunjukkan afiliasi/asal) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>私<rt>わたし</rt></ruby>は A<ruby>銀行<rt>ぎんこう</rt></ruby><u>の</u> <ruby>西川<rt>にしかわ</rt></ruby>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Nishikawa: 'Perkenalkan, saya Nishikawa dari Bank A.'\" Partikel の menghubungkan dua kata benda untuk menyatakan afiliasi/tempat kerja: A銀行の西川 (Nishikawa dari/bagian dari Bank A).</div>",
+      "mondai_header": "もんだい1 （ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 2,
+      "prompt": "きのう、<ruby>大山<rt>おおやま</rt></ruby>さんが <ruby>私<rt>わたし</rt></ruby>（　）<ruby>花<rt>はな</rt></ruby>を くれました。",
+      "options": [
+        "1. に",
+        "2. や",
+        "3. と",
+        "4. を"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. に: kepada (penerima pemberian) ✓</div><div class=\"exp-row\">2. や: dan (sebagian contoh)</div><div class=\"exp-row\">3. と: dengan / dan</div><div class=\"exp-row\">4. を: objek langsung (sudah dipakai pada 花を)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">きのう、<ruby>大山<rt>おおやま</rt></ruby>さんが <ruby>私<rt>わたし</rt></ruby><u>に</u> <ruby>花<rt>はな</rt></ruby>を くれました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Kemarin Ooyama-san memberi saya bunga.\" Pada pola memberi ([pemberi]が [penerima]に [benda]を くれる), penerima selalu ditandai dengan partikel に.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 3,
+      "prompt": "この スカート（　）<ruby>先週<rt>せんしゅう</rt></ruby>デパートで <ruby>買<rt>か</rt></ruby>いました。",
+      "options": [
+        "1. の",
+        "2. に",
+        "3. で",
+        "4. は"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. の: kepemilikan</div><div class=\"exp-row\">2. に: tujuan / waktu</div><div class=\"exp-row\">3. で: tempat kejadian / alat</div><div class=\"exp-row\">4. は: penanda topik (juga menekankan objek yang dikedepankan) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この スカート<u>は</u> <ruby>先週<rt>せんしゅう</rt></ruby>デパートで <ruby>買<rt>か</rt></ruby>いました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Kalau rok ini, saya membelinya minggu lalu di department store.\" Karena objek このスカート diletakkan di awal kalimat sebagai topik pembicaraan, partikel yang tepat adalah は (bukan を).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 4,
+      "prompt": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>風<rt>かぜ</rt></ruby>（　）<ruby>強<rt>つよ</rt></ruby>いです。",
+      "options": [
+        "1. を",
+        "2. の",
+        "3. が",
+        "4. へ"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. を: penanda objek langsung</div><div class=\"exp-row\">2. の: penanda kepemilikan</div><div class=\"exp-row\">3. が: penanda subjek sifat/keadaan ✓</div><div class=\"exp-row\">4. へ: arah tujuan</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>今日<rt>きょう</rt></ruby>は <ruby>風<rt>かぜ</rt></ruby><u>が</u> <ruby>強<rt>つよ</rt></ruby>いです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Hari ini anginnya kencang.\" Pola kalimat [topik]は [subjek]が [kata sifat]です digunakan untuk menggambarkan kondisi sesuatu secara rinci. 今日は adalah topik waktu, sedangkan 風が adalah subjek dari 強いです.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 5,
+      "prompt": "<ruby>毎日<rt>まいにち</rt></ruby> <ruby>私<rt>わたし</rt></ruby>は 1<ruby>時間<rt>じかん</rt></ruby>（　）さんぽします。",
+      "options": [
+        "1. が",
+        "2. に",
+        "3. ごろ",
+        "4. ぐらい"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. が: penanda subjek</div><div class=\"exp-row\">2. に: penanda titik waktu tepat (contoh: 7時に)</div><div class=\"exp-row\">3. ごろ: kira-kira pada (untuk titik waktu, contoh: 7時ごろ)</div><div class=\"exp-row\">4. ぐらい: kira-kira selama (untuk durasi waktu) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>毎日<rt>まいにち</rt></ruby> <ruby>私<rt>わたし</rt></ruby>は 1<ruby>時間<rt>じかん</rt></ruby><u>ぐらい</u> さんぽします。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Setiap hari saya berjalan-jalan kira-kira selama 1 jam.\" 1時間 adalah durasi/lamanya waktu, jadi gunakan ぐらい (sekitar/kira-kira). Berbeda dengan ごろ yang hanya dipakai untuk titik waktu (mis. 7時ごろ = sekitar jam 7).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 6,
+      "prompt": "きょうしつ（　）、ぼうしを ぬいで ください。",
+      "options": [
+        "1. では",
+        "2. には",
+        "3. へは",
+        "4. とは"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. では: di dalam (tidak cocok dengan penekanan ruang larangan/tindakan masuk)</div><div class=\"exp-row\">2. には: di (partikel tempat に + penegas は) ✓</div><div class=\"exp-row\">3. へは: ke arah (tidak alami di sini)</div><div class=\"exp-row\">4. とは: mengenai/dengan (tidak cocok)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">きょうしつ<u>には</u>、ぼうしを ぬいで ください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Di dalam ruang kelas, harap lepas topinya.\" Di sini に＋は (penekanan lokasi aturan/tempat berada di kelas) digunakan secara alami. Gabungan に＋は menekankan ruang kelas sebagai lokasi aturan yang dimaksud (berbeda dengan ruang lain).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 7,
+      "prompt": "（<ruby>会社<rt>かいしゃ</rt></ruby>で）<br>A「えいがの チケットが 5<ruby>枚<rt>まい</rt></ruby> あります。だれ（　）<ruby>行<rt>い</rt></ruby>きませんか。」<br>B「あ、<ruby>行<rt>い</rt></ruby>きたいです。」",
+      "options": [
+        "1. と",
+        "2. か",
+        "3. の",
+        "4. に"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. と: dengan (だれと = dengan siapa)</div><div class=\"exp-row\">2. か: seseorang (だれか = apakah ada seseorang) ✓</div><div class=\"exp-row\">3. の: milik</div><div class=\"exp-row\">4. に: kepada</div><div class=\"exp-divider\"></div><div class=\"exp-row\">だれ<u>か</u> <ruby>行<rt>い</rt></ruby>きませんか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"A: 'Saya punya 5 tiket film. Apakah ada yang mau pergi?' B: 'Oh, saya mau pergi.'\" Kata tanya + か menyatakan ketidakpastian: だれか (seseorang / ada orang yang).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 8,
+      "prompt": "あしたは しごとの <ruby>後<rt>あと</rt></ruby>、（　）びょういんへ <ruby>行<rt>い</rt></ruby>きます。",
+      "options": [
+        "1. すぐに",
+        "2. もう",
+        "3. よく",
+        "4. だんだん"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. すぐに: segera / langsung ✓</div><div class=\"exp-row\">2. もう: sudah (umumnya dengan bentuk lampau)</div><div class=\"exp-row\">3. よく: sering</div><div class=\"exp-row\">4. だんだん: berangsur-angsur / sedikit demi sedikit</div><div class=\"exp-divider\"></div><div class=\"exp-row\">あしたは しごとの <ruby>後<rt>あと</rt></ruby>、<u>すぐに</u> びょういんへ <ruby>行<rt>い</rt></ruby>きます。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Besok setelah bekerja, saya akan langsung pergi ke rumah sakit.\" すぐに menyatakan tindakan yang segera dilakukan tanpa menunggu lama. Opsi lain tidak cocok dengan kejadian tunggal besok.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 9,
+      "prompt": "A「<ruby>急<rt>いそ</rt></ruby>いで ください。<ruby>出<rt>で</rt></ruby>かけますよ。」<br>B「あ、（　）<ruby>待<rt>ま</rt></ruby>って ください。」",
+      "options": [
+        "1. とても",
+        "2. あまり",
+        "3. ぜんぜん",
+        "4. ちょっと"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. とても: sangat (tidak bisa mengubah kata kerja 待って)</div><div class=\"exp-row\">2. あまり: tidak begitu (diikuti bentuk negatif)</div><div class=\"exp-row\">3. ぜんぜん: sama sekali tidak (diikuti bentuk negatif)</div><div class=\"exp-row\">4. ちょっと: sebentar / sedikit ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">あ、<u>ちょっと</u> <ruby>待<rt>ま</rt></ruby>って ください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"A: 'Tolong cepat. Kita mau berangkat.' B: 'Ah, tolong tunggu sebentar.'\" Ungkapan ちょっと待ってください adalah frasa sopan sehari-hari yang berarti 'tunggu sebentar'.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 10,
+      "prompt": "A「りょうりを しますか。」<br>B「はい、します。でも、じょうず（　）ですよ。」",
+      "options": [
+        "1. ない",
+        "2. が ない",
+        "3. しない",
+        "4. じゃない"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. ない: bentuk negatif kata sifat-i</div><div class=\"exp-row\">2. が ない: tidak ada (untuk kata benda)</div><div class=\"exp-row\">3. しない: tidak melakukan (untuk kata kerja)</div><div class=\"exp-row\">4. じゃない: bukan / tidak (bentuk negatif kata sifat-na & kata benda) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">でも、じょうず<u>じゃない</u>ですよ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"A: 'Apakah kamu memasak?' B: 'Ya, saya memasak. Tapi saya tidak pandai.'\" じょうず (上手 = pandai/jago) adalah kata sifat-na (な-形容詞). Bentuk negatif sopan dalam percakapan untuk kata sifat-na adalah じゃない (kependekan dari ではない).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 11,
+      "prompt": "<ruby>私<rt>わたし</rt></ruby>は <ruby>小<rt>ちい</rt></ruby>さい（　）、<ruby>外国<rt>がいこく</rt></ruby>に <ruby>住<rt>す</rt></ruby>んで いました。",
+      "options": [
+        "1. まで",
+        "2. までの",
+        "3. とき",
+        "4. の とき"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. まで: sampai (tidak bisa langsung mengikuti kata sifat-i untuk makna 'saat')</div><div class=\"exp-row\">2. までの: sampai (sebelum kata benda)</div><div class=\"exp-row\">3. とき: ketika / saat ✓</div><div class=\"exp-row\">4. の とき: × (の hanya dipakai setelah kata benda, bukan kata sifat-i)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>私<rt>わたし</rt></ruby>は <ruby>小<rt>ちい</rt></ruby>さい<u>とき</u>、<ruby>外国<rt>がいこく</rt></ruby>に <ruby>住<rt>す</rt></ruby>んで いました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Ketika saya masih kecil, saya tinggal di luar negeri.\" Kata sifat-i (小さい) langsung terhubung dengan とき tanpa partikel の: 小さいとき (waktu kecil).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 12,
+      "prompt": "<ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は おいしいです。いちばん（　）のは すしです。",
+      "options": [
+        "1. 好き",
+        "2. 好きな",
+        "3. 好きだ",
+        "4. 好きで"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 好き: × (kurang な sebelum の)</div><div class=\"exp-row\">2. 好きな: paling disukai (kata sifat-na + な + の) ✓</div><div class=\"exp-row\">3. 好きだ: × (bentuk biasa akhir kalimat)</div><div class=\"exp-row\">4. 好きで: × (bentuk sambung)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">いちばん <u><ruby>好<rt>す</rt></ruby>きな</u>のは すしです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Makanan Jepang enak. Yang paling saya suka adalah sushi.\" Di sini の berfungsi menggantikan kata benda (食べ物). Karena 好き (すき) adalah kata sifat-na, wajib ditambahkan な sebelum kata benda/の → 好きなの.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 13,
+      "prompt": "（<ruby>電話<rt>でんわ</rt></ruby>で）<br><ruby>山下<rt>やました</rt></ruby>「もしもし、<ruby>西川<rt>にしかわ</rt></ruby>さんですか。」<br><ruby>西川<rt>にしかわ</rt></ruby>「はい、そうですが、（　）ですか。」<br><ruby>山下<rt>やました</rt></ruby>「<ruby>山下<rt>やました</rt></ruby>です。」",
+      "options": [
+        "1. どなた",
+        "2. どの 人",
+        "3. だれが",
+        "4. なにか"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. どなた: siapa (bentuk sopan dari だれ) ✓</div><div class=\"exp-row\">2. どの 人: orang yang mana (untuk memilih dari beberapa orang yang terlihat)</div><div class=\"exp-row\">3. だれが: × (tidak bisa langsung diikuti ですか)</div><div class=\"exp-row\">4. なにか: sesuatu / apa</div><div class=\"exp-divider\"></div><div class=\"exp-row\">はい、そうですが、<u>どなた</u>ですか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Ya, betul (saya Nishikawa), maaf ini dengan siapa?\" Saat mengangkat telepon dan menanyakan identitas penelepon dengan sopan, gunakan どなたですか (bentuk sopan dari だれですか).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 14,
+      "prompt": "A「<ruby>来月<rt>らいげつ</rt></ruby>の <ruby>旅行<rt>りょこう</rt></ruby>は <ruby>電車<rt>でんしゃ</rt></ruby>で <ruby>行<rt>い</rt></ruby>きません。バスで <ruby>行<rt>い</rt></ruby>きます。」<br>B「（　）。」<br>A「バスの ほうが <ruby>安<rt>やす</rt></ruby>いからです。」",
+      "options": [
+        "1. どちらですか",
+        "2. どうしてですか",
+        "3. どう しますか",
+        "4. どこへ 行きますか"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. どちらですか: yang mana?</div><div class=\"exp-row\">2. どうしてですか: mengapa / kenapa? ✓</div><div class=\"exp-row\">3. どう しますか: akan bagaimana / melakukan apa?</div><div class=\"exp-row\">4. どこへ 行きますか: pergi ke mana?</div><div class=\"exp-divider\"></div><div class=\"exp-row\">B「<u>どうしてですか</u>。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"A: 'Untuk wisata bulan depan, saya tidak naik kereta, saya naik bus.' B: 'Kenapa?' A: 'Karena naik bus lebih murah.'\" Karena jawaban A memakai ～からです (karena...), pertanyaan B pasti menanyakan alasan: どうしてですか.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 15,
+      "prompt": "（きょうしつで）<br><ruby>山下<rt>やました</rt></ruby>「<ruby>南<rt>みなみ</rt></ruby>さん、いっしょに しゅくだいを やりませんか。」<br><ruby>南<rt>みなみ</rt></ruby>「すみません、<ruby>私<rt>わたし</rt></ruby>は <ruby>家<rt>いえ</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>ってから（　）。」",
+      "options": [
+        "1. います",
+        "2. あります",
+        "3. します",
+        "4. 終わります"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. います: ada (makhluk hidup)</div><div class=\"exp-row\">2. あります: ada (benda mati)</div><div class=\"exp-row\">3. します: mengerjakan / melakukan ✓</div><div class=\"exp-row\">4. 終わります: selesai</div><div class=\"exp-divider\"></div><div class=\"exp-row\">すみません、<ruby>私<rt>わたし</rt></ruby>は <ruby>家<rt>いえ</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>ってから <u>します</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Yamashita: 'Minami-san, mau mengerjakan PR bersama?' Minami: 'Maaf, saya akan mengerjakannya setelah pulang ke rumah.'\" Kata kerja する (します) menggantikan 宿題をやる/する (mengerjakan PR). Pola ～てから berarti 'setelah melakukan...'.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 16,
+      "prompt": "（<ruby>食堂<rt>しょくどう</rt></ruby>で）<br><ruby>西川<rt>にしかわ</rt></ruby>「ラーメンはありませんか。」<br><ruby>食堂<rt>しょくどう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>「ええ、ありますよ。しょうゆラーメンと しおラーメンが あります。」<br><ruby>西川<rt>にしかわ</rt></ruby>「じゃあ、しおラーメン（　）。」",
+      "options": [
+        "1. に ください",
+        "2. に して ください",
+        "3. が おねがいです",
+        "4. が おねがいします"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. に ください: × (tidak ada pola にください; harus をください)</div><div class=\"exp-row\">2. に して ください: saya pilih / pesan yang ini saja ✓</div><div class=\"exp-row\">3. が おねがいです: × (tidak gramatikal)</div><div class=\"exp-row\">4. が おねがいします: × (harus を/でお願いします, bukan が)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">じゃあ、しおラーメン<u>に して ください</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Kalau begitu, saya pesan shio ramen saja.\" Pola [kata benda]にする (bentuk sopan: ～にしてください) digunakan saat memutuskan pilihan dari beberapa opsi menu (しょうゆラーメン atau しおラーメン).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 17,
+      "prompt": "<ruby>毎日<rt>まいにち</rt></ruby> <ruby>私<rt>わたし</rt></ruby>は ___ ___ _★_ ___ はを みがきます。",
+      "options": [
+        "1. <ruby>前<rt>まえ</rt></ruby>",
+        "2. の",
+        "3. に",
+        "4. <ruby>朝<rt>あさ</rt></ruby>ごはん"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. 前: posisi ke-3 (★) ✓</div><div class=\"exp-row\">2. の: posisi ke-2</div><div class=\"exp-row\">3. に: posisi ke-4</div><div class=\"exp-row\">4. 朝ごはん: posisi ke-1</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>毎日<rt>まいにち</rt></ruby> <ruby>私<rt>わたし</rt></ruby>は <u><ruby>朝<rt>あさ</rt></ruby>ごはん</u>(4) <u>の</u>(2) <u><ruby>前<rt>まえ</rt></ruby></u>(1★) <u>に</u>(3) はを みがきます。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Setiap hari saya menggosok gigi sebelum sarapan.\" Pola 'sebelum [kata benda]' adalah [KB] + の + 前に. Jadi urutannya: 朝ごはん(4) → の(2) → 前(1★) → に(3).</div>",
+      "mondai_header": "もんだい2 ★に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 18,
+      "prompt": "A「<ruby>今日<rt>きょう</rt></ruby>は いい <ruby>天気<rt>てんき</rt></ruby>ですね。」<br>B「きのうは ___ ___ _★_ ___ ましたね。」",
+      "options": [
+        "1. <ruby>晴<rt>は</rt></ruby>れ",
+        "2. <ruby>雨<rt>あめ</rt></ruby>",
+        "3. <ruby>今日<rt>きょう</rt></ruby>は",
+        "4. でしたが"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 晴れ: posisi ke-4</div><div class=\"exp-row\">2. 雨: posisi ke-1</div><div class=\"exp-row\">3. 今日は: posisi ke-3 (★) ✓</div><div class=\"exp-row\">4. でしたが: posisi ke-2</div><div class=\"exp-divider\"></div><div class=\"exp-row\">きのうは <u><ruby>雨<rt>あめ</rt></ruby></u>(2) <u>でしたが</u>(4) <u><ruby>今日<rt>きょう</rt></ruby>は</u>(3★) <u><ruby>晴<rt>は</rt></ruby>れ</u>(1) ましたね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"A: 'Hari ini cuacanya bagus ya.' B: 'Kemarin hujan, tapi hari ini cerah ya.'\" Bentuk ～でしたが menyatakan pertentangan (tetapi/namun). Di akhir kalimat terdapat ましたね yang menempel pada kata kerja 晴れる → 晴れましたね. Urutan benar: 2 → 4 → 3★ → 1.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 19,
+      "prompt": "<ruby>海<rt>うみ</rt></ruby>に ___ ___ _★_ ___ です。",
+      "options": [
+        "1. <ruby>近<rt>ちか</rt></ruby>くて",
+        "2. <ruby>家<rt>いえ</rt></ruby>に",
+        "3. <ruby>大<rt>おお</rt></ruby>きい",
+        "4. <ruby>住<rt>す</rt></ruby>みたい"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 近くて: posisi ke-1</div><div class=\"exp-row\">2. 家に: posisi ke-3 (★) ✓</div><div class=\"exp-row\">3. 大きい: posisi ke-2</div><div class=\"exp-row\">4. 住みたい: posisi ke-4</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>海<rt>うみ</rt></ruby>に <u><ruby>近<rt>ちか</rt></ruby>くて</u>(1) <u><ruby>大<rt>おお</rt></ruby>きい</u>(3) <u><ruby>家<rt>いえ</rt></ruby>に</u>(2★) <u><ruby>住<rt>す</rt></ruby>みたい</u>(4) です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Saya ingin tinggal di rumah yang dekat dengan laut dan besar.\" Kata sifat-i 近い disambung dengan kata sifat-i 大きい memakai bentuk-te 近くて. Keduanya menerangkan 家 (rumah), lalu diikuti に住みたいです (ingin tinggal di...). Urutan: 1 → 3 → 2★ → 4.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 20,
+      "prompt": "きのう <ruby>私<rt>わたし</rt></ruby>が ___ ___ _★_ ___ です。",
+      "options": [
+        "1. は",
+        "2. <ruby>本<rt>ほん</rt></ruby>",
+        "3. <ruby>読<rt>よ</rt></ruby>んだ",
+        "4. おもしろかった"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. は: posisi ke-3 (★) ✓</div><div class=\"exp-row\">2. 本: posisi ke-2</div><div class=\"exp-row\">3. 読んだ: posisi ke-1</div><div class=\"exp-row\">4. おもしろかった: posisi ke-4</div><div class=\"exp-divider\"></div><div class=\"exp-row\">きのう <ruby>私<rt>わたし</rt></ruby>が <u><ruby>読<rt>よ</rt></ruby>んだ</u>(3) <u><ruby>本<rt>ほん</rt></ruby></u>(2) <u>は</u>(1★) <u>おもしろかった</u>(4) です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Buku yang saya baca kemarin itu menarik.\" Klausa modifikasi kata benda: きのう私が読んだ本 (buku yang kemarin saya baca) berperan sebagai topik dengan は, lalu diikuti predikat lampau おもしろかったです. Urutan: 3 → 2 → 1★ → 4.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 21,
+      "prompt": "<ruby>南<rt>みなみ</rt></ruby>「<ruby>中山<rt>なかやま</rt></ruby>さん、ダンスを <ruby>教<rt>おし</rt></ruby>えて ください。」<br><ruby>中山<rt>なかやま</rt></ruby>「いいですよ。<ruby>毎週<rt>まいしゅう</rt></ruby> <ruby>水曜日<rt>すいようび</rt></ruby>と <ruby>土曜日<rt>どようび</rt></ruby>は ここで ___ ___ _★_ ___ ください。」",
+      "options": [
+        "1. <ruby>来<rt>き</rt></ruby>て",
+        "2. います",
+        "3. れんしゅうして",
+        "4. から"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. 来て: posisi ke-4</div><div class=\"exp-row\">2. います: posisi ke-2</div><div class=\"exp-row\">3. れんしゅうして: posisi ke-1</div><div class=\"exp-row\">4. から: posisi ke-3 (★) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>毎週<rt>まいしゅう</rt></ruby> <ruby>水曜日<rt>すいようび</rt></ruby>と <ruby>土曜日<rt>どようび</rt></ruby>は ここで <u>れんしゅうして</u>(3) <u>います</u>(2) <u>から</u>(4★) <u><ruby>来<rt>き</rt></ruby>て</u>(1) ください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Boleh. Setiap Rabu dan Sabtu kami berlatih di sini, jadi silakan datang.\" 練習しています (sedang/rutin berlatih) diikuti から (karena/jadi) sebagai alasan ajakan 来てください (silakan datang). Urutan: 3 → 2 → 4★ → 1.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 22,
+      "prompt": "<div class=\"reading-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.8;\"><div style=\"margin-bottom:8px;\">日本で べんきょうして いる 学生が 「私の 町」の ぶんしょうを 書いて、クラスの みんなの 前で 読みました。</div><strong>(1) オウさんの ぶんしょう</strong><br>私は 風町に 住んで います。風町には 南駅が あります。南駅 <u>22</u> 大きい 駅です。<br>駅の 前には いろいろな 店が あります。ようふくや くつの 安い 店が 多いです。いつも たくさんの 人が 買い物を <u>23</u>。私も よく ようふくを 買います。<br>みなさん 買い物は 好きですか。いっしょに 風町で 買い物を <u>24</u>。駅の 前の 安い 店を 教えますよ。<br><br><strong>(2) ケントさんの ぶんしょう</strong><br>私の 町には 広い こうえんが あります。<br>毎朝 私は 町の 人と いっしょに こうえんを そうじします。<u>25</u> こうえんは きれいです。<br>ゆうがたは 一人で こうえんを さんぽします。今、こうえんには きれいな さくらが さいています。今日の ゆうがたも 見に <u>26</u>。</div>22 に 何を 入れますか。",
+      "options": [
+        "1. は",
+        "2. か",
+        "3. で",
+        "4. より"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. は: penanda topik (Stasiun Minami adalah stasiun besar) ✓</div><div class=\"exp-row\">2. か: atau / penanya</div><div class=\"exp-row\">3. で: di / dengan</div><div class=\"exp-row\">4. より: daripada</div><div class=\"exp-divider\"></div><div class=\"exp-row\">南駅<u>は</u> 大きい 駅です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Stasiun Minami adalah stasiun yang besar.\" Setelah memperkenalkan 南駅 di kalimat sebelumnya (風町には南駅があります), kalimat berikutnya menjadikannya topik dengan partikel は.</div>",
+      "mondai_header": "もんだい3 22 から 26 に 何を 入れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 23,
+      "prompt": "23 に 何を 入れますか。",
+      "options": [
+        "1. しますか",
+        "2. して います",
+        "3. しました",
+        "4. して いましたか"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. しますか: apakah melakukan? (kalimat tanya tidak sesuai)</div><div class=\"exp-row\">2. して います: sedang / biasa berbelanja (kebiasaan/keadaan berulang) ✓</div><div class=\"exp-row\">3. しました: sudah berbelanja (kejadian lampau sekali)</div><div class=\"exp-row\">4. して いましたか: apakah dulu sedang berbelanja? (tanya lampau)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">いつも たくさんの 人が 買い物を <u>して います</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Arti: \"Selalu ada banyak orang yang berbelanja.\" Kata keterangan いつも (selalu) menunjukkan keadaan/kebiasaan yang berlangsung terus-menerus, sehingga bentuk yang tepat adalah ～ています (買い物をしています).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 30,
+      "prompt": "<div class=\"reading-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.8;\"><div style=\"margin-bottom:8px;\">ラジャさんは <ruby>山中<rt>やまなか</rt></ruby>さんの かぞくに <ruby>手紙<rt>てがみ</rt></ruby>を <ruby>書<rt>か</rt></ruby>きました。</div>みなさん お<ruby>元気<rt>げんき</rt></ruby>ですか。<br><ruby>先週<rt>せんしゅう</rt></ruby>は いろいろ ありがとうございました。みなさんと いっしょの <ruby>夏休<rt>なつやす</rt></ruby>みは とても <ruby>楽<rt>たの</rt></ruby>しかったです。<ruby>一週間<rt>いっしゅうかん</rt></ruby> <ruby>日本語<rt>にほんご</rt></ruby>で たくさん <ruby>話<rt>はなし</rt></ruby>が できました。<ruby>京子<rt>きょうこ</rt></ruby>さんと プールで <ruby>泳<rt>およ</rt></ruby>いだり、お<ruby>母<rt>かあ</rt></ruby>さんと <ruby>日本<rt>にほん</rt></ruby>の りょうりを <ruby>作<rt>つく</rt></ruby>ったり しました。<br>わたしは はじめて おすしと おにぎりを <ruby>作<rt>つく</rt></ruby>りました。おすしは むずかしかったです。でも、おにぎりは かんたんでしたから、また <ruby>自分<rt>じぶん</rt></ruby>で <ruby>作<rt>つく</rt></ruby>りたいです。お<ruby>母<rt>かあ</rt></ruby>さんが <ruby>作<rt>つく</rt></ruby>った みそしるは おいしかったです。わたしが <ruby>作<rt>つく</rt></ruby>った カレーも みなさんが 「おいしいですね。」と <ruby>言<rt>い</rt></ruby>いましたから、うれしかったです。<br>みなさんと とった しゃしんを <ruby>見<rt>み</rt></ruby>ながら、この<ruby>手紙<rt>てがみ</rt></ruby>を <ruby>書<rt>か</rt></ruby>いて います。<ruby>来週<rt>らいしゅう</rt></ruby>の <ruby>月曜日<rt>げつようび</rt></ruby>から また <ruby>学校<rt>がっこう</rt></ruby>が <ruby>始<rt>はじ</rt></ruby>まります。<br>それでは また。<br><div style=\"text-align:right; margin-top:8px;\">ラジャ</div></div>ラジャさんは <ruby>先週<rt>せんしゅう</rt></ruby> <ruby>何<rt>なに</rt></ruby>を しましたか。",
+      "options": [
+        "1. しゃしんを とったり、<ruby>学校<rt>がっこう</rt></ruby>で <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>習<rt>なら</rt></ruby>ったりしました。",
+        "2. プールに<ruby>行<rt>い</rt></ruby>ったり、りょうりを <ruby>作<rt>つく</rt></ruby>って <ruby>食<rt>た</rt></ruby>べたりしました。",
+        "3. <ruby>国<rt>くに</rt></ruby>の ことばで たくさん <ruby>話<rt>はな</rt></ruby>したり、<ruby>手紙<rt>てがみ</rt></ruby>を <ruby>書<rt>か</rt></ruby>いたりしました。",
+        "4. おにぎりの <ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えたり、みそしるを <ruby>作<rt>つく</rt></ruby>ったりしました。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. しゃしんを とったり、学校で 日本語を 習ったり: salah — minggu lalu adalah liburan musim panas, bukan sekolah</div><div class=\"exp-row\">2. プールに行ったり、りょうりを 作って 食べたりしました: benar ✓</div><div class=\"exp-row\">3. 国の ことばで 話したり: salah — di surat tertulis 日本語で (dalam bahasa Jepang)</div><div class=\"exp-row\">4. おにぎりの 作り方を 教えたり: salah — Raja baru pertama kali membuat onigiri, bukan mengajarkannya</div><div class=\"exp-divider\"></div><div class=\"exp-row\">「京子さんと プールで <u>泳いだり</u>、お母さんと 日本の りょうりを <u>作ったり</u> しました。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dalam paragraf 1 dan 2 disebutkan bahwa minggu lalu Raja berenang di kolam renang bersama Kyoko (プールで泳ぐ), memasak masakan Jepang bersama ibu angkat (sushi, onigiri, kari), serta makan miso soup buatan ibu. Jadi pernyataan nomor 2 paling sesuai.</div>",
+      "mondai_header": "もんだい5 つぎの ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 31,
+      "prompt": "この <ruby>手紙<rt>てがみ</rt></ruby>で ラジャさんは <ruby>何<rt>なに</rt></ruby>が いちばん <ruby>言<rt>い</rt></ruby>いたいですか。",
+      "options": [
+        "1. おすしの <ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を <ruby>習<rt>なら</rt></ruby>いたいです。おねがいします。",
+        "2. カレーが おいしかったです。また <ruby>作<rt>つく</rt></ruby>って ください。",
+        "3. <ruby>先週<rt>せんしゅう</rt></ruby>は <ruby>楽<rt>たの</rt></ruby>しかったです。ありがとうございました。",
+        "4. <ruby>月曜日<rt>げつようび</rt></ruby>から <ruby>学校<rt>がっこう</rt></ruby>が <ruby>始<rt>はじ</rt></ruby>まります。うれしいです"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. おすしの 作り方を 習いたい: tidak disebut ingin diajari membuat sushi (hanya bilang onigiri mudah dan ingin buat sendiri lagi)</div><div class=\"exp-row\">2. カレーが おいしかった。また 作って ください: salah — yang membuat kari adalah Raja sendiri, bukan keluarga Yamanaka</div><div class=\"exp-row\">3. 先週は 楽しかったです。ありがとうございました。: benar ✓</div><div class=\"exp-row\">4. 学校が 始まります。うれしいです: tidak disebutkan merasa senang sekolah dimulai</div><div class=\"exp-divider\"></div><div class=\"exp-row\">「<ruby>先週<rt>せんしゅう</rt></ruby>は いろいろ ありがとうございました。みなさんと いっしょの <ruby>夏休<rt>なつやす</rt></ruby>みは とても <ruby>楽<rt>たの</rt></ruby>しかったです。」</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Kalimat pembuka sekaligus inti seluruh surat Raja adalah ucapan terima kasih atas liburan musim panas yang sangat menyenangkan bersama keluarga Yamanaka. Semua cerita di paragraf isi mendukung rasa terima kasih tersebut.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "tata-bahasa",
+      "question_order": 32,
+      "prompt": "<div class=\"reading-passage\" style=\"margin-bottom:12px; padding:12px; background:var(--surface-2, rgba(0,0,0,0.03)); border-radius:8px; line-height:1.8;\"><div style=\"text-align:center; font-weight:700; margin-bottom:6px;\">はじめましてパーティー</div><div style=\"margin-bottom:8px;\">来週「はじめましてパーティー」を します。<br>みなさん、来て ください！</div><table style=\"width:100%; border-collapse:collapse; margin:8px 0; font-size:0.95em;\"><tr><th style=\"border:1px solid #999; padding:6px; text-align:left; width:32%;\">時間</th><td style=\"border:1px solid #999; padding:6px;\">4月20日（金）午後5時〜7時</td></tr><tr><th style=\"border:1px solid #999; padding:6px; text-align:left;\">ところ</th><td style=\"border:1px solid #999; padding:6px;\">水口日本語学校 302きょうしつ<br>※3階の いちばん 大きい へやです。</td></tr><tr><th style=\"border:1px solid #999; padding:6px; text-align:left;\">持ってくるもの</th><td style=\"border:1px solid #999; padding:6px;\"><div style=\"margin-bottom:6px; text-align:center;\">300円ぐらいの 食べ物</div><table style=\"width:100%; border-collapse:collapse; margin-bottom:6px;\"><tr><th style=\"border:1px solid #999; padding:4px;\">食べ物</th><th style=\"border:1px solid #999; padding:4px;\">クラス</th></tr><tr><td rowspan=\"2\" style=\"border:1px solid #999; padding:4px; text-align:center;\">おかし</td><td style=\"border:1px solid #999; padding:4px; text-align:center;\">Aクラスの 人</td></tr><tr><td style=\"border:1px solid #999; padding:4px; text-align:center;\">Bクラスの 人</td></tr><tr><td style=\"border:1px solid #999; padding:4px; text-align:center;\">くだもの</td><td style=\"border:1px solid #999; padding:4px; text-align:center;\">Cクラスの 人</td></tr></table><div>※飲み物は 学校が 買います。</div></td></tr></table><div>みんなで じこしょうかいを してから、話したり 歌ったり しましょう。</div><div style=\"text-align:right; margin-top:6px;\">水口日本語学校山田</div></div>アンさんは、「はじめましてパーティー」に <ruby>行<rt>い</rt></ruby>きます。アンさんは Cクラスです。<ruby>何<rt>なに</rt></ruby>を <ruby>持<rt>も</rt></ruby>っていきますか。",
+      "options": [
+        "1. 300<ruby>円<rt>えん</rt></ruby>",
+        "2. おかし",
+        "3. くだもの",
+        "4. <ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 300円: perkiraan harga makanan yang dibawa, bukan uang tunai</div><div class=\"exp-row\">2. おかし: camilan/kue (untuk kelas A dan B)</div><div class=\"exp-row\">3. くだもの: buah-buahan (untuk kelas C) ✓</div><div class=\"exp-row\">4. 飲み物: minuman (dibeli oleh sekolah)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">表の「持ってくるもの」：<u>くだもの</u> → <u>Cクラスの 人</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Menurut tabel barang yang harus dibawa (持ってくるもの), siswa kelas A dan B membawa camilan (おかし), sedangkan siswa <strong>kelas C</strong> membawa <strong>buah-buahan (くだもの)</strong> seharga sekitar 300 yen. Minuman sudah dibeli oleh sekolah.</div>",
+      "mondai_header": "もんだい6 右の ページを 見て、下の しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 1,
+      "prompt": "1ばん",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Cangkir putih agak besar berbentuk trapesium di paling kiri</div><div class=\"exp-row\">2. Cangkir putih bulat di sebelah cangkir kecil ✓</div><div class=\"exp-row\">3. Cangkir hitam kecil (patokan posisi)</div><div class=\"exp-row\">4. Cangkir hitam besar di paling kanan</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>話<rt>はな</rt></ruby>しています。<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>はどれを<ruby>取<rt>と</rt></ruby>りますか。<br><strong>Transkrip Audio:</strong><br>女：すみません。その、<ruby>白<rt>しろ</rt></ruby>いカップを<ruby>取<rt>と</rt></ruby>ってください。<br>男：どちらですか。<br>女：<ruby>小<rt>ちい</rt></ruby>さいカップの<ruby>隣<rt>となり</rt></ruby>のです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Wanita meminta cangkir berwarna putih (白いカップ) yang posisinya di sebelah cangkir kecil (小さいカップの隣). Di rak terdapat 2 cangkir putih (1 dan 2); yang berada tepat di sebelah cangkir kecil (nomor 3) adalah <strong>gambar 2</strong>.</div>",
+      "mondai_header": "もんだい1では、はじめに しつもんを きいて ください。それから はなしを きいて、もんだいようしの 1から 4の なかから、いちばん いい ものを ひとつ えらんで ください。",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m1_q1.mp3",
+      "audio_label": "もんだい1 - 1ばん",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m1_q1.png"
+    },
+    {
+      "id": 63,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 2,
+      "prompt": "2ばん",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Kartu pos saja (kurang pena)</div><div class=\"exp-row\">2. Kartu pos dan pena ✓</div><div class=\"exp-row\">3. Perangko dan pena (perangko tidak diperlukan)</div><div class=\"exp-row\">4. Kartu pos, perangko, dan pena (perangko tidak diperlukan)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>教室<rt>きょうしつ</rt></ruby>で<ruby>先生<rt>せんせい</rt></ruby>が<ruby>話<rt>はな</rt></ruby>しています。<ruby>学生<rt>がくせい</rt></ruby>は<ruby>明日<rt>あした</rt></ruby><ruby>何<rt>なに</rt></ruby>を<ruby>持<rt>も</rt></ruby>ってきますか。<br><strong>Transkrip Audio:</strong><br>男：<ruby>明日<rt>あした</rt></ruby>の<ruby>授業<rt>じゅぎょう</rt></ruby>で<ruby>葉書<rt>はがき</rt></ruby>の<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>を<ruby>練習<rt>れんしゅう</rt></ruby>します。<ruby>明日<rt>あした</rt></ruby>は<ruby>葉書<rt>はがき</rt></ruby>を<ruby>持<rt>も</rt></ruby>ってきてください。<ruby>切手<rt>きって</rt></ruby>はいりません。それから、<ruby>鉛筆<rt>えんぴつ</rt></ruby>じゃなくて、ペンで<ruby>書<rt>か</rt></ruby>きますから、ペンも<ruby>忘<rt>わす</rt></ruby>れないでください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Guru meminta membawa <strong>kartu pos (葉書)</strong> dan <strong>pena (ペン)</strong>. Perangko tidak diperlukan (切手はいりません), dan bukan pensil. Jadi jawabannya adalah <strong>gambar 2</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m1_q2.mp3",
+      "audio_label": "もんだい1 - 2ばん",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m1_q2.png"
+    },
+    {
+      "id": 64,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 3,
+      "prompt": "3ばん",
+      "options": [
+        "1. テレビと エアコン",
+        "2. テレビと でんき",
+        "3. エアコンと でんき",
+        "4. テレビと エアコンと でんき"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. テレビと エアコン: TV sudah dimatikan sebelumnya</div><div class=\"exp-row\">2. テレビと でんき: TV sudah dimatikan sebelumnya</div><div class=\"exp-row\">3. エアコンと でんき: AC dan lampu ✓</div><div class=\"exp-row\">4. テレビと エアコンと でんき: TV sudah dimatikan</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>話<rt>はな</rt></ruby>しています。<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何<rt>なに</rt></ruby>を<ruby>消<rt>け</rt></ruby>しますか。<br><strong>Transkrip Audio:</strong><br>女：<ruby>今日<rt>きょう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>は<ruby>終<rt>お</rt></ruby>わりです。<ruby>帰<rt>かえ</rt></ruby>りましょう。<br>男：はい。<br>女：ええ、テレビはもう<ruby>消<rt>け</rt></ruby>しましたから、エアコンを<ruby>消<rt>け</rt></ruby>してください。<br>男：はい。<br>女：<ruby>電気<rt>でんき</rt></ruby>もお<ruby>願<rt>ねが</rt></ruby>いします。<br>男：はい。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Wanita mengatakan TV sudah dimatikan (テレビはもう消しました), lalu meminta pria mematikan <strong>AC (エアコン)</strong> dan <strong>lampu (電気)</strong> → <strong>pilihan 3</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m1_q3.mp3",
+      "audio_label": "もんだい1 - 3ばん",
+      "image_url": null
+    },
+    {
+      "id": 65,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 4,
+      "prompt": "4ばん",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Memotong bawang/sayur (tidak diminta)</div><div class=\"exp-row\">2. Memotong wortel/sayur (tidak diminta)</div><div class=\"exp-row\">3. Memotong daging ✓</div><div class=\"exp-row\">4. Mengaduk/mencampur di panci (bukan yang langsung dilakukan)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>料理<rt>りょうり</rt></ruby>のクラスで<ruby>女<rt>おんな</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>と<ruby>男<rt>おとこ</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>が<ruby>話<rt>はな</rt></ruby>しています。<ruby>男<rt>おとこ</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>はこの<ruby>後<rt>あと</rt></ruby>すぐ<ruby>何<rt>なに</rt></ruby>をしますか。<br><strong>Transkrip Audio:</strong><br>女：では、これからカレーを<ruby>作<rt>つく</rt></ruby>りましょう。<br>男：<ruby>先生<rt>せんせい</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は<ruby>野菜<rt>やさい</rt></ruby>を<ruby>切<rt>き</rt></ruby>りましょうか。<br>女：いえ、<ruby>野菜<rt>やさい</rt></ruby>じゃなくて、<ruby>肉<rt>にく</rt></ruby>を<ruby>切<rt>き</rt></ruby>ってください。<br>男：はい。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Mahasiswa menawarkan memotong sayuran, tetapi guru menjawab 「いえ、野菜じゃなくて、肉を切ってください。」 (bukan sayur, tolong potong <strong>daging</strong>). Jadi jawaban yang tepat adalah <strong>gambar 3</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m1_q4.mp3",
+      "audio_label": "もんだい1 - 4ばん",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m1_q4.png"
+    },
+    {
+      "id": 66,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 5,
+      "prompt": "5ばん",
+      "options": [
+        "1. げつようびの 3じ",
+        "2. げつようびの 3じはん",
+        "3. かようびの 3じ",
+        "4. かようびの 3じはん"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Senin jam 3: wanita sibuk hari Senin</div><div class=\"exp-row\">2. Senin jam 3.30: wanita sibuk hari Senin</div><div class=\"exp-row\">3. Selasa jam 3: dokter mengubah jam ke 3.30</div><div class=\"exp-row\">4. Selasa jam 3.30 (火曜日の3時半) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>病院<rt>びょういん</rt></ruby>で<ruby>医者<rt>いしゃ</rt></ruby>と<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>話<rt>はな</rt></ruby>しています。<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>来週<rt>らいしゅう</rt></ruby>いつ<ruby>病院<rt>びょういん</rt></ruby>へ<ruby>来<rt>き</rt></ruby>ますか。<br><strong>Transkrip Audio:</strong><br>男：<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>の<ruby>三時<rt>さんじ</rt></ruby>にまた<ruby>来<rt>き</rt></ruby>てください。<br>女：すみません。<ruby>月曜日<rt>げつようび</rt></ruby>は<ruby>忙<rt>いそが</rt></ruby>しいです。<br>男：そうですか。<ruby>火曜日<rt>かようび</rt></ruby>はどうですか。<br>女：<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。<br>男：じゃ、<ruby>三時半<rt>さんじはん</rt></ruby>に<ruby>来<rt>き</rt></ruby>てください。<br>女：はい。<ruby>分<rt>わ</rt></ruby>かりました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Hari Senin wanita sibuk, jadi jadwal diganti ke <strong>Selasa (火曜日) pukul 3.30 (三時半)</strong> → <strong>pilihan 4</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m1_q5.mp3",
+      "audio_label": "もんだい1 - 5ばん",
+      "image_url": null
+    },
+    {
+      "id": 67,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 6,
+      "prompt": "6ばん",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Di sebelah kiri bank (bukan di antara restoran & bank)</div><div class=\"exp-row\">2. Di antara bank (ぎんこう) dan restoran (レストラン) ✓</div><div class=\"exp-row\">3. Di antara toko buku (ほんや) dan restoran kanan</div><div class=\"exp-row\">4. Di sebelah kanan restoran kanan</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>話<rt>はな</rt></ruby>しています。<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>はどこに<ruby>行<rt>い</rt></ruby>きますか。<br><strong>Transkrip Audio:</strong><br>男：すみません。<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>に<ruby>行<rt>い</rt></ruby>きたいですが、どこですか。<br>女：ああ、<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>ですね。あそこに<ruby>本屋<rt>ほんや</rt></ruby>がありますね。<br>男：はい。<br>女：<ruby>本屋<rt>ほんや</rt></ruby>の<ruby>左<rt>ひだり</rt></ruby>にレストランがあります。<br>男：はい。<br>女：レストランの<ruby>隣<rt>となり</rt></ruby>が<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>です。レストランと<ruby>銀行<rt>ぎんこう</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>です。<br>男：<ruby>分<rt>わ</rt></ruby>かりました。ありがとうございます。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dari peta: di sebelah kiri toko buku (ほんや) ada restoran. Di sebelah restoran itu ada kantor pos yang terletak <strong>di antara restoran dan bank (レストランと銀行の間)</strong>. Jadi lokasinya adalah <strong>nomor 2</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m1_q6.mp3",
+      "audio_label": "もんだい1 - 6ばん",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m1_q6.png"
+    },
+    {
+      "id": 68,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 7,
+      "prompt": "7ばん",
+      "options": [
+        "1. 1かいの きょうしつ",
+        "2. 2かいの きょうしつ",
+        "3. 3かいの きょうしつ",
+        "4. 4かいの きょうしつ"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Ruang kelas lantai 1</div><div class=\"exp-row\">2. Ruang kelas lantai 2 (kelas lama minggu lalu)</div><div class=\"exp-row\">3. Ruang kelas lantai 3 (3階の教室) ✓</div><div class=\"exp-row\">4. Ruang kelas lantai 4 (4月は bulan April, bukan lantai 4)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>大学<rt>だいがく</rt></ruby>で<ruby>男<rt>おとこ</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>と<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>話<rt>はな</rt></ruby>しています。この<ruby>後<rt>あと</rt></ruby>、<ruby>男<rt>おとこ</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>はどこへ<ruby>行<rt>い</rt></ruby>きますか。<br><strong>Transkrip Audio:</strong><br>男：あのう、すみません。<ruby>今日<rt>きょう</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>1の<ruby>授業<rt>じゅぎょう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みですか。<ruby>二階<rt>にかい</rt></ruby>の<ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きましたが、<ruby>誰<rt>だれ</rt></ruby>もいませんでした。<br>女：<ruby>日本語<rt>にほんご</rt></ruby>1ですか。ちょっと<ruby>待<rt>ま</rt></ruby>ってください。ああ、<ruby>山田<rt>やまだ</rt></ruby><ruby>先生<rt>せんせい</rt></ruby>の<ruby>授業<rt>じゅぎょう</rt></ruby>ですね。<ruby>今週<rt>こんしゅう</rt></ruby>から、<ruby>一<rt>ひと</rt></ruby>つ<ruby>上<rt>うえ</rt></ruby>の<ruby>三階<rt>さんかい</rt></ruby>の<ruby>教室<rt>きょうしつ</rt></ruby>になりましたよ。<ruby>先週<rt>せんしゅう</rt></ruby>の<ruby>教室<rt>きょうしつ</rt></ruby>のちょうど<ruby>上<rt>うえ</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>です。<br>男：そうですか。<ruby>先週<rt>せんしゅう</rt></ruby><ruby>休<rt>やす</rt></ruby>みましたから、<ruby>知<rt>し</rt></ruby>りませんでした。<br>女：4<ruby>月<rt>がつ</rt></ruby>にテストをしたところです。<ruby>分<rt>わ</rt></ruby>かりますか。<br>男：はい、<ruby>分<rt>わ</rt></ruby>かります。ありがとうございました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Mulai minggu ini kelas Bahasa Jepang 1 pindah satu lantai ke atas yaitu ke <strong>ruang kelas lantai 3 (三階の教室)</strong>. Jadi jawabannya adalah <strong>pilihan 3</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m1_q7.mp3",
+      "audio_label": "もんだい1 - 7ばん",
+      "image_url": null
+    },
+    {
+      "id": 69,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 8,
+      "prompt": "1ばん",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Apel saja</div><div class=\"exp-row\">2. Apel dan jeruk (mikan) ✓</div><div class=\"exp-row\">3. Apel dan pisang (pisang tidak ada)</div><div class=\"exp-row\">4. Apel, jeruk, dan pisang (pisang tidak ada)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>話<rt>はな</rt></ruby>しています。<ruby>二人<rt>ふたり</rt></ruby>はどの<ruby>果物<rt>くだもの</rt></ruby>を<ruby>使<rt>つか</rt></ruby>いますか。<br><strong>Transkrip Audio:</strong><br>女：<ruby>果物<rt>くだもの</rt></ruby>のジュースを<ruby>作<rt>つく</rt></ruby>りましょう。リンゴは<ruby>好<rt>す</rt></ruby>きですか。<br>男：はい。<br>女：あ、ミカンもありますよ。<br>男：じゃあ、どちらも<ruby>入<rt>い</rt></ruby>れてください。バナナはありますか。<br>女：ああ、バナナはありません。<br>男：そうですか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Mereka akan memakai <strong>apel (リンゴ) dan jeruk mikan (ミカン)</strong> (「どちらも入れてください」). Pisang tidak ada (バナナはありません). Jadi jawaban yang benar adalah <strong>gambar 2</strong>.</div>",
+      "mondai_header": "もんだい2では、はじめに しつもんを きいて ください。それから はなしを きいて、もんだいようしの 1から 4の なかから、いちばん いい ものを ひとつ えらんで ください。",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m2_q1.mp3",
+      "audio_label": "もんだい2 - 1ばん",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m2_q1.png"
+    },
+    {
+      "id": 70,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 9,
+      "prompt": "2ばん",
+      "options": [
+        "1. あつい コーヒー",
+        "2. つめたい コーヒー",
+        "3. あつい おちゃ",
+        "4. つめたい おちゃ"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Kopi panas: tidak jadi kopi</div><div class=\"exp-row\">2. Kopi dingin: tidak jadi kopi</div><div class=\"exp-row\">3. Teh panas: pria memilih yang dingin</div><div class=\"exp-row\">4. Teh dingin (冷たいお茶) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>話<rt>はな</rt></ruby>しています。<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何<rt>なに</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みますか。<br><strong>Transkrip Audio:</strong><br>女：いらっしゃい。どうぞ<ruby>入<rt>はい</rt></ruby>ってください。<ruby>何<rt>なに</rt></ruby>か<ruby>飲<rt>の</rt></ruby>みませんか。<br>男：じゃあ、コーヒーかお<ruby>茶<rt>ちゃ</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします。<br>女：<ruby>昨日<rt>きのう</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>にもらったお<ruby>茶<rt>ちゃ</rt></ruby>があります。おいしいですよ。<br>男：いいですね。<ruby>飲<rt>の</rt></ruby>みたいです。<br>女：<ruby>熱<rt>あつ</rt></ruby>いのがいいですか、<ruby>冷<rt>つめ</rt></ruby>たいのがいいですか。<br>男：<ruby>冷<rt>つめ</rt></ruby>たいのをお<ruby>願<rt>ねが</rt></ruby>いします。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Wanita menawarkan teh enak pemberian temannya, lalu pria memilih yang dingin (「冷たいのをお願いします」) → <strong>pilihan 4 (つめたい おちゃ)</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m2_q2.mp3",
+      "audio_label": "もんだい2 - 2ばん",
+      "image_url": null
+    },
+    {
+      "id": 71,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 10,
+      "prompt": "3ばん",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Anak perempuan membaca buku di dekat kolam</div><div class=\"exp-row\">2. Anak laki-laki menggambar di dekat kolam (bukan — ibu membantah)</div><div class=\"exp-row\">3. Anak perempuan membaca buku di bawah pohon</div><div class=\"exp-row\">4. Anak laki-laki menggambar di bawah pohon ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>公園<rt>こうえん</rt></ruby>で<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>話<rt>はな</rt></ruby>しています。<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>の<ruby>子供<rt>こども</rt></ruby>はどの<ruby>子供<rt>こども</rt></ruby>ですか。<br><strong>Transkrip Audio:</strong><br>男：こんにちは。<ruby>今日<rt>きょう</rt></ruby>は<ruby>子供<rt>こども</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いですね。<br>女：ええ、<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んだり、<ruby>絵<rt>え</rt></ruby>を<ruby>描<rt>か</rt></ruby>いたりしていますね。<ruby>私<rt>わたし</rt></ruby>の<ruby>子供<rt>こども</rt></ruby>も<ruby>絵<rt>え</rt></ruby>を<ruby>描<rt>か</rt></ruby>いています。<br>男：<ruby>池<rt>いけ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにいる<ruby>男<rt>おとこ</rt></ruby>の<ruby>子<rt>こ</rt></ruby>ですか。<br>女：いいえ。<ruby>木<rt>き</rt></ruby>の<ruby>下<rt>した</rt></ruby>で<ruby>描<rt>か</rt></ruby>いています。<br>男：ああ、かわいいですね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Anak ibu itu sedang <strong>menggambar (絵を描いています)</strong> dan posisinya <strong>di bawah pohon (木の下)</strong>, bukan di dekat kolam (nomor 2). Jadi jawabannya adalah <strong>gambar 4</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m2_q3.mp3",
+      "audio_label": "もんだい2 - 3ばん",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m2_q3.png"
+    },
+    {
+      "id": 72,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 11,
+      "prompt": "4ばん",
+      "options": [
+        "1. えいがかん",
+        "2. もんの まえ",
+        "3. しょくどう",
+        "4. きょうしつ"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Bioskop: tempat tujuan setelah bertemu</div><div class=\"exp-row\">2. Depan gerbang: rencana awal yang dibatalkan karena jam 2.30 ada kelas</div><div class=\"exp-row\">3. Kantin (食堂) ✓</div><div class=\"exp-row\">4. Ruang kelas: tempat pria belajar sebelum bertemu</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>学校<rt>がっこう</rt></ruby>で<ruby>女<rt>おんな</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>と<ruby>男<rt>おとこ</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>が<ruby>話<rt>はな</rt></ruby>しています。<ruby>二人<rt>ふたり</rt></ruby>はどこで<ruby>会<rt>あ</rt></ruby>いますか。<br><strong>Transkrip Audio:</strong><br>女：<ruby>今日<rt>きょう</rt></ruby><ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>きませんか。<br>男：いいですね。<br>女：じゃ、2<ruby>時<rt>じ</rt></ruby>に<ruby>門<rt>もん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>で<ruby>会<rt>あ</rt></ruby>いましょう。<br>男：あ、でも<ruby>私<rt>わたし</rt></ruby>は<ruby>二時半<rt>にじはん</rt></ruby>まで<ruby>授業<rt>じゅぎょう</rt></ruby>があります。<br>女：そうですか。じゃあ、<ruby>食堂<rt>しょくどう</rt></ruby>で<ruby>待<rt>ま</rt></ruby>っていますから、<ruby>来<rt>き</rt></ruby>てください。<br>男：<ruby>分<rt>わ</rt></ruby>かりました。あ、<ruby>授業<rt>じゅぎょう</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりますから、<ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。じゃ、また<ruby>後<rt>あと</rt></ruby>で。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Karena mahasiswa laki-laki ada kuliah sampai jam 2.30, mereka sepakat bertemu di <strong>kantin (食堂)</strong> tempat si perempuan akan menunggu → <strong>pilihan 3</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m2_q4.mp3",
+      "audio_label": "もんだい2 - 4ばん",
+      "image_url": null
+    },
+    {
+      "id": 73,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 12,
+      "prompt": "5ばん",
+      "options": [
+        "1. 17ページ",
+        "2. 18ページ",
+        "3. 19ページ",
+        "4. 20ページ"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Halaman 17 (diulas dulu sebelum halaman 20) ✓</div><div class=\"exp-row\">2. Halaman 18: latihan mandiri</div><div class=\"exp-row\">3. Halaman 19: latihan mandiri</div><div class=\"exp-row\">4. Halaman 20: dibahas setelah halaman 17 selesai</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>女<rt>おんな</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>と<ruby>男<rt>おとこ</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>が<ruby>話<rt>はな</rt></ruby>しています。<ruby>来週<rt>らいしゅう</rt></ruby>はじめに<ruby>何<rt>なん</rt></ruby>ページを<ruby>勉強<rt>べんきょう</rt></ruby>しますか。<br><strong>Transkrip Audio:</strong><br>女：<ruby>今日<rt>きょう</rt></ruby>の<ruby>授業<rt>じゅぎょう</rt></ruby>は<ruby>終<rt>お</rt></ruby>わります。<ruby>来週<rt>らいしゅう</rt></ruby>は20ページからやりましょう。<br>男：<ruby>先生<rt>せんせい</rt></ruby>、18ページと19ページがまだです。<br>女：18、19は<ruby>練習問題<rt>れんしゅうもんだい</rt></ruby>ですから、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>してください。<br>男：はい。あのう、17ページはとても<ruby>難<rt>むずか</rt></ruby>しかったですから、<ruby>来週<rt>らいしゅう</rt></ruby>もう<ruby>一度<rt>いちど</rt></ruby><ruby>教<rt>おし</rt></ruby>えてください。<br>女：そうですか。<ruby>分<rt>わ</rt></ruby>かりました。じゃあ、17ページをやってから20ページをやりましょう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Guru akhirnya menyetujui 「17ページをやってから20ページをやりましょう」 (mengerjakan halaman 17 dulu, baru halaman 20). Jadi yang dipelajari <strong>pertama kali</strong> minggu depan adalah <strong>halaman 17 (pilihan 1)</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m2_q5.mp3",
+      "audio_label": "もんだい2 - 5ばん",
+      "image_url": null
+    },
+    {
+      "id": 74,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 13,
+      "prompt": "6ばん",
+      "options": [
+        "1. ごぜん9じ 〜 ごご6じ",
+        "2. ごぜん9じ 〜 ごご10じ",
+        "3. ごせん10じ 〜 ごご6じ",
+        "4. ごせん10じ 〜 ごご10じ"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. 09:00 – 18:00 (jam buka Sabtu & Minggu) ✓</div><div class=\"exp-row\">2. 09:00 – 22:00 (jam buka hari kerja)</div><div class=\"exp-row\">3. 10:00 – 18:00 (jam buka salah)</div><div class=\"exp-row\">4. 10:00 – 22:00 (keduanya salah)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>図書館<rt>としょかん</rt></ruby>で<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>留学生<rt>りゅうがくせい</rt></ruby>に<ruby>話<rt>はな</rt></ruby>しています。<ruby>土曜日<rt>どようび</rt></ruby><ruby>図書館<rt>としょかん</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>から<ruby>何時<rt>なんじ</rt></ruby>までですか。<br><strong>Transkrip Audio:</strong><br>男：みなさん、この<ruby>図書館<rt>としょかん</rt></ruby>には<ruby>新聞<rt>しんぶん</rt></ruby>や<ruby>雑誌<rt>ざっし</rt></ruby>、そして、いろいろな<ruby>日本語<rt>にほんご</rt></ruby>のテキストがあります。<ruby>図書館<rt>としょかん</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby><ruby>九時<rt>くじ</rt></ruby>に<ruby>開<rt>あ</rt></ruby>いて、<ruby>夜<rt>よる</rt></ruby>の<ruby>十時<rt>じゅうじ</rt></ruby>に<ruby>閉<rt>し</rt></ruby>まります。でも、<ruby>土曜日<rt>どようび</rt></ruby>と<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>午後<rt>ごご</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>に<ruby>閉<rt>し</rt></ruby>まりますから、<ruby>気<rt>き</rt></ruby>をつけてくださいね。みなさん、<ruby>本<rt>ほん</rt></ruby>をたくさん<ruby>借<rt>か</rt></ruby>りてください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Perpustakaan buka setiap hari pukul <strong>9 pagi (朝九時)</strong>. Pada hari Sabtu dan Minggu tutup pukul <strong>6 sore (午後六時)</strong>, bukan 10 malam → <strong>pilihan 1 (09:00–18:00)</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m2_q6.mp3",
+      "audio_label": "もんだい2 - 6ばん",
+      "image_url": null
+    },
+    {
+      "id": 75,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 14,
+      "prompt": "1ばん",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. おめでとう。(Selamat!) ✓</div><div class=\"exp-row\">2. どうぞよろしく。(Salam kenal / mohon bantuannya)</div><div class=\"exp-row\">3. どういたしまして。(Sama-sama)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>友達<rt>ともだち</rt></ruby>の<ruby>誕生日<rt>たんじょうび</rt></ruby>です。<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか。<br><strong>Transkrip Audio:</strong><br>1. おめでとう。<br>2. どうぞよろしく。<br>3. どういたしまして。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat merayakan ulang tahun teman sambil memberikan hadiah, ucapan yang tepat adalah 「おめでとう。」 (Selamat!). 「どうぞよろしく」 dipakai saat perkenalan, sedangkan 「どういたしまして」 dipakai membalas terima kasih.</div>",
+      "mondai_header": "もんだい3では、えを みながら しつもんを きいて ください。（やじるし）の ひとは なんと いいますか。1から 3の なかから、いちばん いい ものを ひとつ えらんで ください。",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m3_q1.mp3",
+      "audio_label": "もんだい3 - 1ばん",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m3_q1.png"
+    },
+    {
+      "id": 76,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 15,
+      "prompt": "2ばん",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 熱いお茶をどうぞ。(Silakan teh panasnya — diucapkan oleh penjual)</div><div class=\"exp-row\">2. 熱いお茶はありますか。(Apakah ada teh panas?) ✓</div><div class=\"exp-row\">3. 熱いお茶を買ってください。(Tolong belilah teh panas — diucapkan kepada pembeli)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>熱<rt>あつ</rt></ruby>いお<ruby>茶<rt>ちゃ</rt></ruby>が<ruby>買<rt>か</rt></ruby>いたいです。<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか。<br><strong>Transkrip Audio:</strong><br>1. <ruby>熱<rt>あつ</rt></ruby>いお<ruby>茶<rt>ちゃ</rt></ruby>をどうぞ。<br>2. <ruby>熱<rt>あつ</rt></ruby>いお<ruby>茶<rt>ちゃ</rt></ruby>はありますか。<br>3. <ruby>熱<rt>あつ</rt></ruby>いお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>買<rt>か</rt></ruby>ってください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pembeli ingin membeli teh panas di kios. Ungkapan yang tepat untuk menanyakan ketersediaan barang adalah 「熱いお茶はありますか。」 (pilihan 2). Opsi 1 dan 3 adalah ucapan dari sisi penjual.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m3_q2.mp3",
+      "audio_label": "もんだい3 - 2ばん",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m3_q2.png"
+    },
+    {
+      "id": 77,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 16,
+      "prompt": "3ばん",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 話しますか。(Apakah kamu mau bicara?)</div><div class=\"exp-row\">2. わかりましたね。(Sudah mengerti kan?)</div><div class=\"exp-row\">3. 聞いてください。(Tolong dengarkan.) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>今<rt>いま</rt></ruby>からクラスの<ruby>人<rt>ひと</rt></ruby>たちに<ruby>話<rt>はな</rt></ruby>したいです。<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか。<br><strong>Transkrip Audio:</strong><br>1. <ruby>話<rt>はな</rt></ruby>しますか。<br>2. わかりましたね。<br>3. <ruby>聞<rt>き</rt></ruby>いてください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ketika ingin menyampaikan pengumuman/berbicara kepada teman-teman sekelas yang sedang mengobrol, kita meminta perhatian dengan 「聞いてください。」 (Tolong dengarkan) → <strong>pilihan 3</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m3_q3.mp3",
+      "audio_label": "もんだい3 - 3ばん",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m3_q3.png"
+    },
+    {
+      "id": 78,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 17,
+      "prompt": "4ばん",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 誰と食べますか。(Makan dengan siapa?)</div><div class=\"exp-row\">2. いつ店に行きますか。(Kapan pergi ke toko?)</div><div class=\"exp-row\">3. どの店がいいですか。(Toko mana yang bagus/mau?) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>昼<rt>ひる</rt></ruby>ごはんが<ruby>食<rt>た</rt></ruby>べたいです。<ruby>友達<rt>ともだち</rt></ruby>と<ruby>店<rt>みせ</rt></ruby>を<ruby>選<rt>えら</rt></ruby>びます。<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか。<br><strong>Transkrip Audio:</strong><br>1. <ruby>誰<rt>だれ</rt></ruby>と<ruby>食<rt>た</rt></ruby>べますか。<br>2. いつ<ruby>店<rt>みせ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きますか。<br>3. どの<ruby>店<rt>みせ</rt></ruby>がいいですか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat memilih restoran bersama teman di depan deretan tempat makan, kalimat yang tepat untuk menanyakan pilihan teman adalah 「どの店がいいですか。」 (Toko mana yang bagus?) → <strong>pilihan 3</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m3_q4.mp3",
+      "audio_label": "もんだい3 - 4ばん",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m3_q4.png"
+    },
+    {
+      "id": 79,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 18,
+      "prompt": "5ばん",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. 持ちましょうか。(Mau saya bantu bawakan?) ✓</div><div class=\"exp-row\">2. 持ちませんか。(Apakah tidak mau membawa?)</div><div class=\"exp-row\">3. 持ってください。(Tolong bawa ini.)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>友達<rt>ともだち</rt></ruby>が<ruby>荷物<rt>にもつ</rt></ruby>をたくさん<ruby>持<rt>も</rt></ruby>っています。<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか。<br><strong>Transkrip Audio:</strong><br>1. <ruby>持<rt>も</rt></ruby>ちましょうか。<br>2. <ruby>持<rt>も</rt></ruby>ちませんか。<br>3. <ruby>持<rt>も</rt></ruby>ってください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Saat melihat teman membawa barang berat/banyak dan kita ingin menawarkan bantuan, gunakan pola ～ましょうか: 「持ちましょうか。」 (Biar saya bantu bawakan ya?) → <strong>pilihan 1</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m3_q5.mp3",
+      "audio_label": "もんだい3 - 5ばん",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m3_q5.png"
+    },
+    {
+      "id": 80,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 19,
+      "prompt": "1ばん",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. とても安かったです。(Sangat murah — tidak nyambung dengan 'sulit')</div><div class=\"exp-row\">2. あまり難しくなかったです。(Tidak begitu sulit.) ✓</div><div class=\"exp-row\">3. よく勉強しますね。(Rajin belajar ya — tidak menjawab pertanyaan)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>日本語<rt>にほんご</rt></ruby>のテストは<ruby>難<rt>むずか</rt></ruby>しかったですか。<br><strong>Transkrip Audio:</strong><br>1. とても<ruby>安<rt>やす</rt></ruby>かったです。<br>2. あまり<ruby>難<rt>むずか</rt></ruby>しくなかったです。<br>3. よく<ruby>勉強<rt>べんきょう</rt></ruby>しますね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ditanya apakah ujian bahasa Jepangnya sulit (難しかったですか). Jawaban yang logis dan sesuai bentuk lampau negatif adalah 「あまり難しくなかったです。」 (Tidak begitu sulit) → <strong>pilihan 2</strong>.</div>",
+      "mondai_header": "もんだい4は、えなどが ありません。ぶんを きいて、1から 3の なかから、いちばん いい ものを ひとつ えらんで ください。",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m4_q1.mp3",
+      "audio_label": "もんだい4 - 1ばん",
+      "image_url": null
+    },
+    {
+      "id": 81,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 20,
+      "prompt": "2ばん",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. はい、とても好きです。(Ya, sangat suka — tidak menjawab 何が)</div><div class=\"exp-row\">2. サッカーの方が好きです。(Lebih suka sepak bola — untuk pilihan 2 hal)</div><div class=\"exp-row\">3. そうですね、テニスです。(Hmm, tenis.) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> スポーツは<ruby>何<rt>なに</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>好<rt>す</rt></ruby>きですか。<br><strong>Transkrip Audio:</strong><br>1. はい、とても<ruby>好<rt>す</rt></ruby>きです。<br>2. サッカーの<ruby>方<rt>ほう</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。<br>3. そうですね、テニスです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ditanya olahraga <strong>apa</strong> yang paling disukai (何が一番好きですか). Jawaban harus menyebut nama olahraga secara langsung: 「そうですね、テニスです。」 → <strong>pilihan 3</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m4_q2.mp3",
+      "audio_label": "もんだい4 - 2ばん",
+      "image_url": null
+    },
+    {
+      "id": 82,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 21,
+      "prompt": "3ばん",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. 去年の春です。(Musim semi tahun lalu.) ✓</div><div class=\"exp-row\">2. はい、来ました。(Ya, datang — tidak menjawab いつ)</div><div class=\"exp-row\">3. 6時間ぐらいです。(Sekitar 6 jam — menjawab durasi, bukan kapan)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> いつ、<ruby>日本<rt>にほん</rt></ruby>へ<ruby>来<rt>き</rt></ruby>ましたか。<br><strong>Transkrip Audio:</strong><br>1. <ruby>去年<rt>きょねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>です。<br>2. はい、<ruby>来<rt>き</rt></ruby>ました。<br>3. 6<ruby>時間<rt>じかん</rt></ruby>ぐらいです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pertanyaan いつ (kapan) menanyakan titik waktu kedatangan ke Jepang. Jawaban yang tepat adalah 「去年の春です。」 (Musim semi tahun lalu) → <strong>pilihan 1</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m4_q3.mp3",
+      "audio_label": "もんだい4 - 3ばん",
+      "image_url": null
+    },
+    {
+      "id": 83,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 22,
+      "prompt": "4ばん",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 30分ぐらい乗ります。(Naik sekitar 30 menit — durasi)</div><div class=\"exp-row\">2. はい、バスで行きます。(Ya, pergi naik bus — tidak menjawab 何時の)</div><div class=\"exp-row\">3. 2時半のバスです。(Bus pukul 2.30.) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>何時<rt>なんじ</rt></ruby>のバスに<ruby>乗<rt>の</rt></ruby>りますか。<br><strong>Transkrip Audio:</strong><br>1. 30<ruby>分<rt>ぷん</rt></ruby>ぐらい<ruby>乗<rt>の</rt></ruby>ります。<br>2. はい、バスで<ruby>行<rt>い</rt></ruby>きます。<br>3. 2<ruby>時半<rt>じはん</rt></ruby>のバスです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pertanyaan 「何時のバス」 menanyakan jadwal keberangkatan bus (jam berapa). Jawaban yang sesuai adalah 「2時半のバスです。」 (Bus pukul 2.30) → <strong>pilihan 3</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m4_q4.mp3",
+      "audio_label": "もんだい4 - 4ばん",
+      "image_url": null
+    },
+    {
+      "id": 84,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 23,
+      "prompt": "5ばん",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 何ももらいません。(Tidak menerima apa pun — kata kerja terbalik antara memberi/menerima)</div><div class=\"exp-row\">2. 本をプレゼントします。(Saya akan menghadiahkan buku.) ✓</div><div class=\"exp-row\">3. 来週の水曜日です。(Hari Rabu minggu depan — menjawab いつ, bukan 何を)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>山田<rt>やまだ</rt></ruby>さんの<ruby>誕生日<rt>たんじょうび</rt></ruby>に<ruby>何<rt>なに</rt></ruby>をあげますか。<br><strong>Transkrip Audio:</strong><br>1. <ruby>何<rt>なに</rt></ruby>ももらいません。<br>2. <ruby>本<rt>ほん</rt></ruby>をプレゼントします。<br>3. <ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>水曜日<rt>すいようび</rt></ruby>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ditanya apa yang akan <strong>diberikan</strong> (何をあげますか) pada ulang tahun Yamada-san. Jawaban yang tepat adalah 「本をプレゼントします。」 (Menghadiahkan buku) → <strong>pilihan 2</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m4_q5.mp3",
+      "audio_label": "もんだい4 - 5ばん",
+      "image_url": null
+    },
+    {
+      "id": 85,
+      "exam_format": "jlpt-n5",
+      "session": "2012-12",
+      "section_id": "listening",
+      "question_order": 24,
+      "prompt": "6ばん",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. あそこで話していますよ。(Sedang mengobrol di sana — tidak menjawab siapa)</div><div class=\"exp-row\">2. 私も知りません。(Saya juga tidak tahu.) ✓</div><div class=\"exp-row\">3. 白いシャツを着ています。(Memakai kemeja putih — hanya menyebut pakaian)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> あそこで<ruby>田中<rt>たなか</rt></ruby>さんと<ruby>話<rt>はな</rt></ruby>している<ruby>人<rt>ひと</rt></ruby>は<ruby>誰<rt>だれ</rt></ruby>ですか。<br><strong>Transkrip Audio:</strong><br>1. あそこで<ruby>話<rt>はな</rt></ruby>していますよ。<br>2. <ruby>私<rt>わたし</rt></ruby>も<ruby>知<rt>し</rt></ruby>りません。<br>3. <ruby>白<rt>しろ</rt></ruby>いシャツを<ruby>着<rt>き</rt></ruby>ています。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ditanya <strong>siapa</strong> (誰ですか) orang yang sedang mengobrol dengan Tanaka-san di sana. Respons yang paling alami dari ketiga opsi adalah 「私も知りません。」 (Saya juga tidak tahu) → <strong>pilihan 2</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n5_2012_12/m4_q6.mp3",
+      "audio_label": "もんだい4 - 6ばん",
+      "image_url": null
+    }
+  ]
+}
