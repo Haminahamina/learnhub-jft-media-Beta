@@ -1481,7 +1481,7 @@
       "mondai_header": "問題1 問題1では、まず質問を聞いてください。それから話を聞いて、問題用紙の1から4の中から、最もよいものを一つえらんでください。",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m1_q1.mp3",
       "audio_label": "問題1 - 1ばん",
-      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m1_q1.png?v=2"
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m1_q1_v2.png"
     },
     {
       "id": 75,
@@ -1780,7 +1780,7 @@
       "mondai_header": "問題4 問題4では、絵を見ながら質問を聞いてください。やじるし（→）の人は何と言いますか。1から3の中から、最もよいものを一つえらんでください。",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m4_q1.mp3",
       "audio_label": "問題4 - 1ばん",
-      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m4_q1.png?v=2"
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m4_q1_v2.png"
     },
     {
       "id": 90,
@@ -1799,7 +1799,7 @@
       "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m4_q2.mp3",
       "audio_label": "問題4 - 2ばん",
-      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m4_q2.png?v=2"
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m4_q2_v2.png"
     },
     {
       "id": 91,
@@ -1818,7 +1818,7 @@
       "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m4_q3.mp3",
       "audio_label": "問題4 - 3ばん",
-      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m4_q3.png?v=2"
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m4_q3_v2.png"
     },
     {
       "id": 92,
@@ -1837,7 +1837,7 @@
       "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m4_q4.mp3",
       "audio_label": "問題4 - 4ばん",
-      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m4_q4.png?v=2"
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-media-Beta@main/n3_2024_07/m4_q4_v2.png"
     },
     {
       "id": 93,
