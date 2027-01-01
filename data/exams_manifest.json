@@ -44,6 +44,10 @@
     "jlpt-n5:2012-12": {
       "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jlpt_n5_2012_12.json",
       "v": 1
+    },
+    "jft-basic:2024-07": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jft_basic_2024_07.json",
+      "v": 1
     }
   },
   "kotoba": {
