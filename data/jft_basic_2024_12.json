@@ -36,7 +36,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>掃除<rt>そうじ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>片付<rt>かたづ</rt></ruby>ける: petugas kebersihan membereskan</div><div class=\"exp-row\">b. トイレに<ruby>流<rt>なが</rt></ruby>す: membuang / menyiram ke toilet ✓</div><div class=\"exp-row\">c. ごみ<ruby>箱<rt>ばこ</rt></ruby>に<ruby>捨<rt>す</rt></ruby>てる: membuang ke tempat sampah</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>紙<rt>かみ</rt></ruby>を <u>トイレに<ruby>流<rt>なが</rt></ruby>します</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Membuang/menyiram kertas (tisu) ke dalam toilet. Gambar menunjukkan tanda panah merah mengarah dari gumpalan tisu ke dalam lubang kloset. Di Jepang, tisu toilet umumnya langsung disiram ke toilet (トイレに流す), bukan dibuang ke tempat sampah (ごみ箱に捨てる). Pilihan a tidak menggambarkan petugas kebersihan.</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -55,7 +55,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. フードコート: pujasera; food court</div><div class=\"exp-row\">b. インフォメーション: pusat informasi ✓</div><div class=\"exp-row\">c. <ruby>入<rt>い</rt></ruby>り<ruby>口<rt>ぐち</rt></ruby>: pintu masuk</div><div class=\"exp-divider\"></div><div class=\"exp-row\">ここは <u>インフォメーション</u> です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Ini adalah pusat informasi. Gambar memperlihatkan sebuah meja resepsionis dengan petugas yang melayani pertanyaan pengunjung serta simbol huruf \"i\" (information) di samping meja. Pilihan a (pujasera) dan c (pintu masuk) tidak sesuai dengan fungsi konter dan simbol \"i\" tersebut.</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -74,7 +74,7 @@
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">a. かいもの: berbelanja (<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>)</div><div class=\"exp-row\">b. さんぽ: jalan-jalan (<ruby>散歩<rt>さんぽ</rt></ruby>)</div><div class=\"exp-row\">c. いどう: pemindahan (<ruby>移動<rt>いどう</rt></ruby>) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">（<ruby>自転車<rt>じてんしゃ</rt></ruby>は）あっちの<ruby>駐輪場<rt>ちゅうりんじょう</rt></ruby>に <u><ruby>移動<rt>いどう</rt></ruby></u> されたかもしれません。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: (Sepedanya) mungkin sudah dipindahkan ke tempat parkir sepeda di sebelah sana. Kata 移動する (memindahkan) berubah menjadi bentuk pasif 移動される (dipindahkan) sesuai konteks sepeda yang tidak ada di tempat semula. Pilihan a (berbelanja) dan b (jalan-jalan) tidak cocok secara makna untuk sepeda yang dipindahkan ke area parkir.</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -93,7 +93,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. かして: meminjamkan (<ruby>貸<rt>か</rt></ruby>して) ✓</div><div class=\"exp-row\">b. たすけて: menolong (<ruby>助<rt>たす</rt></ruby>けて)</div><div class=\"exp-row\">c. おしえて: mengajari; memberi tahu (<ruby>教<rt>おし</rt></ruby>えて)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>本<rt>ほん</rt></ruby>を <u><ruby>貸<rt>か</rt></ruby>して</u> くれたり、<ruby>食事<rt>しょくじ</rt></ruby>をごちそうしてくれたりしました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: (Ia) telah meminjamkan buku, mentraktir makan, dan sebagainya. Kata kerja yang lazim dipasangkan dengan objek 本 (buku) dan pola 〜てくれる (melakukan untuk saya) adalah 貸す (meminjamkan). Pilihan b (menolong) tidak cocok dengan objek buku, sedangkan c (memberi tahu) tidak alami untuk konteks buku yang ditraktir bersama makan.</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -112,7 +112,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. ひどい: buruk; parah; keterlaluan</div><div class=\"exp-row\">b. おしゃれ: modis; bergaya; stylish ✓</div><div class=\"exp-row\">c. こわい: menakutkan (<ruby>怖<rt>こわ</rt></ruby>い)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>加藤<rt>かとう</rt></ruby>さんは<ruby>服<rt>ふく</rt></ruby>が <u>おしゃれ</u> です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Pakaian Kato-san modis / stylish. Kata sifat-na おしゃれ dipakai untuk memuji selera berpakaian atau penampilan seseorang yang rapi dan menarik. Pilihan a (buruk/parah) bernada negatif ekstrem, dan c (menakutkan) tidak sesuai untuk menilai gaya berpakaian sehari-hari secara wajar.</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -131,7 +131,7 @@
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">a. おもい: berat (<ruby>重<rt>おも</rt></ruby>い)</div><div class=\"exp-row\">b. からい: pedas (<ruby>辛<rt>から</rt></ruby>い)</div><div class=\"exp-row\">c. かるい: ringan (<ruby>軽<rt>かる</rt></ruby>い) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この<ruby>掃除機<rt>そうじき</rt></ruby>、とても <u><ruby>軽<rt>かる</rt></ruby>い</u> ですね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Penyedot debu ini sangat ringan, ya. Kanji 軽 (ringan) dibaca かるい dalam bentuk kata sifat-i. Pilihan a (おもい) adalah bacaan untuk kanji 重 (berat, lawan kata 軽), dan b (からい) adalah bacaan untuk kanji 辛 (pedas).</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -150,7 +150,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. へんわる: ×</div><div class=\"exp-row\">b. かわる: berubah (<ruby>変<rt>か</rt></ruby>わる) ✓</div><div class=\"exp-row\">c. さわる: menyentuh (<ruby>触<rt>さわ</rt></ruby>る)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">このボタンを<ruby>押<rt>お</rt></ruby>すと、エコモードに <u><ruby>変<rt>か</rt></ruby>わる</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Jika menekan tombol ini, (alatnya) akan berubah ke mode eco. Kanji 変 memiliki bacaan kunyomi か(わる) yang berarti berubah. Pilihan a (へんわる) mencampur bacaan onyomi へん dengan akhiran わる sehingga tidak ada dalam bahasa Jepang, sedangkan c (さわる) ditulis dengan kanji 触る (menyentuh).</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -169,7 +169,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. しょうひん: barang dagangan; produk (<ruby>商品<rt>しょうひん</rt></ruby>) ✓</div><div class=\"exp-row\">b. しょうしな: ×</div><div class=\"exp-row\">c. しなもの: barang (<ruby>品物<rt>しなもの</rt></ruby>)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">この <u><ruby>商品<rt>しょうひん</rt></ruby></u> はとても<ruby>高<rt>たか</rt></ruby>いです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Produk / barang dagangan ini sangat mahal. Gabungan kanji 商 (dagang, しょう) dan 品 (barang, ひん) dibaca dengan onyomi menjadi しょうひん. Pilihan b (しょうしな) adalah campuran onyomi dan kunyomi yang salah, sedangkan c (しなもの) adalah bacaan untuk kanji 品物.</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -188,7 +188,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. いどう: perpindahan (<ruby>移動<rt>いどう</rt></ruby>)</div><div class=\"exp-row\">b. いみ: arti; makna (<ruby>意味<rt>いみ</rt></ruby>) ✓</div><div class=\"exp-row\">c. いけん: pendapat (<ruby>意見<rt>いけん</rt></ruby>)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">「Terima kasih」は「ありがとうございます」という <u><ruby>意味<rt>いみ</rt></ruby></u> です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: \"Terima kasih\" memiliki arti \"Arigatou gozaimasu\". Kanji 意味 dibaca いみ yang berarti makna atau arti kata. Pilihan a (いどう, 移動) berarti perpindahan dan c (いけん, 意見) berarti pendapat, walaupun sama-sama diawali huruf い.</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -207,7 +207,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>真剣<rt>しんけん</rt></ruby>: serius; sungguh-sungguh</div><div class=\"exp-row\">b. <ruby>経験<rt>けいけん</rt></ruby>: pengalaman (kerja / keterampilan) ✓</div><div class=\"exp-row\">c. <ruby>体験<rt>たいけん</rt></ruby>: pengalaman langsung mencoba sesuatu</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>仕事<rt>しごと</rt></ruby>の <u><ruby>経験<rt>けいけん</rt></ruby></u> があります。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Saya memiliki pengalaman kerja. Kolokasi standar untuk menyatakan riwayat atau jam terbang bekerja adalah 仕事の経験がある. Pilihan a (真剣) berarti serius/sungguh-sungguh (bukan benda yang bisa dimiliki dengan がある). Pilihan c (体験) lebih merujuk pada pengalaman mencoba suatu kegiatan/acara sekali waktu (misalnya 体験レッスン), bukan riwayat kerja.</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -226,7 +226,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>歌手<rt>かしゅ</rt></ruby>: penyanyi ✓</div><div class=\"exp-row\">b. <ruby>映画<rt>えいが</rt></ruby>: film</div><div class=\"exp-row\">c. <ruby>食事<rt>しょくじ</rt></ruby>: makanan; waktu makan</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>日本<rt>にほん</rt></ruby>で、<ruby>好<rt>す</rt></ruby>きな <u><ruby>歌手<rt>かしゅ</rt></ruby></u> がいますか。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Di Jepang, apakah ada penyanyi yang kamu sukai? Petunjuk tata bahasa utamanya adalah kata kerja いますか (ada) yang khusus digunakan untuk makhluk hidup atau manusia. Pilihan b (film) dan c (makanan) adalah benda mati sehingga seharusnya menggunakan ありますか, bukan いますか.</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -245,7 +245,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>泣<rt>な</rt></ruby>いています: sedang menangis</div><div class=\"exp-row\">b. <ruby>着<rt>き</rt></ruby>ています: sedang memakai (baju / atasan) ✓</div><div class=\"exp-row\">c. <ruby>立<rt>た</rt></ruby>っています: sedang berdiri</div><div class=\"exp-divider\"></div><div class=\"exp-row\">アニタさんは、いつも<ruby>黒<rt>くろ</rt></ruby>い<ruby>服<rt>ふく</rt></ruby>を <u><ruby>着<rt>き</rt></ruby>ています</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Anita selalu memakai baju hitam. Kata kerja untuk mengenakan pakaian bagian atas atau baju (服) adalah 着る (きる), dan bentuk 着ています menunjukkan kebiasaan/keadaan memakai baju. Pilihan a (menangis) dan c (berdiri) adalah kata kerja intransitif yang tidak bisa mengambil objek を.</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -264,7 +264,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>会計<rt>かいけい</rt></ruby>: pembayaran; kasir</div><div class=\"exp-row\">b. <ruby>自由<rt>じゆう</rt></ruby>: bebas (sepuasnya) ✓</div><div class=\"exp-row\">c. <ruby>苦手<rt>にがて</rt></ruby>: kurang suka; tidak pandai</div><div class=\"exp-divider\"></div><div class=\"exp-row\">ご<ruby>飯<rt>はん</rt></ruby>はおかわり <u><ruby>自由<rt>じゆう</rt></ruby></u> です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Tambah nasi bebas (sepuasnya / gratis). Ungkapan tetap di restoran Jepang おかわり自由 berarti pelanggan boleh menambah nasi/makanan/minuman tanpa batas. Pilihan a (kasir/pembayaran) dan c (kurang suka/tidak pandai) tidak membentuk makna yang benar dengan おかわり (porsi tambahan).</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -283,7 +283,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>交通<rt>こうつう</rt></ruby>: transportasi ✓</div><div class=\"exp-row\">b. <ruby>写真<rt>しゃしん</rt></ruby>: foto</div><div class=\"exp-row\">c. <ruby>温泉<rt>おんせん</rt></ruby>: pemandian air panas</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><ruby>東京<rt>とうきょう</rt></ruby>は <u><ruby>交通<rt>こうつう</rt></ruby></u> が<ruby>便利<rt>べんり</rt></ruby>です。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Tokyo transportasinya praktis/nyaman. Ungkapan 交通が便利 (akses transportasi nyaman) adalah frasa umum untuk menggambarkan kemudahan kereta, bus, dan fasilitas perjalanan di suatu kota. Pilihan b (foto) dan c (pemandian air panas) tidak wajar dipasangkan dengan sifat 便利 (praktis/mudah diakses) untuk menjelaskan Tokyo.</div>",
-      "mondai_header": "文字・語彙 / 文法 (Script & Vocabulary)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -323,7 +323,7 @@
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">a. おいしい<ruby>料理<rt>りょうり</rt></ruby>: masakan yang enak</div><div class=\"exp-row\">b. おいしいでしょう: mungkin enak, kan?</div><div class=\"exp-row\">c. おいしいところです: tempat yang makanannya enak ✓</div><div class=\"exp-row\">d. おいしいですから: karena enak</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: <ruby>大阪<rt>おおさか</rt></ruby>はどんな<ruby>場所<rt>ばしょ</rt></ruby>ですか？<br>B: にぎやかで、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>が <u>おいしいところです</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Osaka itu tempat seperti apa?\" B: \"Tempat yang ramai dan makanannya enak.\" Pertanyaan menggunakan どんな場所ですか (tempat seperti apa), sehingga jawaban yang lengkap dan alami diakhiri kata benda ところ (tempat) diikuti です. Pilihan a tidak nyambung karena 食べ物が...料理 (makanannya...masakan) mengulang makna dan tanpa kopula です. Pilihan b bersifat dugaan dan d berupa klausa alasan yang tidak selesai.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -343,7 +343,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. って<ruby>言<rt>い</rt></ruby>っていました: katanya / bilang begitu ✓</div><div class=\"exp-row\">b. って<ruby>聞<rt>き</rt></ruby>きました: saya dengar katanya</div><div class=\"exp-row\">c. でしょう: mungkin; kan?</div><div class=\"exp-row\">d. かもしれません: mungkin saja</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: どうやって<ruby>行<rt>い</rt></ruby>きますか？<br>B: バスで<ruby>行<rt>い</rt></ruby>けますよ。<ruby>友達<rt>ともだち</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くて<ruby>便利<rt>べんり</rt></ruby>だ <u>って<ruby>言<rt>い</rt></ruby>っていました</u>。<br>A: じゃあ、バスで<ruby>行<rt>い</rt></ruby>きましょう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Perginya naik apa?\" B: \"Bisa naik bus, kok. Teman saya bilang murah dan praktis.\" A: \"Kalau begitu, ayo pergi naik bus.\" Karena subjeknya ditandai partikel が (友達が = teman saya), predikat yang tepat adalah kata kerja tindakan teman tersebut, yaitu って言っていました (mengatakan bahwa...). Pilihan b (って聞きました) memerlukan partikel に atau から (友達から聞きました), bukan が. Pilihan c dan d juga tidak memakai pola subjek 友達が.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -363,7 +363,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. ア：いつ　イ：<ruby>泊<rt>と</rt></ruby>まっても: kapan / menginap pun</div><div class=\"exp-row\">b. ア：どんな　イ：<ruby>泊<rt>と</rt></ruby>まったら: seperti apa / sebaiknya menginap ✓</div><div class=\"exp-row\">c. ア：何の　イ：<ruby>泊<rt>と</rt></ruby>まらないほうが: apa / sebaiknya tidak menginap</div><div class=\"exp-row\">d. ア：どこ　イ：<ruby>泊<rt>と</rt></ruby>まったほうが: di mana / sebaiknya menginap</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: <ruby>今度<rt>こんど</rt></ruby>、<ruby>奈良<rt>なら</rt></ruby>に<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>くんですけど、<u>どんな</u> ところに <u><ruby>泊<rt>と</rt></ruby>まったら</u> いいですか？<br>B: <ruby>民宿<rt>みんしゅく</rt></ruby>がおすすめだよ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Lain kali saya mau jalan-jalan ke Nara, sebaiknya menginap di tempat seperti apa ya?\" B: \"Saya rekomendasikan penginapan lokal (minshuku).\" Jawaban B menyebutkan jenis penginapan (民宿), maka kata tanya yang cocok untuk (ア) adalah どんな (seperti apa). Untuk meminta saran, pola yang benar untuk (イ) adalah 〜たらいいですか. Pilihan a (いつ/〜てもいいですか = meminta izin kapan), c (bentuk negatif tidak logis), dan d (どこ tanpa partikel の + 〜たほうがいい tidak dipakai untuk bertanya saran terbuka) tidak tepat.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -383,7 +383,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>行<rt>い</rt></ruby>かないほうが: sebaiknya tidak pergi ✓</div><div class=\"exp-row\">b. <ruby>行<rt>い</rt></ruby>かなくても: tidak pergi pun tidak apa-apa</div><div class=\"exp-row\">c. <ruby>行<rt>い</rt></ruby>ったら: kalau pergi</div><div class=\"exp-row\">d. <ruby>行<rt>い</rt></ruby>っても: walaupun pergi</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: 「さか<ruby>寿司<rt>ずし</rt></ruby>」ですね。<ruby>行<rt>い</rt></ruby>ってみます。<br>B: でも、できれば、<ruby>日曜日<rt>にちようび</rt></ruby>は <u><ruby>行<rt>い</rt></ruby>かないほうが</u> いいですよ。<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いですから。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Saka Sushi, ya. Saya akan coba ke sana.\" B: \"Tapi kalau bisa, hari Minggu sebaiknya tidak usah pergi. Soalnya ramai orang.\" Alasan 人が多いですから (karena ramai) menunjukkan saran untuk menghindari hari Minggu, sehingga pola 〜ないほうがいいですよ (sebaiknya tidak...) adalah yang paling tepat. Pilihan b (tidak pergi pun tidak apa-apa) bernada terlalu longgar seperti memberi izin, sementara c dan d tidak membentuk makna larangan/saran menghindari.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -403,7 +403,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>行<rt>い</rt></ruby>って: pergi (bentuk て)</div><div class=\"exp-row\">b. <ruby>行<rt>い</rt></ruby>けば: sebaiknya pergi (〜ばいいですか) ✓</div><div class=\"exp-row\">c. <ruby>行<rt>い</rt></ruby>きます: pergi (bentuk sopan ます)</div><div class=\"exp-row\">d. <ruby>行<rt>い</rt></ruby>く: pergi (bentuk kamus)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: <ruby>友達<rt>ともだち</rt></ruby>の<ruby>結婚式<rt>けっこんしき</rt></ruby>には、<ruby>何<rt>なに</rt></ruby>を<ruby>着<rt>き</rt></ruby>て <u><ruby>行<rt>い</rt></ruby>けば</u> いいですか。<br>B: ワンピースとか、ちょっときれいな<ruby>服<rt>ふく</rt></ruby>がいいと<ruby>思<rt>おも</rt></ruby>いますよ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Kalau ke pesta pernikahan teman, sebaiknya memakai baju apa ya?\" B: \"Menurut saya dress terusan atau baju yang agak rapi bagus.\" Kata tanya 何を (apa) yang diikuti 〜いいですか untuk meminta saran pakaian menggunakan bentuk pengandaian 〜ばいいですか (sebaiknya bagaimana). Pilihan a (行っていいですか) digunakan untuk meminta izin (\"bolehkah saya pergi memakai...\"), bukan meminta saran pilihan. Pilihan c dan d tidak bisa langsung disambung dengan いいですか.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -423,7 +423,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>言<rt>い</rt></ruby>いました: mengatakan (aktif)</div><div class=\"exp-row\">b. <ruby>言<rt>い</rt></ruby>われました: dikatakan / dipuji (pasif) ✓</div><div class=\"exp-row\">c. <ruby>言<rt>い</rt></ruby>えません: tidak bisa mengatakan</div><div class=\"exp-row\">d. <ruby>言<rt>い</rt></ruby>いましょう: mari kita katakan</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: うれしそうですね。<br>B: はい。<ruby>先生<rt>せんせい</rt></ruby>に、よくがんばったと <u><ruby>言<rt>い</rt></ruby>われました</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Kamu kelihatan senang sekali, ya.\" B: \"Iya. Saya dipuji (dibilang sudah berusaha keras) oleh guru.\" Adanya pelaku 先生に (oleh guru) menandakan kalimat pasif, sehingga kata kerja 言う berubah menjadi bentuk pasif lampau 言われました (dikatakan/dipuji oleh). Pilihan a (aktif), c (tidak bisa mengatakan), dan d (ajakan) tidak sesuai dengan sudut pandang B yang menerima pujian dari guru.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -443,7 +443,7 @@
       ],
       "answer_idx": 3,
       "explanation_html": "<div class=\"exp-row\">a. ありがとうございます: terima kasih</div><div class=\"exp-row\">b. いいですね: ide bagus, ya</div><div class=\"exp-row\">c. どうですか: bagaimana menurutmu?</div><div class=\"exp-row\">d. ごめんなさい: maaf ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: <ruby>自転車<rt>じてんしゃ</rt></ruby>を<ruby>借<rt>か</rt></ruby>りて、サイクリングしませんか？<br>B: <u>ごめんなさい</u>……。<ruby>私<rt>わたし</rt></ruby>、<ruby>自転車<rt>じてんしゃ</rt></ruby><ruby>乗<rt>の</rt></ruby>れないんです……。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Mau sewa sepeda dan bersepeda bareng?\" B: \"Maaf... saya tidak bisa naik sepeda...\" Kalimat lanjutan 私、自転車乗れないんです (saya tidak bisa naik sepeda) merupakan alasan untuk menolak ajakan secara sopan dan lembut, sehingga diawali ごめんなさい (maaf). Pilihan a (terima kasih) tidak cukup untuk menolak ajakan dengan alasan tidak mampu, b (ide bagus) berarti menerima ajakan, dan c (bagaimana?) membalik pertanyaan.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -463,7 +463,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>終<rt>お</rt></ruby>わります: akan selesai</div><div class=\"exp-row\">b. <ruby>終<rt>お</rt></ruby>わっていません: belum selesai ✓</div><div class=\"exp-row\">c. <ruby>終<rt>お</rt></ruby>わりました: sudah selesai</div><div class=\"exp-row\">d. <ruby>終<rt>お</rt></ruby>わっています: sudah selesai (keadaan)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: <ruby>準備<rt>じゅんび</rt></ruby>は、もう<ruby>終<rt>お</rt></ruby>わりましたか？<br>B: まだ <u><ruby>終<rt>お</rt></ruby>わっていません</u>。あと<ruby>少<rt>すこ</rt></ruby>しかかります。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Persiapannya sudah selesai?\" B: \"Belum selesai. Masih butuh waktu sebentar lagi.\" Pasangan kata tanya もう〜ましたか (apakah sudah...?) ketika dijawab negatif selalu menggunakan まだ〜ていません (belum selesai). Kalimat あと少しかかります (masih butuh sedikit waktu lagi) menegaskan persiapannya belum tuntas, sehingga pilihan a, c, dan d salah secara makna maupun tata bahasa.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -483,7 +483,7 @@
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">a. とか: seperti; misalnya</div><div class=\"exp-row\">b. しか: hanya (wajib diikuti bentuk negatif)</div><div class=\"exp-row\">c. だけ: hanya; saja (bisa diikuti bentuk positif) ✓</div><div class=\"exp-row\">d. くらい: kira-kira; sekitar</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: <ruby>資料<rt>しりょう</rt></ruby>のこのページ <u>だけ</u>、コピーしてください。<br>B: わかりました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Tolong fotokopi halaman dokumen ini saja.\" B: \"Baik, mengerti.\" Karena akhir kalimatnya berbentuk positif (コピーしてください), partikel pembatas \"hanya/saja\" yang benar adalah だけ. Pilihan b (しか) juga berarti \"hanya\", tetapi wajib berpasangan dengan predikat negatif (misalnya 〜しかコピーしないでください). Pilihan a (misalnya) dan d (kira-kira) tidak sesuai konteks.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -503,7 +503,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. しか: hanya (diikuti bentuk negatif 待ちませんでした) ✓</div><div class=\"exp-row\">b. だけ: hanya (umumnya positif)</div><div class=\"exp-row\">c. くらい: kira-kira; sekitar</div><div class=\"exp-row\">d. とか: seperti; misalnya</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: あの<ruby>店<rt>みせ</rt></ruby>、いつも<ruby>混<rt>こ</rt></ruby>んでいて、<ruby>時間<rt>じかん</rt></ruby>がかかりますよね。<br>B: ええ。でも、<ruby>昨日<rt>きのう</rt></ruby>は<ruby>空<rt>す</rt></ruby>いていて、10<ruby>分<rt>ぷん</rt></ruby> <u>しか</u> <ruby>待<rt>ま</rt></ruby>ちませんでしたよ。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Toko itu selalu ramai dan makan waktu lama, ya.\" B: \"Iya. Tapi kemarin sepi, jadi saya cuma menunggu 10 menit, lho.\" Perhatikan predikat negatif 待ちませんでした (tidak menunggu) di akhir kalimat. Pasangan tata bahasa untuk menyatakan jumlah yang sedikit dengan nada \"hanya/cuma\" adalah しか + bentuk negatif. Pilihan b (だけ) biasanya dipakai pada kalimat positif (10分だけ待ちました). Pilihan c (kira-kira) dan d (misalnya) tidak tepat dengan makna \"hanya 10 menit\".</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -522,7 +522,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. よろしく: mohon bantuannya; salam</div><div class=\"exp-row\">b. おだいじに: semoga lekas sembuh ✓</div><div class=\"exp-row\">c. こちらこそ: sama-sama; justru saya yang berterima kasih</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: かぜをひいているね、じゃ、ゆっくり<ruby>休<rt>やす</rt></ruby>んで、<u>おだいじに</u>。<br>B: うん、ありがとう。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Kamu sedang masuk angin ya, kalau begitu istirahat yang cukup, semoga lekas sembuh.\" B: \"Iya, terima kasih.\" Ungkapan sopan dan akrab kepada orang yang sedang sakit atau kurang enak badan (風邪をひいている) adalah お大事に (おだいじに). Pilihan a dipakai saat perkenalan atau menitip pesan/salam, dan c digunakan untuk membalas ucapan terima kasih atau permintaan maaf.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -541,7 +541,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. よろしいですか: mau yang mana? (bentuk sopan dari いいですか) ✓</div><div class=\"exp-row\">b. おせわになりますか: ×</div><div class=\"exp-row\">c. けっこうですか: cukup? (tidak dipakai memilih dua benda)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: コーヒーと お<ruby>茶<rt>ちゃ</rt></ruby>と どちらが <u>よろしいですか</u>。<br>B: お<ruby>茶<rt>ちゃ</rt></ruby>、お<ruby>願<rt>ねが</rt></ruby>いします。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Kopi atau teh, Anda berkenan yang mana?\" B: \"Teh saja, tolong.\" よろしいですか adalah bentuk sopan (keigo) dari いいですか, sangat lazim dipakai pelayan, staf kantor, atau tuan rumah saat menawarkan pilihan minuman kepada tamu (〜と〜とどちらがよろしいですか). Pilihan b tidak wajar dipakai dalam bentuk pertanyaan pilihan, dan c (結構ですか) biasanya bermakna \"apakah sudah cukup?\" bukan menanyakan preferensi.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -560,7 +560,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. おさきにどうぞ: silakan duluan ✓</div><div class=\"exp-row\">b. いらっしゃいませ: selamat datang (di toko/restoran)</div><div class=\"exp-row\">c. おかえりなさい: selamat datang kembali (di rumah)</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: あ、<ruby>手伝<rt>てつだ</rt></ruby>いましょうか。<br>B: いえいえ、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ。このレポートを<ruby>書<rt>か</rt></ruby>いてしまうので、<u>おさきにどうぞ</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Ah, mau saya bantu?\" B: \"Tidak, tidak apa-apa. Saya masih mau menyelesaikan laporan ini, jadi silakan duluan saja.\" Ungkapan お先にどうぞ (silakan duluan) dipakai ketika mempersilakan rekan atau orang lain pergi, pulang, makan, atau masuk lebih dahulu. Pilihan b adalah sapaan staf toko kepada pelanggan, dan c adalah sapaan untuk orang yang baru tiba kembali di rumah.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -579,7 +579,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>勉強<rt>べんきょう</rt></ruby>になりました: menjadi pengalaman belajar yang berharga ✓</div><div class=\"exp-row\">b. おひさしぶりですね: lama tidak berjumpa, ya</div><div class=\"exp-row\">c. すごく<ruby>忙<rt>いそが</rt></ruby>しいです: sangat sibuk</div><div class=\"exp-divider\"></div><div class=\"exp-row\">A: <ruby>仕事<rt>しごと</rt></ruby>は どうですか。<br>B: <ruby>仕事<rt>しごと</rt></ruby>は ちょっと <ruby>大変<rt>たいへん</rt></ruby>ですが、<u><ruby>勉強<rt>べんきょう</rt></ruby>になりました</u>。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: A: \"Bagaimana pekerjaannya?\" B: \"Pekerjaannya agak berat, tapi menjadi pengalaman belajar yang berharga.\" Kata sambung が (tetapi) menandakan kontras antara pernyataan sebelumnya yang berat/negatif (大変) dan pernyataan berikutnya yang positif (勉強になりました). Pilihan c (sangat sibuk) bernada sama-sama berat sehingga tidak cocok setelah が, sementara b (lama tidak jumpa) tidak nyambung dengan topik pekerjaan.</div>",
-      "mondai_header": "会話・表現 (Conversation & Expression)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -617,7 +617,7 @@
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>海外旅行<rt>かいがいりょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>く: pergi berwisata ke luar negeri</div><div class=\"exp-row\">b. <ruby>赤<rt>あか</rt></ruby>い<ruby>飾<rt>かざ</rt></ruby>りを<ruby>飾<rt>かざ</rt></ruby>る: menghias dengan hiasan merah</div><div class=\"exp-row\">c. <ruby>田舎<rt>いなか</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>る: pulang kampung ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>何<rt>なに</rt></ruby>をすると<ruby>言<rt>い</rt></ruby>っていますか？</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>A：インドネシアではイスラム<ruby>教<rt>きょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いので、レバランが<ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きいお<ruby>祭<rt>まつ</rt></ruby>りですね。<br>B：レバラン？<br>A：はい。ラマダン<ruby>明<rt>あ</rt></ruby>けのお<ruby>祭<rt>まつ</rt></ruby>りです。ラマダンの<ruby>間<rt>あいだ</rt></ruby>は<ruby>断食<rt>だんじき</rt></ruby>をします。1か<ruby>月<rt>げつ</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby>から<ruby>夕方<rt>ゆうがた</rt></ruby>まで、ものを<ruby>食<rt>た</rt></ruby>べてはいけません。<br>B：へえー、<ruby>大変<rt>たいへん</rt></ruby>ですね。<br>A：この<ruby>断食<rt>だんじき</rt></ruby>が<ruby>終<rt>お</rt></ruby>わった<ruby>時<rt>とき</rt></ruby>のお<ruby>祭<rt>まつ</rt></ruby>りが、レバランです。<br>B：いつですか？<br>A：<ruby>年<rt>とし</rt></ruby>によって<ruby>違<rt>ちが</rt></ruby>います。<br>B：どんなことをするんですか？<br>A：みんな、だいたい<ruby>田舎<rt>いなか</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>って、<ruby>家族<rt>かぞく</rt></ruby>でお<ruby>祝<rt>いわ</rt></ruby>いします。あと、クトゥパットという<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>料理<rt>りょうり</rt></ruby>や、クッキーなどのお<ruby>菓子<rt>かし</rt></ruby>を<ruby>食<rt>た</rt></ruby>べます。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Pembicara menjelaskan bahwa di Indonesia, Lebaran adalah perayaan terbesar setelah satu bulan puasa Ramadan. Saat Lebaran, kebanyakan orang pulang kampung (田舎に帰って) untuk merayakan bersama keluarga dan makan ketupat serta kue kering. Jadi jawaban yang tepat adalah c.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q32.mp3",
       "audio_label": "Audio Q32 (Z09-17)",
       "image_url": null
@@ -636,7 +636,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>水<rt>みず</rt></ruby>をかけ<ruby>合<rt>あ</rt></ruby>う: saling menyiram air</div><div class=\"exp-row\">b. パーティーをする: mengadakan pesta ✓</div><div class=\"exp-row\">c. <ruby>赤<rt>あか</rt></ruby>い<ruby>飾<rt>かざ</rt></ruby>りを<ruby>飾<rt>かざ</rt></ruby>る: menghias dengan hiasan merah</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>何<rt>なに</rt></ruby>をすると<ruby>言<rt>い</rt></ruby>っていますか？</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>A：フィリピンはどうですか？<br>B：フィリピンでは<ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きいお<ruby>祝<rt>いわ</rt></ruby>いはクリスマスですね。<br>A：ええー、フィリピンでもクリスマスをお<ruby>祝<rt>いわ</rt></ruby>いするんですか？<br>B：はい、フィリピンはキリスト<ruby>教<rt>きょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いですから。<br>A：そうですか。<ruby>日本<rt>にほん</rt></ruby>のクリスマスとは<ruby>何<rt>なに</rt></ruby>か<ruby>違<rt>ちが</rt></ruby>いますか？<br>B：<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>違<rt>ちが</rt></ruby>いますね。フィリピンでは9<ruby>月<rt>がつ</rt></ruby>ごろからクリスマスの<ruby>準備<rt>じゅんび</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めます。<br>A：9<ruby>月<rt>がつ</rt></ruby>！<br>B：クリスマスには、<ruby>会社<rt>かいしゃ</rt></ruby>とかいろいろなところでパーティーをします。パーティーでは<ruby>歌<rt>うた</rt></ruby>ったり<ruby>踊<rt>おど</rt></ruby>ったり、<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>料理<rt>りょうり</rt></ruby>を<ruby>食<rt>た</rt></ruby>べたりします。<br>A：<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>料理<rt>りょうり</rt></ruby>？<ruby>例<rt>たと</rt></ruby>えば？<br>B：<ruby>有名<rt>ゆうめい</rt></ruby>なのは<ruby>豚<rt>ぶた</rt></ruby>の<ruby>丸焼<rt>まるや</rt></ruby>きです。おいしいですよ。<br>A：<ruby>丸焼<rt>まるや</rt></ruby>き！すごい！<br>B：クリスマスが<ruby>終<rt>お</rt></ruby>わった<ruby>後<rt>あと</rt></ruby>も2<ruby>月<rt>がつ</rt></ruby>ぐらいまで<ruby>飾<rt>かざ</rt></ruby>り<ruby>付<rt>つ</rt></ruby>けはそのままです。<br>A：じゃあ、1<ruby>年<rt>ねん</rt></ruby>の<ruby>半分<rt>はんぶん</rt></ruby>がクリスマスなんですね。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Pembicara B menceritakan bahwa perayaan terbesar di Filipina adalah Natal. Persiapannya dimulai sekitar bulan September, dan saat Natal diadakan pesta (パーティーをします) di kantor dan berbagai tempat sambil bernyanyi, menari, serta makan hidangan khusus. Jadi jawaban yang tepat adalah b.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q33.mp3",
       "audio_label": "Audio Q33 (Z09-18)",
       "image_url": null
@@ -656,7 +656,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. gambar a: koki sushi (<ruby>寿司職人<rt>すししょくにん</rt></ruby>) ✓</div><div class=\"exp-row\">b. gambar b: pemilik restoran/kafe</div><div class=\"exp-row\">c. gambar c: perawat/pekerja rumah sakit</div><div class=\"exp-row\">d. gambar d: guru di sekolah</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>将来<rt>しょうらい</rt></ruby>になりたい<ruby>姿<rt>すがた</rt></ruby>はどれですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>男：<ruby>私<rt>わたし</rt></ruby>はお<ruby>寿司屋<rt>すしや</rt></ruby>さんで<ruby>調理<rt>ちょうり</rt></ruby>を<ruby>手伝<rt>てつだ</rt></ruby>う<ruby>仕事<rt>しごと</rt></ruby>をしています。<ruby>将来<rt>しょうらい</rt></ruby>はもっと<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>えて、<ruby>寿司<rt>すし</rt></ruby>の<ruby>職人<rt>しょくにん</rt></ruby>になりたいです。<ruby>職人<rt>しょくにん</rt></ruby>になったら、できればずっと<ruby>日本<rt>にほん</rt></ruby>で<ruby>暮<rt>く</rt></ruby>らしたいです。<ruby>日本<rt>にほん</rt></ruby>に<ruby>住<rt>す</rt></ruby>むためにもっと<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>頑張<rt>がんば</rt></ruby>ろうと<ruby>思<rt>おも</rt></ruby>います。<ruby>寿司職人<rt>すししょくにん</rt></ruby>になって、<ruby>日本<rt>にほん</rt></ruby>で<ruby>結婚<rt>けっこん</rt></ruby>して、<ruby>家族<rt>かぞく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りたいです。でも、カンボジアにもお<ruby>金<rt>かね</rt></ruby>を<ruby>送<rt>おく</rt></ruby>ります。<ruby>両親<rt>りょうしん</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>を<ruby>建<rt>た</rt></ruby>ててあげるつもりです。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Pembicara bekerja membantu memasak di kedai sushi dan bercita-cita belajar lebih banyak teknik agar bisa menjadi koki sushi (寿司の職人になりたいです). Jadi gambar yang tepat adalah a.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q34.mp3",
       "audio_label": "Audio Q34 (Z18-04)",
       "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_images/q34.jpg"
@@ -675,7 +675,7 @@
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">a. 1<ruby>年<rt>ねん</rt></ruby>: 1 tahun</div><div class=\"exp-row\">b. 5<ruby>年<rt>ねん</rt></ruby>: 5 tahun</div><div class=\"exp-row\">c. 10<ruby>年<rt>ねん</rt></ruby>: 10 tahun ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>店長<rt>てんちょう</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>てどのぐらいですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>女：<ruby>店長<rt>てんちょう</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>てどのぐらいですか？<br>男：え？うーん、<ruby>僕<rt>ぼく</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>て、もうすぐ10<ruby>年<rt>ねん</rt></ruby>かな。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Ketika ditanya sudah berapa lama datang ke Jepang, manajer toko menjawab, \"Saya sudah hampir 10 tahun di Jepang\" (もうすぐ10年かな). Jadi jawaban yang tepat adalah c.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q35.mp3",
       "audio_label": "Audio Q35–Q36 (Z18-12)",
       "image_url": null
@@ -694,7 +694,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. きれいで<ruby>楽<rt>たの</rt></ruby>しい: bersih dan menyenangkan</div><div class=\"exp-row\">b. <ruby>便利<rt>べんり</rt></ruby>で<ruby>住<rt>す</rt></ruby>みやすい: praktis dan nyaman ditinggali ✓</div><div class=\"exp-row\">c. <ruby>寒<rt>さむ</rt></ruby>くて<ruby>汚<rt>きたな</rt></ruby>い: dingin dan kotor</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>店長<rt>てんちょう</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>について、どう<ruby>思<rt>おも</rt></ruby>いますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>女：<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>てどうでしたか？<br>男：<ruby>日本<rt>にほん</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>便利<rt>べんり</rt></ruby>で<ruby>住<rt>す</rt></ruby>みやすいと<ruby>思<rt>おも</rt></ruby>ったよ。<ruby>夜中<rt>よなか</rt></ruby>でも<ruby>店<rt>みせ</rt></ruby>が<ruby>開<rt>あ</rt></ruby>いてて、<ruby>何<rt>なん</rt></ruby>でも<ruby>買<rt>か</rt></ruby>えるし。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Manajer toko mengatakan bahwa menurutnya Jepang sangat praktis dan nyaman ditinggali (本当に便利で住みやすいと思ったよ), karena toko tetap buka bahkan tengah malam dan apa pun bisa dibeli. Jadi jawaban yang tepat adalah b.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q35.mp3",
       "audio_label": "Audio Q35–Q36 (Z18-12)",
       "image_url": null
@@ -714,7 +714,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. gambar a: mendengarkan musik/video sambil duduk dengan tablet ✓</div><div class=\"exp-row\">b. gambar b: berbelanja sayuran di supermarket</div><div class=\"exp-row\">c. gambar c: menabuh drum bersama</div><div class=\"exp-row\">d. gambar d: menelepon / video call seseorang</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>話<rt>はなし</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>のあるものはどれですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>男1：アセップさん、<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>てからもうすぐ1<ruby>年<rt>ねん</rt></ruby>ですね。<ruby>日本<rt>にほん</rt></ruby>には<ruby>慣<rt>な</rt></ruby>れましたか？<br>男2：うーん、まあまあです。<br>男1：でも、<ruby>日本語<rt>にほんご</rt></ruby>、うまくなりましたよね。<br>男2：え、<ruby>本当<rt>ほんとう</rt></ruby>ですか？ありがとうございます。<br>男1：たくさん<ruby>勉強<rt>べんきょう</rt></ruby>してるんですか？<br>男2：いえ。でも、ドラマが<ruby>大好<rt>だいす</rt></ruby>きで<ruby>毎日<rt>まいにち</rt></ruby><ruby>見<rt>み</rt></ruby>てます。<ruby>初<rt>はじ</rt></ruby>めは<ruby>言<rt>い</rt></ruby>ってることがほとんどわかりませんでしたが、<ruby>最近<rt>さいきん</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>しわかるようになりました。あと、<ruby>好<rt>す</rt></ruby>きなセリフをまねして<ruby>覚<rt>おぼ</rt></ruby>えます。<br>男1：それはいいアイデアですね。<br>男2：でも、ドラマと<ruby>同<rt>おな</rt></ruby>じ<ruby>話<rt>はな</rt></ruby>し<ruby>方<rt>かた</rt></ruby>をすると、<ruby>時々<rt>ときどき</rt></ruby><ruby>笑<rt>わら</rt></ruby>われます。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Asep bilang ia tidak banyak belajar buku, tapi sangat suka menonton drama setiap hari (ドラマが大好きで毎日見てます) dan menirukan dialog favoritnya untuk belajar bahasa Jepang. Jadi gambar yang tepat adalah a.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q37.mp3",
       "audio_label": "Audio Q37 (Z17-04)",
       "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_images/q37.jpg"
@@ -733,7 +733,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>全然<rt>ぜんぜん</rt></ruby>わからない: sama sekali tidak mengerti</div><div class=\"exp-row\">b. だいたいわかる: kurang lebih mengerti ✓</div><div class=\"exp-row\">c. <ruby>知<rt>し</rt></ruby>らないことばが<ruby>多<rt>おお</rt></ruby>くて<ruby>大変<rt>たいへん</rt></ruby>: banyak kata tidak tahu sehingga sulit</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> ティラさんは、<ruby>今<rt>いま</rt></ruby>の<ruby>日本語<rt>にほんご</rt></ruby>について、どう<ruby>言<rt>い</rt></ruby>っていますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>中田：<ruby>日本語<rt>にほんご</rt></ruby>はどう？<br>ティラ：そうですね。みんなが<ruby>私<rt>わたし</rt></ruby>に<ruby>言<rt>い</rt></ruby>っていることはだいたいわかるようになりました。それから、<ruby>前<rt>まえ</rt></ruby>より<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>話<rt>はな</rt></ruby>せるようになりました。<br>中田：そう。<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>頃<rt>ころ</rt></ruby>は<ruby>苦労<rt>くろう</rt></ruby>したでしょ。<br>ティラ：はい。<ruby>初<rt>はじ</rt></ruby>めは<ruby>知<rt>し</rt></ruby>らない<ruby>言葉<rt>ことば</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて<ruby>大変<rt>たいへん</rt></ruby>でした。でも、<ruby>今<rt>いま</rt></ruby>は<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。わからない<ruby>時<rt>とき</rt></ruby>はすぐに<ruby>質問<rt>しつもん</rt></ruby>するようにしています。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Saat ditanya bagaimana bahasa Jepangnya sekarang, Tira menjawab bahwa ia sekarang sudah bisa kurang lebih mengerti (だいたいわかるようになりました) apa yang dikatakan orang-orang. Opsi c adalah kondisi di awal dulu (初めは). Jadi jawaban yang tepat adalah b.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q38.mp3",
       "audio_label": "Audio Q38 (Z17-09)",
       "image_url": null
@@ -753,7 +753,7 @@
       ],
       "answer_idx": 3,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>小学校<rt>しょうがっこう</rt></ruby>: sekolah dasar</div><div class=\"exp-row\">b. <ruby>総合福祉<rt>そうごうふくし</rt></ruby>センター: pusat kesejahteraan terpadu</div><div class=\"exp-row\">c. スーパー: supermarket</div><div class=\"exp-row\">d. <ruby>携帯電話<rt>けいたいでんわ</rt></ruby>のショップ: toko ponsel ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> どこに<ruby>行<rt>い</rt></ruby>けばいいですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>女：あ、もしもし、ディパクさん？<ruby>台風<rt>たいふう</rt></ruby>すごかったね。<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>？<br>男：はい、なんとか。でも<ruby>停電<rt>ていでん</rt></ruby>してます。<br>女：え、<ruby>大変<rt>たいへん</rt></ruby>だね。<ruby>懐中電灯<rt>かいちゅうでんとう</rt></ruby>とかある？<br>男：あります。でも、スマホの<ruby>充電<rt>じゅうでん</rt></ruby>ができなくて<ruby>心配<rt>しんぱい</rt></ruby>です。<br>女：ああ、そうだよね。<br>男：<ruby>原田<rt>はらだ</rt></ruby>さん、<ruby>充電<rt>じゅうでん</rt></ruby>できるところ<ruby>知<rt>し</rt></ruby>りませんか？<br>女：そうだな、<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>のショップで<ruby>充電<rt>じゅうでん</rt></ruby>できると<ruby>思<rt>おも</rt></ruby>うよ。<br>男：<ruby>携帯<rt>けいたい</rt></ruby>のお<ruby>店<rt>みせ</rt></ruby>？<br>女：うん。でも、<ruby>店<rt>みせ</rt></ruby>が<ruby>開<rt>あ</rt></ruby>いているかどうかわからないけど。<br>男：じゃあ、<ruby>明日<rt>あした</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby><ruby>行<rt>い</rt></ruby>ってみます。ありがとうございます。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Karena listrik padam akibat topan, Deepak khawatir tidak bisa mengisi daya HP. Harada menyarankan untuk mengisi daya di toko ponsel (携帯電話のショップで充電できると思うよ). Jadi jawaban yang tepat adalah d.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q39.mp3",
       "audio_label": "Audio Q39 (Z16-20)",
       "image_url": null
@@ -773,7 +773,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>火事<rt>かじ</rt></ruby>: kebakaran</div><div class=\"exp-row\">b. <ruby>台風<rt>たいふう</rt></ruby>: topan ✓</div><div class=\"exp-row\">c. <ruby>津波<rt>つなみ</rt></ruby>: tsunami</div><div class=\"exp-row\">d. <ruby>地震<rt>じしん</rt></ruby>: gempa bumi</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>何<rt>なに</rt></ruby>について<ruby>知<rt>し</rt></ruby>らせていますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br><ruby>台風<rt>たいふう</rt></ruby>15<ruby>号<rt>ごう</rt></ruby>は<ruby>明日<rt>あす</rt></ruby>9<ruby>日<rt>ここのか</rt></ruby><ruby>土曜日<rt>どようび</rt></ruby>、<ruby>夕方<rt>ゆうがた</rt></ruby>から<ruby>夜<rt>よる</rt></ruby>にかけて<ruby>関東地方<rt>かんとうちほう</rt></ruby>に<ruby>上陸<rt>じょうりく</rt></ruby>する<ruby>見込<rt>みこ</rt></ruby>みです。<ruby>関東<rt>かんとう</rt></ruby>や<ruby>伊豆諸島<rt>いずしょとう</rt></ruby>、<ruby>東海<rt>とうかい</rt></ruby>では<ruby>風<rt>かぜ</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>くなり、<ruby>局地的<rt>きょくちてき</rt></ruby>に<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>激<rt>はげ</rt></ruby>しい<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るでしょう。<ruby>川<rt>かわ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えて<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>危険<rt>きけん</rt></ruby>です。<ruby>川<rt>かわ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くには<ruby>近<rt>ちか</rt></ruby>づかないでください。<ruby>様子<rt>ようす</rt></ruby>を<ruby>見<rt>み</rt></ruby>るために<ruby>外<rt>そと</rt></ruby>に<ruby>出<rt>で</rt></ruby>るのは<ruby>絶対<rt>ぜったい</rt></ruby>にやめましょう。<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>建物<rt>たてもの</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>最新<rt>さいしん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>するようにしてください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Pengumuman memperingatkan tentang Topan No. 15 (台風15号) yang diperkirakan mendarat di wilayah Kanto besok Sabtu tanggal 9 dari sore hingga malam, membawa angin kencang dan hujan lebat. Jadi jawaban yang tepat adalah b.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q40.mp3",
       "audio_label": "Audio Q40 (Z16-02)",
       "image_url": null
@@ -793,7 +793,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. gambar a: mengarahkan selang ke api</div><div class=\"exp-row\">b. gambar b: mencabut pin pengaman (<ruby>安全<rt>あんぜん</rt></ruby>ピンを<ruby>抜<rt>ぬ</rt></ruby>く) ✓</div><div class=\"exp-row\">c. gambar c: menekan tuas alat pemadam</div><div class=\"exp-row\">d. gambar d: menyemprot ke kiri dan kanan</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>消火器<rt>しょうかき</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>について、<ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いています。<ruby>最初<rt>さいしょ</rt></ruby>にすることは<ruby>何<rt>なん</rt></ruby>ですか？</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>えっと、<ruby>消火器<rt>しょうかき</rt></ruby>ですが、この<ruby>黄色<rt>きいろ</rt></ruby>いのが<ruby>安全<rt>あんぜん</rt></ruby>ピンといいます。それで、これがレバー、これがホースですね。<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>ですが、まず<ruby>安全<rt>あんぜん</rt></ruby>ピンを<ruby>抜<rt>ぬ</rt></ruby>きます。それから、ホースを<ruby>外<rt>はず</rt></ruby>して、ホースの<ruby>先<rt>さき</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>火<rt>ひ</rt></ruby>に<ruby>向<rt>む</rt></ruby>けます。ホースは<ruby>途中<rt>とちゅう</rt></ruby>ではなくて<ruby>必<rt>かなら</rt></ruby>ず<ruby>先<rt>さき</rt></ruby>を<ruby>持<rt>も</rt></ruby>ってください。それから、レバーを<ruby>強<rt>つよ</rt></ruby>く<ruby>握<rt>にぎ</rt></ruby>って<ruby>噴射<rt>ふんしゃ</rt></ruby>します。こうやって<ruby>左右<rt>さゆう</rt></ruby>に<ruby>動<rt>うご</rt></ruby>かしてください。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Instruktur menjelaskan bahwa hal pertama yang harus dilakukan saat memakai alat pemadam api adalah mencabut pin pengaman berwarna kuning (まず安全ピンを抜きます). Jadi gambar yang tepat adalah b.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q41.mp3",
       "audio_label": "Audio Q41–Q42 (Z16-10)",
       "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_images/q41.jpg"
@@ -811,7 +811,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>火<rt>ひ</rt></ruby>が<ruby>消<rt>き</rt></ruby>えるようにする: agar api padam ✓</div><div class=\"exp-row\">b. <ruby>水<rt>みず</rt></ruby>が<ruby>出<rt>で</rt></ruby>るようにする: agar air keluar</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> どうして、<ruby>火<rt>ひ</rt></ruby>の<ruby>下<rt>した</rt></ruby>に<ruby>噴射<rt>ふんしゃ</rt></ruby>しなければなりませんか？</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>この<ruby>時<rt>とき</rt></ruby><ruby>大切<rt>たいせつ</rt></ruby>なのは、<ruby>火<rt>ひ</rt></ruby>の<ruby>下<rt>した</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>を<ruby>狙<rt>ねら</rt></ruby>うことです。<ruby>上<rt>うえ</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>に<ruby>向<rt>む</rt></ruby>けても<ruby>火<rt>ひ</rt></ruby>は<ruby>消<rt>き</rt></ruby>えません。<ruby>火<rt>ひ</rt></ruby>から4メートルから6メートルぐらい<ruby>離<rt>はな</rt></ruby>れたところから<ruby>噴射<rt>ふんしゃ</rt></ruby>してください。<ruby>噴射<rt>ふんしゃ</rt></ruby>は20<ruby>秒<rt>びょう</rt></ruby>ぐらいで<ruby>終<rt>お</rt></ruby>わります。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Instruktur menekankan agar mengarahkan semprotan ke bagian bawah api, karena jika diarahkan ke bagian atas api tidak akan padam (上の方に向けても火は消えません). Jadi alasan yang benar adalah agar api padam (a).</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q41.mp3",
       "audio_label": "Audio Q41–Q42 (Z16-10)",
       "image_url": null
@@ -831,7 +831,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. ごみを<ruby>分別<rt>ぶんべつ</rt></ruby>する: memilah sampah</div><div class=\"exp-row\">b. <ruby>部屋<rt>へや</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>は<ruby>消<rt>け</rt></ruby>す: mematikan lampu ruangan ✓</div><div class=\"exp-row\">c. <ruby>自分<rt>じぶん</rt></ruby>のストローとボトルを<ruby>持<rt>も</rt></ruby>ち<ruby>歩<rt>ある</rt></ruby>く: membawa sedotan dan botol sendiri</div><div class=\"exp-row\">d. お<ruby>皿<rt>さら</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>うときは<ruby>水<rt>みず</rt></ruby>を<ruby>止<rt>と</rt></ruby>める: mematikan air saat mencuci piring</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> どんなことに<ruby>気<rt>き</rt></ruby>をつけますか？</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>女：ソンさん、<ruby>池田<rt>いけだ</rt></ruby>さん、<ruby>会議<rt>かいぎ</rt></ruby>お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした。<br>男たち：お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした。<br>女：<ruby>会議室<rt>かいぎしつ</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>が<ruby>点<rt>つ</rt></ruby>いたままでしたよ。<ruby>電気<rt>でんき</rt></ruby>がもったいないから、<ruby>使<rt>つか</rt></ruby>い<ruby>終<rt>お</rt></ruby>わったら<ruby>消<rt>け</rt></ruby>してくださいね。<br>男1：あ、すみません。<br>男2：すみません。<ruby>今度<rt>こんど</rt></ruby>から<ruby>気<rt>き</rt></ruby>をつけます。<br>女：あと、<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>資料<rt>しりょう</rt></ruby>なんですけど、<ruby>紙<rt>かみ</rt></ruby>の<ruby>節約<rt>せつやく</rt></ruby>のために<ruby>今度<rt>こんど</rt></ruby>から<ruby>両面<rt>りょうめん</rt></ruby>コピーでお<ruby>願<rt>ねが</rt></ruby>いします。<br>男たち：はい、わかりました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Rekan kerja mengingatkan bahwa lampu ruang rapat masih menyala dan meminta agar selalu dimatikan setelah selesai digunakan agar tidak boros listrik (使い終わったら消してくださいね), selain itu dokumen rapat juga diminta difotokopi bolak-balik. Jadi jawaban yang tepat adalah b.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q43.mp3",
       "audio_label": "Audio Q43 (Z15-04)",
       "image_url": null
@@ -850,7 +850,7 @@
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">a. gambar a: membuang botol plastik utuh bersama tutup dan label</div><div class=\"exp-row\">b. gambar b: meremas/memotong botol plastik</div><div class=\"exp-row\">c. gambar c: melepas tutup dan label sebelum membuang botol plastik ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> ペットボトルは、どうやって<ruby>捨<rt>す</rt></ruby>てますか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>男：あの、ダンボールとペットボトルは<ruby>水曜日<rt>すいようび</rt></ruby>だから<ruby>今日<rt>きょう</rt></ruby>ですよね。これでいいですか？<br>女：あ、ペットボトルはそのままじゃなくて、キャップとラベルを<ruby>取<rt>と</rt></ruby>って<ruby>捨<rt>す</rt></ruby>ててくださいね。<br>男：あ、そうなんですか。すみません。キャップとラベルはいつ<ruby>捨<rt>す</rt></ruby>てればいいですか？<br>女：キャップもラベルも<ruby>燃<rt>も</rt></ruby>えるごみだから、<ruby>月曜日<rt>げつようび</rt></ruby>か<ruby>木曜日<rt>もくようび</rt></ruby>に<ruby>出<rt>だ</rt></ruby>してくださいね。<br>男：わかりました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Saat ditanya cara membuang botol plastik, tetangga menjelaskan bahwa botol plastik tidak dibuang begitu saja, melainkan tutup (キャップ) dan labelnya harus dilepas terlebih dahulu lalu dibuang sebagai sampah mudah terbakar pada hari Senin atau Kamis. Jadi gambar yang tepat adalah c.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q44.mp3",
       "audio_label": "Audio Q44 (Z15-10)",
       "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_images/q44.jpg"
@@ -870,7 +870,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. gambar a: memasukkan kartu ATM</div><div class=\"exp-row\">b. gambar b: mengambil kartu dan uang kertas ✓</div><div class=\"exp-row\">c. gambar c: menekan tombol jumlah uang</div><div class=\"exp-row\">d. gambar d: memasukkan nomor PIN</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>銀行<rt>ぎんこう</rt></ruby>のATMでお<ruby>金<rt>かね</rt></ruby>をおろそうとしています。<ruby>最後<rt>さいご</rt></ruby>にすることは<ruby>何<rt>なん</rt></ruby>ですか。</div><div class=\"exp-row\"><strong>Transkrip Audio:</strong><br>女：まずこちらにキャッシュカードを<ruby>入<rt>い</rt></ruby>れてください。…お<ruby>金<rt>かね</rt></ruby>をおろすのでしたら、この「お<ruby>引<rt>ひ</rt></ruby>き<ruby>出<rt>だ</rt></ruby>し」のボタンを<ruby>押<rt>お</rt></ruby>してください。…<ruby>次<rt>つぎ</rt></ruby>に<ruby>暗証番号<rt>あんしょうばんごう</rt></ruby>を<ruby>入<rt>い</rt></ruby>れて、<ruby>緑色<rt>みどりいろ</rt></ruby>のOKボタンを<ruby>押<rt>お</rt></ruby>してください。…<ruby>次<rt>つぎ</rt></ruby>に<ruby>金額<rt>きんがく</rt></ruby>を<ruby>入力<rt>にゅうりょく</rt></ruby>します。…ご<ruby>利用明細<rt>りようめいさい</rt></ruby>、レシートは<ruby>必要<rt>ひつよう</rt></ruby>ですか？<br>男：えっと、いらないです。<br>女：それでは「いいえ」のボタンを<ruby>押<rt>お</rt></ruby>してお<ruby>待<rt>ま</rt></ruby>ちください。<br>ATM：カードをお<ruby>取<rt>と</rt></ruby>りください。<ruby>紙幣<rt>しへい</rt></ruby>をお<ruby>取<rt>と</rt></ruby>りください。ご<ruby>利用<rt>りよう</rt></ruby>ありがとうございました。</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Artinya: Setelah memasukkan kartu, menekan tombol penarikan, memasukkan PIN dan nominal uang, lalu memilih tidak perlu struk, langkah terakhir di mesin ATM adalah mengambil kartu dan uang kertas (カードをお取りください。紙幣をお取りください). Jadi gambar yang tepat adalah b.</div>",
-      "mondai_header": "聴解 (Listening Comprehension)",
+      "mondai_header": "",
       "audio_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_audio/q45.mp3",
       "audio_label": "Audio Q45 (Z14-05)",
       "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-jft-media-Beta@main/jft_2024_12_listening_images/q45.jpg"
@@ -908,7 +908,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. よく<ruby>試験<rt>しけん</rt></ruby>をじゅんびしていますから、<ruby>安心<rt>あんしん</rt></ruby>しました: merasa tenang karena mempersiapkan ujian dengan baik ✓</div><div class=\"exp-row\">b. <ruby>試験<rt>しけん</rt></ruby>はぜんぜん<ruby>簡単<rt>かんたん</rt></ruby>じゃありませんでした: ujiannya sama sekali tidak mudah</div><div class=\"exp-row\">c. <ruby>試験<rt>しけん</rt></ruby>のしっぱいすることに<ruby>不安<rt>ふあん</rt></ruby>してしまいました: merasa cemas akan gagal ujian</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>私<rt>わたし</rt></ruby>は<ruby>昨日<rt>きのう</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>について、どう<ruby>思<rt>おも</rt></ruby>っていますか。(Apa pendapat penulis tentang ujian kemarin?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「あまり難しくなかったと思っています。毎日いっしょけんめいに勉強しているので、試験にごうかくするかどうか心配していません。」</div><div class=\"exp-row\"><strong>Terjemahan teks:</strong> Kemarin penulis pertama kali mengikuti ujian bahasa Jepang (JLPT) level N4 (dari N5 termudah hingga N1 tersulit). Karena banyak pertanyaan bisa dijawab, ia merasa ujiannya tidak terlalu sulit. Karena setiap hari belajar sungguh-sungguh, ia tidak khawatir apakah akan lulus atau tidak.</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Kalimat \"tidak khawatir apakah lulus karena belajar sungguh-sungguh setiap hari\" sesuai dengan pilihan a (merasa tenang karena persiapan baik). Pilihan b salah karena penulis justru merasa tidak terlalu sulit (あまり難しくなかった), dan c salah karena penulis tegas menyatakan tidak khawatir (心配していません).</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -927,7 +927,7 @@
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">a. うき: musim hujan (<ruby>雨季<rt>うき</rt></ruby>)</div><div class=\"exp-row\">b. はる: musim semi (<ruby>春<rt>はる</rt></ruby>)</div><div class=\"exp-row\">c. あき: musim gugur (<ruby>秋<rt>あき</rt></ruby>) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>私<rt>わたし</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>てから、どんなきせつが<ruby>好<rt>す</rt></ruby>きになりましたか。(Setelah datang ke Jepang, musim apa yang mulai disukai penulis?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「それはこうようのきせつです。毎日涼しいし、けしきもきれいだし、このきせつの食べ物もおいしいです。」</div><div class=\"exp-row\"><strong>Terjemahan teks:</strong> Di Indonesia ada dua musim (hujan dan kemarau) dan penulis dulu lebih suka musim hujan. Namun setelah tinggal setahun di Jepang yang punya empat musim, musim favoritnya berubah menjadi musim こうよう (紅葉 = daun berubah warna/merah-kuning) karena udaranya sejuk setiap hari, pemandangannya indah, dan makanannya enak.</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Musim daun berubah warna (こうようのきせつ / 紅葉) di Jepang adalah musim gugur (秋 / あき). Pilihan a (musim hujan) adalah musim kesukaannya dulu saat di Indonesia, dan pilihan b (musim semi) tidak disebutkan sebagai musim daun berwarna merah-kuning.</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -947,7 +947,7 @@
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">a. 13<ruby>日間<rt>にちかん</rt></ruby>: 13 hari</div><div class=\"exp-row\">b. 14<ruby>日間<rt>にちかん</rt></ruby>: 14 hari</div><div class=\"exp-row\">c. 15<ruby>日間<rt>にちかん</rt></ruby>: 15 hari ✓</div><div class=\"exp-row\">d. 16<ruby>日間<rt>にちかん</rt></ruby>: 16 hari</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> どのぐらい<ruby>借<rt>か</rt></ruby>りられますか？ (Berapa lama bisa meminjam?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「○かりるとき」 → 「・15にちかん、かりることができます。」</div><div class=\"exp-row\"><strong>Terjemahan panduan:</strong> Bagian かりるとき (saat meminjam) menjelaskan: bawa kartu perpustakaan dan barang ke konter; maksimal 15 item per orang (DVD/CD maksimal 5 item); dan lama peminjaman adalah 15 hari (15にちかん).</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Angka 15にちかん secara langsung menjawab lama peminjaman buku, yaitu 15日間 (c). Jangan tertukar dengan angka 14にちかん di bagian かえすとき (saat mengembalikan), karena 14 hari adalah lama perpanjangan (のばすことができます) satu kali saja.</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -967,7 +967,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>図書館<rt>としょかん</rt></ruby>にメールする: mengirim email ke perpustakaan</div><div class=\"exp-row\">b. <ruby>図書館<rt>としょかん</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>する: menelepon perpustakaan ✓</div><div class=\"exp-row\">c. <ruby>図書館<rt>としょかん</rt></ruby>に<ruby>行<rt>い</rt></ruby>く: pergi ke perpustakaan</div><div class=\"exp-row\">d. <ruby>何<rt>なに</rt></ruby>もしない: tidak melakukan apa-apa</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>返<rt>かえ</rt></ruby>す<ruby>日<rt>ひ</rt></ruby>がおくれるときは、どうしますか。(Apa yang harus dilakukan jika tanggal pengembalian terlambat?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「○かえすとき」 → 「かえす ひが おくれるときは としょかんに でんわして ください。」</div><div class=\"exp-row\"><strong>Terjemahan panduan:</strong> Bagian かえすとき (saat mengembalikan) menyebutkan: jika tanggal pengembalian terlambat, silakan menelepon perpustakaan. Selain itu, perpanjangan masa pinjam satu kali selama 14 hari bisa dilakukan lewat telepon atau internet selama tidak ada yang antre.</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Instruksi tertulis langsung menyatakan harus menelepon (でんわしてください = pilihan b). Pilihan a (email) tidak tertulis dalam aturan keterlambatan, pilihan c (datang ke perpustakaan) tidak diwajibkan khusus saat melapor terlambat, dan pilihan d (diam saja) melanggar aturan.</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -987,7 +987,7 @@
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>写真<rt>しゃしん</rt></ruby>をとる: mengambil foto</div><div class=\"exp-row\">b. <ruby>質問<rt>しつもん</rt></ruby>をする: bertanya</div><div class=\"exp-row\">c. <ruby>大<rt>おお</rt></ruby>きい<ruby>声<rt>こえ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>す: berbicara dengan suara keras ✓</div><div class=\"exp-row\">d. お<ruby>菓子<rt>かし</rt></ruby>を<ruby>食<rt>た</rt></ruby>べる: makan kue/camilan</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>工場見学<rt>こうじょうけんがく</rt></ruby>で、してはいけないことは<ruby>何<rt>なん</rt></ruby>ですか？ (Apa yang tidak boleh dilakukan saat kunjungan pabrik?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「説明を聞くときはしずかに聞きましょう。」</div><div class=\"exp-row\"><strong>Terjemahan teks:</strong> Hari Minggu ada kunjungan ke pabrik kue. Berkumpul pukul 09.10 di pintu barat Stasiun Sakuragawa. Boleh memotret (hati-hati kamera tertinggal), boleh bertanya dan mencatat, tetapi saat mendengarkan penjelasan harus mendengarkan dengan tenang. Setelah kunjungan boleh makan kue, dan sisa kue/sampah wajib dibawa pulang.</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Karena peserta diminta mendengarkan penjelasan dengan tenang (しずかに聞きましょう), maka berbicara dengan suara keras (大きい声で話す) tidak diperbolehkan. Pilihan a (memotret), b (bertanya), dan d (makan kue setelah kunjungan) semuanya secara jelas diizinkan dalam teks.</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -1007,7 +1007,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>山本<rt>やまもと</rt></ruby>さんに<ruby>卵焼<rt>たまごや</rt></ruby>きの<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を<ruby>教<rt>おし</rt></ruby>える: mengajari Yamamoto-san cara membuat tamagoyaki</div><div class=\"exp-row\">b. <ruby>山登<rt>やまのぼ</rt></ruby>りのガイドブックを<ruby>借<rt>か</rt></ruby>りる: meminjam buku panduan mendaki gunung ✓</div><div class=\"exp-row\">c. <ruby>上野公園<rt>うえのこうえん</rt></ruby>で<ruby>桜<rt>さくら</rt></ruby>を<ruby>見<rt>み</rt></ruby>る: melihat bunga sakura di Taman Ueno</div><div class=\"exp-row\">d. <ruby>山登<rt>やまのぼ</rt></ruby>りに<ruby>行<rt>い</rt></ruby>く: pergi mendaki gunung</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>王<rt>おう</rt></ruby>さんはあした、<ruby>何<rt>なに</rt></ruby>をしますか？ (Apa yang akan dilakukan Wang-san besok?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「あした、図書館で山のガイドブックを借りるつもりです。」</div><div class=\"exp-row\"><strong>Terjemahan teks:</strong> Wang Lei menulis kepada Yamamoto-san untuk berterima kasih atas hanami minggu lalu. Sakura di Taman Ueno sangat indah hingga tak terlupakan. Bekal buatan Yamamoto-san (terutama tamagoyaki) sangat enak, jadi Wang ingin diajari resepnya lain kali. Bulan depan mereka akan mendaki gunung, dan besok Wang berencana meminjam buku panduan gunung di perpustakaan.</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Rencana spesifik untuk besok (あした) adalah meminjam buku panduan gunung (b). Pilihan a terbalik arah (Wang yang ingin diajari oleh Yamamoto, bukan mengajari), c sudah terjadi minggu lalu (先週), dan d baru akan dilakukan bulan depan (来月).</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -1027,7 +1027,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>桜<rt>さくら</rt></ruby>がとてもきれいです: bunga sakuranya sangat indah ✓</div><div class=\"exp-row\">b. <ruby>山本<rt>やまもと</rt></ruby>さんが<ruby>作<rt>つく</rt></ruby>ったお<ruby>弁当<rt>べんとう</rt></ruby>がおいしかったです: bekal buatan Yamamoto-san enak</div><div class=\"exp-row\">c. <ruby>花見<rt>はなみ</rt></ruby>でたくさん<ruby>花<rt>はな</rt></ruby>を<ruby>見<rt>み</rt></ruby>ました: melihat banyak bunga saat hanami</div><div class=\"exp-row\">d. <ruby>山登<rt>やまのぼ</rt></ruby>りに<ruby>行<rt>い</rt></ruby>くことです: pergi mendaki gunung</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>王<rt>おう</rt></ruby>さんはどうして、<ruby>上野公園<rt>うえのこうえん</rt></ruby>の<ruby>桜<rt>さくら</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れることができませんか。(Mengapa Wang-san tidak bisa melupakan bunga sakura di Taman Ueno?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「上野公園の桜はとてもきれいで、忘れることができません。」</div><div class=\"exp-row\"><strong>Terjemahan teks:</strong> Wang Lei menulis bahwa ia pertama kali melihat sakura di Jepang. Karena sakura di Taman Ueno sangat indah (とてもきれいで), ia tidak bisa melupakannya dan bahkan mengambil banyak foto.</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Bentuk sambung とてもきれいで menunjukkan alasan langsung mengapa ia tidak dapat melupakan sakura di Taman Ueno (a). Pilihan b (bekal enak) dibahas di kalimat terpisah dengan また (selain itu), pilihan c terlalu umum dan bukan alasan yang ditulis, sedangkan d adalah rencana bulan depan.</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -1047,7 +1047,7 @@
       ],
       "answer_idx": 3,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>をすること: berbelanja (bisa di toko kecil)</div><div class=\"exp-row\">b. はがきを<ruby>送<rt>おく</rt></ruby>ること: mengirim kartu pos/surat (bisa di kantor pos)</div><div class=\"exp-row\">c. <ruby>食事<rt>しょくじ</rt></ruby>をすること: makan (bisa di kantin)</div><div class=\"exp-row\">d. <ruby>体<rt>からだ</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>うこと: mandi / membersihkan badan ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>富士山<rt>ふじさん</rt></ruby>の<ruby>一番上<rt>いちばんうえ</rt></ruby>で、できないことは<ruby>何<rt>なん</rt></ruby>ですか？ (Apa yang tidak bisa dilakukan di puncak Gunung Fuji?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「お風呂はありません。」</div><div class=\"exp-row\"><strong>Terjemahan teks:</strong> Di puncak Gunung Fuji (3.776 m) terdapat kuil Shinto. Di sebelah kuil ada penginapan kecil, tetapi tidak ada kamar mandi/bak mandi (お風呂はありません). Di sana juga ada kantin yang menjual kari dan soba, toko kecil untuk membeli oleh-oleh, serta kantor pos untuk mengirim surat.</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Karena tidak ada kamar mandi (お風呂はありません), hal yang tidak dapat dilakukan di puncak adalah mandi/membasuh badan (体を洗うこと = d). Pilihan a (toko oleh-oleh), b (kantor pos untuk mengirim surat), dan c (kantin kari/soba) semuanya tersedia menurut teks.</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -1066,7 +1066,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. お<ruby>父<rt>とう</rt></ruby>さんがキャンプに<ruby>行<rt>い</rt></ruby>かせませんでした: ayah tidak mengizinkan ikut berkemah</div><div class=\"exp-row\">b. <ruby>病気<rt>びょうき</rt></ruby>がなおったばかりです: baru saja sembuh dari sakit / keluar rumah sakit ✓</div><div class=\"exp-row\">c. <ruby>家族<rt>かぞく</rt></ruby>ができるだけキャンプのじゅんびをよくしましたから: karena keluarga menyiapkan semuanya sebaik mungkin</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>僕<rt>ぼく</rt></ruby>はどうしてみんなのじゅんびを<ruby>手伝<rt>てつだ</rt></ruby>えなくなりましたか。(Mengapa saya tidak bisa membantu persiapan semua orang?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「僕は退院したばかりなので、みんなのじゅんびを手伝えなかった。」</div><div class=\"exp-row\"><strong>Terjemahan teks:</strong> Pada libur panjang minggu ini penulis berkemah bersama keluarga di dekat Gunung Fuji selama 3 hari 2 malam. Ayah dan adik menyiapkan tenda, ibu menyiapkan makanan, minuman, dan pakaian. Penulis tidak bisa membantu karena baru saja keluar dari rumah sakit (退院したばかり) dan badannya masih agak lemah, namun ayah tetap mengizinkannya ikut untuk mengambil foto dan video.</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Alasan langsungnya adalah baru saja pulang dari rumah sakit / sembuh dari sakit (退院したばかり = b). Pilihan a salah karena ayah justru mengizinkan ikut (行かせて). Pilihan c bukan alasan mengapa penulis tidak membantu, karena kalimat teks tegas menyebutkan faktor kondisi kesehatannya.</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -1085,7 +1085,7 @@
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>と<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を<ruby>買<rt>か</rt></ruby>ってはいけない: tidak boleh membeli makanan dan minuman</div><div class=\"exp-row\">b. <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>と<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>来<rt>く</rt></ruby>てはいけない: tidak boleh membawa makanan dan minuman masuk ✓</div><div class=\"exp-row\">c. <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>と<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を<ruby>捨<rt>す</rt></ruby>ててはいけない: tidak boleh membuang makanan dan minuman</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> どんな<ruby>意味<rt>いみ</rt></ruby>ですか？ (Apa arti tanda tersebut?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「食べ物、飲み物の持ち込みはご遠慮ください」</div><div class=\"exp-row\"><strong>Terjemahan tanda:</strong> Mohon tidak membawa masuk makanan dan minuman. Dilengkapi ikon jus dan hamburger yang diberi tanda silang merah (×).</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">持ち込み (もちこみ) berarti membawa masuk dari luar, sedangkan ご遠慮ください adalah ungkapan sopan untuk melarang (\"mohon menahan diri untuk tidak melakukan\"). Jadi artinya tidak boleh membawa makanan dan minuman masuk (b). Pilihan a (membeli) dan c (membuang) tidak sesuai dengan arti kata 持ち込み.</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -1104,7 +1104,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. カレーとサテー: kari dan sate ✓</div><div class=\"exp-row\">b. <ruby>焼<rt>や</rt></ruby>き<ruby>鳥<rt>とり</rt></ruby>とお<ruby>好<rt>この</rt></ruby>み<ruby>焼<rt>や</rt></ruby>き: yakitori dan okonomiyaki</div><div class=\"exp-row\">c. たこ<ruby>焼<rt>や</rt></ruby>きとからあげ: takoyaki dan karaage</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> ダニエルさんは<ruby>何<rt>なに</rt></ruby>を<ruby>食<rt>た</rt></ruby>べましたか？ (Apa yang dimakan Daniel?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「バングラデシュのカレーとインドネシアのサテーを食べました。とても、おいしかった！」</div><div class=\"exp-row\"><strong>Terjemahan postingan:</strong> Daniel Martin menulis bahwa hari Minggu ia pergi bersama teman ke festival pertukaran budaya musim gugur di Taman Chuo. Ada banyak stan makanan dari berbagai negara, dan ia makan kari Bangladesh serta sate Indonesia yang sangat enak.</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Teks dengan jelas menyebutkan makanan yang dimakan Daniel adalah kari (カレー) dan sate (サテー), sesuai pilihan a. Pilihan b (yakitori dan okonomiyaki) serta c (takoyaki dan karaage) sama sekali tidak disebut dalam postingan.</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -1123,7 +1123,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. カラオケ<ruby>大会<rt>たいかい</rt></ruby>やゲーム<ruby>大会<rt>たいかい</rt></ruby>: lomba karaoke dan lomba permainan ✓</div><div class=\"exp-row\">b. パフォーマンス: pertunjukan umum (dari berbagai negara)</div><div class=\"exp-row\">c. バンブーダンス: tari bambu (Filipina)</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> ステージでは<ruby>何<rt>なに</rt></ruby>をやっていましたか？ (Apa yang diadakan di panggung?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「ステージでは、カラオケ大会やゲーム大会などがありました。」</div><div class=\"exp-row\"><strong>Terjemahan postingan:</strong> Dalam paragraf ketiga postingan SNS Daniel, dijelaskan secara langsung bahwa di panggung (ステージでは) diadakan lomba karaoke, lomba permainan, dan lain-lain. Selain itu ada pula penampilan taiko Jepang, sudut mencoba taiko, serta pertunjukan dari berbagai negara termasuk tari bambu dari teman Filipina.</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Kalimat yang secara eksplisit menerangkan acara di atas panggung (ステージでは) adalah lomba karaoke dan lomba permainan (a). Pilihan b (pertunjukan berbagai negara) dan c (tari bambu) memang ada di festival, tetapi tidak disebutkan secara spesifik pada kalimat dengan subjek ステージでは.</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -1143,7 +1143,7 @@
       ],
       "answer_idx": 3,
       "explanation_html": "<div class=\"exp-row\">a. さくら<ruby>小学校校庭<rt>しょうがっこうこうてい</rt></ruby>でそうじします: bersih-bersih di halaman SD Sakura</div><div class=\"exp-row\">b. <ruby>避難所<rt>ひなんじょ</rt></ruby>をたてる: mendirikan tempat pengungsian</div><div class=\"exp-row\">c. <ruby>通訳練習<rt>つうやくれんしゅう</rt></ruby>をします: berlatih menerjemahkan</div><div class=\"exp-row\">d. <ruby>消火訓練<rt>しょうかくんれん</rt></ruby>をします: melakukan latihan pemadaman api ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> <ruby>防災訓練<rt>ぼうさいくんれん</rt></ruby>は<ruby>何<rt>なに</rt></ruby>をしますか？ (Apa saja kegiatan latihan penanggulangan bencana ini?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「【訓練内容】通報訓練・避難訓練・消火訓練・AED訓練など」</div><div class=\"exp-row\"><strong>Terjemahan poster:</strong> Pengumuman latihan bencana (防災訓練のお知らせ) oleh warga Sakura-cho. Waktu: Minggu 10 Maret mulai pukul 10.00. Lokasi: Halaman SD Sakura (jika hujan pindah ke gedung olahraga). Isi latihan: latihan melapor (通報訓練), latihan evakuasi (避難訓練), latihan memadamkan api (消火訓練), latihan AED, dan lain-lain.</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dari daftar isi latihan tertulis, yang tepat adalah latihan pemadaman api (消火訓練 = d). Pilihan a salah karena SD Sakura adalah lokasi acara bukan kegiatan bersih-bersih, pilihan b (mendirikan posko) berbeda dengan latihan evakuasi, dan c (latihan menerjemahkan) adalah jebakan bunyi yang mirip dengan 通報 (melapor).</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
@@ -1163,7 +1163,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">a. <ruby>自転車<rt>じてんしゃ</rt></ruby>を<ruby>借<rt>か</rt></ruby>りることができます: bisa menyewa sepeda ✓</div><div class=\"exp-row\">b. インドネシア<ruby>料理<rt>りょうり</rt></ruby>があります: tersedia masakan Indonesia</div><div class=\"exp-row\">c. <ruby>公園<rt>こうえん</rt></ruby>に<ruby>行<rt>い</rt></ruby>くことができません: tidak bisa pergi ke taman</div><div class=\"exp-row\">d. <ruby>自動車<rt>じどうしゃ</rt></ruby>を<ruby>借<rt>か</rt></ruby>りることができます: bisa menyewa mobil</div><div class=\"exp-divider\"></div><div class=\"exp-row\"><strong>Pertanyaan:</strong> この<ruby>案内板<rt>あんないばん</rt></ruby>から、わかることは<ruby>何<rt>なん</rt></ruby>ですか。(Informasi apa yang bisa diketahui dari papan petunjuk ini?)</div><div class=\"exp-row\"><strong>Petunjuk teks:</strong> 「善通寺市・まちの駅　観光案内所・レンタサイクル　おしゃべり広場」</div><div class=\"exp-row\"><strong>Terjemahan papan:</strong> Stasiun kota Zentsuji / Pusat Informasi Wisata &amp; Sewa Sepeda (レンタサイクル) / Oshaberi Hiroba. Fasilitas yang tertera: penjualan oleh-oleh (お土産品を販売中), pameran seni papan tulis, Wi-Fi, toilet, tempat duduk istirahat, serta menu hari ini berupa sayur dan jeruk mikan (野菜・みかん).</div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tulisan レンタサイクル berarti penyewaan sepeda (rental bicycle), sehingga informasi yang benar adalah bisa menyewa sepeda (自転車を借りることができます = a). Hati-hati pada jebakan huruf kanji pada pilihan d: 自動車 berarti mobil, bukan sepeda (自転車). Pilihan b (masakan Indonesia) dan c (tidak bisa ke taman) tidak ada pada papan informasi.</div>",
-      "mondai_header": "読解 (Reading Comprehension)",
+      "mondai_header": "",
       "audio_url": null,
       "audio_label": null,
       "image_url": null
