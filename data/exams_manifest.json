@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "exams": {
     "jft-basic:dasar-1": {
       "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jft_basic_dasar_1.json",
@@ -55,7 +55,7 @@
     },
     "jlpt-n3:2022-12": {
       "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jlpt_n3_2022_12.json",
-      "v": 1
+      "v": 3
     }
   },
   "kotoba": {
