@@ -52,6 +52,10 @@
     "jft-basic:2023-12": {
       "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jft_basic_2023_12.json",
       "v": 1
+    },
+    "jlpt-n3:2022-12": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-jft-media-Beta/main/data/jlpt_n3_2022_12.json",
+      "v": 1
     }
   },
   "kotoba": {
